@@ -1,0 +1,647 @@
+{
+  "id": "b2_tourismus",
+  "level": "B2",
+  "title": "Tourismus und Reisen",
+  "source": "original",
+  "lessons": [
+    "Buchen und Planen",
+    "Unterwegs und Unterkunft",
+    "Sehenswürdigkeiten und Kultur"
+  ],
+  "words": [
+    {
+      "id": "b2_reisebranche",
+      "article": "die",
+      "de": "Reisebranche",
+      "ar": "قطاع السفر",
+      "example": "Die Reisebranche hat unter der Krise gelitten."
+    },
+    {
+      "id": "b2_reiseveranstaltung",
+      "article": "die",
+      "de": "Reiseveranstaltung",
+      "ar": "منظم الرحلات",
+      "example": "Die Reiseveranstaltung bietet Pauschalreisen an."
+    },
+    {
+      "id": "b2_pauschalreise",
+      "article": "die",
+      "de": "Pauschalreise",
+      "ar": "الرحلة الشاملة",
+      "example": "Die Pauschalreise beinhaltet Flug und Hotel."
+    },
+    {
+      "id": "b2_stornierung",
+      "article": "die",
+      "de": "Stornierung",
+      "ar": "الإلغاء",
+      "example": "Die Stornierung ist bis drei Tage vorher kostenlos."
+    },
+    {
+      "id": "b2_reiseruecktrittsversicherung",
+      "article": "die",
+      "de": "Reiserücktrittsversicherung",
+      "ar": "تأمين إلغاء الرحلة",
+      "example": "Die Reiserücktrittsversicherung schützt vor Kosten."
+    },
+    {
+      "id": "b2_ferienwohnung",
+      "article": "die",
+      "de": "Ferienwohnung",
+      "ar": "شقة الإجازة",
+      "example": "Die Ferienwohnung hat zwei Schlafzimmer."
+    },
+    {
+      "id": "b2_jugendherberge",
+      "article": "die",
+      "de": "Jugendherberge",
+      "ar": "بيت الشباب",
+      "example": "In der Jugendherberge schlafen viele Reisende."
+    },
+    {
+      "id": "b2_reiseziel",
+      "article": "das",
+      "de": "Reiseziel",
+      "ar": "وجهة السفر",
+      "example": "Das Reiseziel ist noch unbekannt."
+    },
+    {
+      "id": "b2_rundfahrt",
+      "article": "die",
+      "de": "Rundfahrt",
+      "ar": "الجولة السياحية",
+      "example": "Die Rundfahrt dauert zwei Stunden."
+    },
+    {
+      "id": "b2_reiseleitung",
+      "article": "die",
+      "de": "Reiseleitung",
+      "ar": "قيادة الرحلة",
+      "example": "Die Reiseleitung kümmert sich um alles."
+    },
+    {
+      "id": "b2_reiseleiter",
+      "article": "der",
+      "de": "Reiseleiter",
+      "ar": "مرشد الرحلة",
+      "example": "Der Reiseleiter sprach fließend Deutsch."
+    },
+    {
+      "id": "b2_zollkontrolle",
+      "article": "die",
+      "de": "Zollkontrolle",
+      "ar": "التفتيش الجمركي",
+      "example": "Die Zollkontrolle dauerte lange."
+    },
+    {
+      "id": "b2_reisezeit",
+      "article": "die",
+      "de": "Reisezeit",
+      "ar": "موسم السفر",
+      "example": "Die beste Reisezeit ist der Frühling."
+    },
+    {
+      "id": "b2_nebensaison",
+      "article": "die",
+      "de": "Nebensaison",
+      "ar": "الموسم المنخفض",
+      "example": "In der Nebensaison ist es günstiger."
+    },
+    {
+      "id": "b2_hochsaison",
+      "article": "die",
+      "de": "Hochsaison",
+      "ar": "موسم الذروة",
+      "example": "In der Hochsaison sind die Preise hoch."
+    },
+    {
+      "id": "b2_strandurlaub",
+      "article": "der",
+      "de": "Strandurlaub",
+      "ar": "إجازة الشاطئ",
+      "example": "Der Strandurlaub war sehr erholsam."
+    },
+    {
+      "id": "b2_kulturerlebnis",
+      "article": "das",
+      "de": "Kulturerlebnis",
+      "ar": "تجربة ثقافية",
+      "example": "Das Kulturerlebnis hat uns beeindruckt."
+    },
+    {
+      "id": "b2_wanderweg",
+      "article": "der",
+      "de": "Wanderweg",
+      "ar": "مسار المشي",
+      "example": "Der Wanderweg führt über den Berg."
+    },
+    {
+      "id": "b2_aussichtsplattform",
+      "article": "die",
+      "de": "Aussichtsplattform",
+      "ar": "منصة المنظر",
+      "example": "Die Aussichtsplattform bietet einen tollen Blick."
+    },
+    {
+      "id": "b2_sprachbarriere",
+      "article": "die",
+      "de": "Sprachbarriere",
+      "ar": "حاجز اللغة",
+      "example": "Die Sprachbarriere war am Anfang schwierig."
+    },
+    {
+      "id": "b2_reisebericht",
+      "article": "der",
+      "de": "Reisebericht",
+      "ar": "تقرير الرحلة",
+      "example": "Der Reisebericht wurde im Blog veröffentlicht."
+    },
+    {
+      "id": "b2_nachhaltigkeitstourismus",
+      "article": "der",
+      "de": "Nachhaltigkeitstourismus",
+      "ar": "السياحة المستدامة",
+      "example": "Der Nachhaltigkeitstourismus gewinnt an Bedeutung."
+    },
+    {
+      "id": "b2_massentourismus",
+      "article": "die",
+      "de": "Massentourismus",
+      "ar": "السياحة الجماعية",
+      "example": "Der Massentourismus belastet die Stadt."
+    },
+    {
+      "id": "b2_fruehstuecksbuffet",
+      "article": "das",
+      "de": "Frühstücksbuffet",
+      "ar": "بوفيه الإفطار",
+      "example": "Das Frühstücksbuffet war reichhaltig."
+    },
+    {
+      "id": "b2_zimmerservice",
+      "article": "der",
+      "de": "Zimmerservice",
+      "ar": "خدمة الغرف",
+      "example": "Der Zimmerservice bringt das Essen."
+    },
+    {
+      "id": "b2_rezeption",
+      "article": "die",
+      "de": "Rezeption",
+      "ar": "الاستقبال",
+      "example": "An der Rezeption erhält man den Schlüssel."
+    },
+    {
+      "id": "b2_schluesselkarte",
+      "article": "der",
+      "de": "Schlüsselkarte",
+      "ar": "بطاقة المفتاح",
+      "example": "Die Schlüsselkarte funktioniert nicht."
+    },
+    {
+      "id": "b2_stornieren",
+      "de": "stornieren",
+      "ar": "يلغي (حجزاً)",
+      "example": "Ich habe das Hotel storniert."
+    },
+    {
+      "id": "b2_erkunden",
+      "de": "erkunden",
+      "ar": "يستكشف",
+      "example": "Sie erkunden die Altstadt zu Fuß."
+    },
+    {
+      "id": "b2_reisebuero",
+      "article": "das",
+      "de": "Reisebüro",
+      "ar": "مكتب السفر",
+      "example": "Im Reisebüro bekommt man gute Beratung."
+    },
+    {
+      "id": "b2_reiseroute",
+      "article": "die",
+      "de": "Reiseroute",
+      "ar": "مسار الرحلة",
+      "example": "Die Reiseroute führt über vier Länder."
+    },
+    {
+      "id": "b2_reisedauer",
+      "article": "die",
+      "de": "Reisedauer",
+      "ar": "مدة الرحلة",
+      "example": "Die Reisedauer beträgt zwei Wochen."
+    },
+    {
+      "id": "b2_rundreise",
+      "article": "die",
+      "de": "Rundreise",
+      "ar": "الجولة السياحية الطويلة",
+      "example": "Die Rundreise durch Italien war toll."
+    },
+    {
+      "id": "b2_badeurlaub",
+      "article": "der",
+      "de": "Badeurlaub",
+      "ar": "إجازة البحر",
+      "example": "Der Badeurlaub war sehr entspannend."
+    },
+    {
+      "id": "b2_wellnesshotel",
+      "article": "das",
+      "de": "Wellnesshotel",
+      "ar": "فندق السبا",
+      "example": "Das Wellnesshotel hat einen großen Pool."
+    },
+    {
+      "id": "b2_tagesausflug",
+      "article": "der",
+      "de": "Tagesausflug",
+      "ar": "الرحلة النهارية",
+      "example": "Der Tagesausflug ans Meer war schön."
+    },
+    {
+      "id": "b2_eintrittskarte",
+      "article": "die",
+      "de": "Eintrittskarte",
+      "ar": "تذكرة الدخول",
+      "example": "Die Eintrittskarte kostet zehn Euro."
+    },
+    {
+      "id": "b2_audioguide",
+      "article": "der",
+      "de": "Audioguide",
+      "ar": "الدليل الصوتي",
+      "example": "Der Audioguide erklärt jedes Bild."
+    },
+    {
+      "id": "b2_reiseversicherung",
+      "article": "die",
+      "de": "Reiseversicherung",
+      "ar": "تأمين السفر",
+      "example": "Die Reiseversicherung deckt Krankheit ab."
+    },
+    {
+      "id": "b2_auslandskrankenversicherung",
+      "article": "die",
+      "de": "Auslandskrankenversicherung",
+      "ar": "تأمين المرض في الخارج",
+      "example": "Die Auslandskrankenversicherung ist Pflicht."
+    },
+    {
+      "id": "b2_abfahrt",
+      "article": "die",
+      "de": "Abfahrt",
+      "ar": "المغادرة",
+      "example": "Die Abfahrt des Zuges ist um neun."
+    },
+    {
+      "id": "b2_ankunft",
+      "article": "die",
+      "de": "Ankunft",
+      "ar": "الوصول",
+      "example": "Die Ankunft war pünktlich."
+    },
+    {
+      "id": "b2_bordkarte",
+      "article": "die",
+      "de": "Bordkarte",
+      "ar": "بطاقة الصعود للطائرة",
+      "example": "Die Bordkarte liegt im Handy."
+    },
+    {
+      "id": "b2_fensterplatz",
+      "article": "der",
+      "de": "Fensterplatz",
+      "ar": "المقعد بجانب النافذة",
+      "example": "Ich hätte gern einen Fensterplatz."
+    },
+    {
+      "id": "b2_mietwagen",
+      "article": "der",
+      "de": "Mietwagen",
+      "ar": "سيارة الإيجار",
+      "example": "Der Mietwagen war sehr sauber."
+    },
+    {
+      "id": "b2_ferienhaus",
+      "article": "das",
+      "de": "Ferienhaus",
+      "ar": "بيت الإجازة",
+      "example": "Das Ferienhaus liegt am See."
+    },
+    {
+      "id": "b2_wohnmobil",
+      "article": "das",
+      "de": "Wohnmobil",
+      "ar": "الكرفان السياحي",
+      "example": "Mit dem Wohnmobil reisen sie durch Skandinavien."
+    },
+    {
+      "id": "b2_schiffsreise",
+      "article": "die",
+      "de": "Schiffsreise",
+      "ar": "الرحلة بالسفينة",
+      "example": "Die Schiffsreise war sehr erholsam."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Funktionsverbgefüge (zur Verfügung stellen، in Betracht ziehen، zum Ausdruck bringen)",
+      "explain_ar": "في الكتابة الرسمية بنستخدم أفعال عامة (stellen، ziehen، bringen، kommen، stehen) مع اسم، وده اسمه Funktionsverbgefüge. المعنى بيكون في الاسم: zur Verfügung stellen = يوفر، in Betracht ziehen = يفكر في.",
+      "examples": [
+        {
+          "de": "Die Stadt stellt neue Busse zur Verfügung.",
+          "ar": "المدينة بتوفر أتوبيسات جديدة."
+        },
+        {
+          "de": "Wir ziehen eine Reise nach Italien in Betracht.",
+          "ar": "احنا بنفكر في رحلة لإيطاليا."
+        },
+        {
+          "de": "Er bringt seine Freude zum Ausdruck.",
+          "ar": "هو بيعبر عن فرحته."
+        }
+      ],
+      "table": [
+        [
+          "التركيب",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "zur Verfügung stellen",
+          "يوفر",
+          "Man stellt Karten zur Verfügung."
+        ],
+        [
+          "in Betracht ziehen",
+          "يفكر في / يأخذ في الاعتبار",
+          "Wir ziehen das in Betracht."
+        ],
+        [
+          "zum Ausdruck bringen",
+          "يعبر عن",
+          "Er bringt Dankbarkeit zum Ausdruck."
+        ]
+      ],
+      "tip_ar": "الفعل بيكون عام وبسيط، والمعنى الحقيقي في الاسم، فلازم تحفظ التركيبة كلها."
+    },
+    {
+      "title": "Verben mit Dativ und Akkusativ (jemandem etwas erklären)",
+      "explain_ar": "فيه أفعال بياخدوا شخص بالـ Dativ وشيء بالـ Akkusativ، زي erklären، empfehlen، zeigen، schenken، bringen. الشخص هو الـ Dativ والشيء هو الـ Akkusativ: Er empfiehlt mir das Hotel.",
+      "examples": [
+        {
+          "de": "Der Reiseführer erklärt den Touristen die Geschichte.",
+          "ar": "المرشد بيشرح للسياح التاريخ."
+        },
+        {
+          "de": "Ich empfehle dir diese Stadt.",
+          "ar": "أنا بنصحك بالمدينة دي."
+        },
+        {
+          "de": "Sie zeigt ihrem Freund das Museum.",
+          "ar": "هي بتوريّ صاحبها المتحف."
+        }
+      ],
+      "table": [
+        [
+          "الفعل",
+          "Dativ (شخص)",
+          "Akkusativ (شيء)"
+        ],
+        [
+          "erklären",
+          "den Touristen",
+          "die Geschichte"
+        ],
+        [
+          "empfehlen",
+          "mir",
+          "das Hotel"
+        ],
+        [
+          "zeigen",
+          "ihrem Freund",
+          "das Museum"
+        ]
+      ],
+      "tip_ar": "ترتيب الكلمات: الـ Dativ قبل الـ Akkusativ غالبًا لو الاسم اتكتب ككلمة: Ich empfehle dir das Hotel."
+    }
+  ],
+  "reading": {
+    "title": "Reisen mit Verantwortung",
+    "text": "Nachhaltiger Tourismus ist für viele Reisende zu einem wichtigen Kriterium geworden. Wer eine Städtereise plant, achtet heute oft darauf, mit der Bahn statt mit dem Flugzeug anzureisen und Unterkünfte mit einem Umweltzeichen zu wählen. Gleichzeitig klagen Städte wie Venedig oder Barcelona über Massentourismus, der Wohnraum verdrängt, Mieten in die Höhe treibt und die Infrastruktur stark belastet. Viele Stadtverwaltungen reagieren darauf mit Maßnahmen wie Besucherkontingenten, Kreuzfahrtbeschränkungen oder höheren Übernachtungssteuern. Reiseveranstalter werben ihrerseits mit Angeboten, die kleinere Gruppen und regionale Gastgeber in den Vordergrund stellen. Ob solche Angebote wirklich weniger Umweltschäden verursachen, ist unter Fachleuten umstritten, denn auch lange Anreisen in kleinen Gruppen können viel Energie verbrauchen. Ein Stadtplaner aus Lissabon meint, dass die Einnahmen aus der Steuer nur dann etwas bringen, wenn sie tatsächlich in bezahlbaren Wohnungen für Einheimische investiert werden. Einig sind sich die Experten jedoch darin, dass Reisende besser informiert sein sollten, bevor sie buchen. Wer sich vorher über Aufenthaltsregeln, Lärmschutz und die Wünsche der Einheimischen informiert, trägt dazu bei, dass Reisen für alle Beteiligten angenehm bleibt.",
+    "questions": [
+      {
+        "q": "Worauf achten viele Reisende heute bei der Planung?",
+        "options": [
+          "Sie reisen lieber mit der Bahn und wählen umweltfreundliche Unterkünfte.",
+          "Sie suchen nur Hotels direkt am Flughafen.",
+          "Sie vermeiden jede Form von Unterkunft."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum klagen manche Städte über Touristen?",
+        "options": [
+          "Die Touristen bleiben zu lange in den Hotels.",
+          "Massentourismus verdrängt Wohnraum, treibt Mieten hoch und belastet die Infrastruktur.",
+          "Es gibt zu wenige Museen für Besucher."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie reagieren viele Stadtverwaltungen darauf?",
+        "options": [
+          "Mit einem vollständigen Verbot aller Reisen.",
+          "Mit kostenlosen Eintrittskarten für alle.",
+          "Mit Besucherkontingenten, Kreuzfahrtbeschränkungen oder höheren Übernachtungssteuern."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was ist unter Fachleuten umstritten?",
+        "options": [
+          "Ob kleine Gruppen wirklich weniger Umweltschäden verursachen.",
+          "Ob Hotels Frühstück anbieten sollten.",
+          "Ob Städte überhaupt Steuern erheben dürfen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was meint der Stadtplaner aus Lissabon zur Steuer?",
+        "options": [
+          "Sie sollte abgeschafft werden, weil sie Touristen abschreckt.",
+          "Sie bringt nur etwas, wenn das Geld in bezahlbare Wohnungen für Einheimische fließt.",
+          "Sie hilft nur den Reiseveranstaltern."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Die Stadt ___ neue Busse zur Verfügung.",
+      "options": [
+        "stellt",
+        "stellen",
+        "gestellt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir ziehen eine Reise nach Italien in ___.",
+      "options": [
+        "Betrachte",
+        "Betracht",
+        "betrachten"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er bringt seine Freude zum ___.",
+      "options": [
+        "ausdrücken",
+        "ausgedrückt",
+        "Ausdruck"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Reiseführer ___ den Touristen die Geschichte.",
+      "options": [
+        "erklärt",
+        "erklären",
+        "erklärte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ dir diese Stadt.",
+      "options": [
+        "empfiehlst",
+        "empfehle",
+        "empfehlen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir ___ den Flug für Juli.",
+      "options": [
+        "buchst",
+        "gebucht",
+        "buchen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die beste ___ ist der Frühling.",
+      "options": [
+        "Reisezeit",
+        "reisen",
+        "gereist"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ___ war verloren gegangen.",
+      "options": [
+        "gepackt",
+        "Gepäck",
+        "packen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das ___ muss vor der Reise beantragt werden.",
+      "options": [
+        "Visa",
+        "Visen",
+        "Visum"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Zug hatte eine ___ von zwanzig Minuten.",
+      "options": [
+        "verspäten",
+        "Verspätung",
+        "verspätet"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Durchsage: Stadtführung am Hafen",
+    "type": "Ankündigung",
+    "segments": [
+      {
+        "s": "Stimme vom Band",
+        "t": "Liebe Gäste, herzlich willkommen zur Stadtführung Hafen und Speicherstadt. Die Führung beginnt um vierzehn Uhr am Informationsstand vor dem Rathaus."
+      },
+      {
+        "s": "Stimme vom Band",
+        "t": "Bitte beachten Sie: Wegen der Bauarbeiten am Kai müssen wir den Weg ändern. Wir gehen nicht über die Hauptbrücke, sondern über den Uferweg am Fluss."
+      },
+      {
+        "s": "Stimme vom Band",
+        "t": "Die Führung dauert etwa zwei Stunden und ist nur auf Deutsch und Englisch verfügbar. Für Gruppen über fünfzehn Personen bitten wir um eine vorherige Anmeldung."
+      },
+      {
+        "s": "Stimme vom Band",
+        "t": "Aus Rücksicht auf die Anwohner bitten wir Sie, in den Wohnstraßen leise zu sprechen und keinen Müll auf den Boden zu werfen. Die Mülleimer finden Sie an jeder Ecke."
+      },
+      {
+        "s": "Stimme vom Band",
+        "t": "Wenn Sie Fragen haben, wenden Sie sich bitte an unsere Mitarbeiterin mit der gelben Weste. Wir wünschen Ihnen einen schönen Nachmittag in unserer Stadt."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Wo beginnt die Stadtführung?",
+        "options": [
+          "Am Informationsstand vor dem Rathaus.",
+          "Am Bahnhof.",
+          "Am Hafenkai."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum wird der Weg geändert?",
+        "options": [
+          "Wegen eines Konzerts auf der Brücke.",
+          "Wegen eines Unwetters.",
+          "Wegen Bauarbeiten am Kai."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was gilt für Gruppen über fünfzehn Personen?",
+        "options": [
+          "Sie zahlen einen höheren Preis.",
+          "Sie müssen sich vorher anmelden.",
+          "Sie dürfen nicht über den Uferweg gehen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Worum bittet die Stimme aus Rücksicht auf die Anwohner?",
+        "options": [
+          "Nicht zu fotografieren.",
+          "Nur in Gruppen durch die Straßen zu gehen.",
+          "Leise zu sein und keinen Müll wegzuwerfen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Woran erkennt man die Ansprechpartnerin?",
+        "options": [
+          "An einem roten Schirm.",
+          "An ihrer gelben Weste.",
+          "An einem Schild mit dem Stadtwappen."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

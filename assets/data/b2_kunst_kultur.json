@@ -1,0 +1,573 @@
+{
+  "id": "b2_kunst_kultur",
+  "level": "B2",
+  "title": "Kunst und Kultur",
+  "source": "original",
+  "lessons": [
+    "Malerei und Skulptur",
+    "Theater und Film",
+    "Musik und Literatur"
+  ],
+  "words": [
+    {
+      "id": "b2_kunst",
+      "article": "die",
+      "de": "Kunst",
+      "ar": "الفن",
+      "example": "Die Kunst bewegt viele Menschen."
+    },
+    {
+      "id": "b2_kuenstler",
+      "article": "der",
+      "de": "Künstler",
+      "ar": "الفنان",
+      "example": "Der Künstler stellt im Museum aus."
+    },
+    {
+      "id": "b2_kuenstlerin",
+      "article": "die",
+      "de": "Künstlerin",
+      "ar": "الفنانة",
+      "example": "Die Künstlerin malt große Bilder."
+    },
+    {
+      "id": "b2_gemaelde",
+      "article": "das",
+      "de": "Gemälde",
+      "ar": "اللوحة الزيتية",
+      "example": "Das Gemälde hängt im Saal."
+    },
+    {
+      "id": "b2_skulptur",
+      "article": "die",
+      "de": "Skulptur",
+      "ar": "التمثال النحتي",
+      "example": "Die Skulptur steht im Park."
+    },
+    {
+      "id": "b2_bildhauerei",
+      "article": "die",
+      "de": "Bildhauerei",
+      "ar": "فن النحت",
+      "example": "Die Bildhauerei ist sehr alt."
+    },
+    {
+      "id": "b2_fotografie",
+      "article": "die",
+      "de": "Fotografie",
+      "ar": "فن التصوير",
+      "example": "Die Fotografie hat sich stark verändert."
+    },
+    {
+      "id": "b2_galerie",
+      "article": "die",
+      "de": "Galerie",
+      "ar": "صالة العرض",
+      "example": "Die Galerie zeigt junge Künstler."
+    },
+    {
+      "id": "b2_inszenierung",
+      "article": "die",
+      "de": "Inszenierung",
+      "ar": "الإخراج المسرحي",
+      "example": "Die Inszenierung war sehr mutig."
+    },
+    {
+      "id": "b2_regisseur",
+      "article": "der",
+      "de": "Regisseur",
+      "ar": "المخرج",
+      "example": "Der Regisseur hat einen Preis bekommen."
+    },
+    {
+      "id": "b2_schauspieler",
+      "article": "der",
+      "de": "Schauspieler",
+      "ar": "الممثل",
+      "example": "Der Schauspieler spielt die Hauptrolle."
+    },
+    {
+      "id": "b2_schauspielerin",
+      "article": "die",
+      "de": "Schauspielerin",
+      "ar": "الممثلة",
+      "example": "Die Schauspielerin war sehr überzeugend."
+    },
+    {
+      "id": "b2_hauptrolle",
+      "article": "die",
+      "de": "Hauptrolle",
+      "ar": "الدور الرئيسي",
+      "example": "Sie hat die Hauptrolle im Film."
+    },
+    {
+      "id": "b2_drehbuch",
+      "article": "das",
+      "de": "Drehbuch",
+      "ar": "السيناريو",
+      "example": "Das Drehbuch wurde mehrmals überarbeitet."
+    },
+    {
+      "id": "b2_roman",
+      "article": "der",
+      "de": "Roman",
+      "ar": "الرواية",
+      "example": "Der Roman erzählt eine Familiengeschichte."
+    },
+    {
+      "id": "b2_lyrik",
+      "article": "die",
+      "de": "Lyrik",
+      "ar": "الشعر",
+      "example": "Die Lyrik spricht die Gefühle an."
+    },
+    {
+      "id": "b2_gedicht",
+      "article": "das",
+      "de": "Gedicht",
+      "ar": "القصيدة",
+      "example": "Das Gedicht hat sechs Strophen."
+    },
+    {
+      "id": "b2_autor",
+      "article": "der",
+      "de": "Autor",
+      "ar": "المؤلف",
+      "example": "Der Autor schreibt über die Heimat."
+    },
+    {
+      "id": "b2_autorin",
+      "article": "die",
+      "de": "Autorin",
+      "ar": "المؤلفة",
+      "example": "Die Autorin erhielt den Literaturpreis."
+    },
+    {
+      "id": "b2_handlung",
+      "article": "die",
+      "de": "Handlung",
+      "ar": "الحبكة",
+      "example": "Die Handlung des Films ist spannend."
+    },
+    {
+      "id": "b2_figur",
+      "article": "die",
+      "de": "Figur",
+      "ar": "الشخصية (في العمل)",
+      "example": "Die Figur entwickelt sich im Laufe der Geschichte."
+    },
+    {
+      "id": "b2_aesthetik",
+      "article": "die",
+      "de": "Ästhetik",
+      "ar": "علم الجمال",
+      "example": "Die Ästhetik des Gebäudes ist klar."
+    },
+    {
+      "id": "b2_epoche",
+      "article": "die",
+      "de": "Epoche",
+      "ar": "العصر",
+      "example": "Die Epoche der Romantik war wichtig."
+    },
+    {
+      "id": "b2_stroemung",
+      "article": "die",
+      "de": "Strömung",
+      "ar": "التيار الفني",
+      "example": "Die Strömung hat viele Anhänger."
+    },
+    {
+      "id": "b2_oper",
+      "article": "die",
+      "de": "Oper",
+      "ar": "الأوبرا",
+      "example": "Die Oper beginnt um acht Uhr."
+    },
+    {
+      "id": "b2_orchester",
+      "article": "das",
+      "de": "Orchester",
+      "ar": "الفرقة الموسيقية",
+      "example": "Das Orchester spielt Beethoven."
+    },
+    {
+      "id": "b2_komponist",
+      "article": "der",
+      "de": "Komponist",
+      "ar": "الملحن",
+      "example": "Der Komponist schrieb neun Sinfonien."
+    },
+    {
+      "id": "b2_komposition",
+      "article": "die",
+      "de": "Komposition",
+      "ar": "التأليف الموسيقي",
+      "example": "Die Komposition ist sehr komplex."
+    },
+    {
+      "id": "b2_geige",
+      "article": "die",
+      "de": "Geige",
+      "ar": "الكمان",
+      "example": "Die Geige klingt sehr warm."
+    },
+    {
+      "id": "b2_rhythmus",
+      "article": "der",
+      "de": "Rhythmus",
+      "ar": "الإيقاع",
+      "example": "Der Rhythmus des Liedes ist schnell."
+    },
+    {
+      "id": "b2_melodie",
+      "article": "die",
+      "de": "Melodie",
+      "ar": "اللحن",
+      "example": "Die Melodie blieb mir im Kopf."
+    },
+    {
+      "id": "b2_buehne",
+      "article": "die",
+      "de": "Bühne",
+      "ar": "المسرح (المكان)",
+      "example": "Die Bühne ist heute beleuchtet."
+    },
+    {
+      "id": "b2_publikum",
+      "article": "das",
+      "de": "Publikum",
+      "ar": "الجمهور",
+      "example": "Das Publikum applaudierte lange."
+    },
+    {
+      "id": "b2_rezension",
+      "article": "die",
+      "de": "Rezension",
+      "ar": "المراجعة النقدية",
+      "example": "Die Rezension erschien in der Zeitung."
+    },
+    {
+      "id": "b2_kulturzentrum",
+      "article": "das",
+      "de": "Kulturzentrum",
+      "ar": "المركز الثقافي",
+      "example": "Das Kulturzentrum bietet Kurse an."
+    },
+    {
+      "id": "b2_kulturfoerderung",
+      "article": "die",
+      "de": "Kulturförderung",
+      "ar": "دعم الثقافة",
+      "example": "Die Kulturförderung wurde erhöht."
+    },
+    {
+      "id": "b2_ausstellen",
+      "de": "ausstellen",
+      "ar": "يعرض",
+      "example": "Sie stellt ihre Bilder aus."
+    },
+    {
+      "id": "b2_inszenieren",
+      "de": "inszenieren",
+      "ar": "يخرج (مسرحياً)",
+      "example": "Er inszeniert das Stück neu."
+    },
+    {
+      "id": "b2_komponieren",
+      "de": "komponieren",
+      "ar": "يؤلف (موسيقى)",
+      "example": "Sie komponiert seit zehn Jahren."
+    },
+    {
+      "id": "b2_vortragen",
+      "de": "vortragen",
+      "ar": "يلقي / يعزف",
+      "example": "Der Schüler trug ein Gedicht vor."
+    },
+    {
+      "id": "b2_rezensieren",
+      "de": "rezensieren",
+      "ar": "ينقد / يراجع",
+      "example": "Der Kritiker rezensiert das Buch."
+    },
+    {
+      "id": "b2_sich_begeistern",
+      "de": "sich begeistern",
+      "ar": "ينبهر / يتحمس",
+      "example": "Das Publikum begeistert sich für Musik."
+    },
+    {
+      "id": "b2_interpretieren",
+      "de": "interpretieren",
+      "ar": "يفسّر",
+      "example": "Man kann das Bild unterschiedlich interpretieren."
+    },
+    {
+      "id": "b2_choreografie",
+      "article": "die",
+      "de": "Choreografie",
+      "ar": "التصميم الحركي",
+      "example": "Die Choreografie war sehr ausdrucksstark."
+    },
+    {
+      "id": "b2_lesung",
+      "article": "die",
+      "de": "Lesung",
+      "ar": "القراءة العامة",
+      "example": "Die Lesung war gut besucht."
+    },
+    {
+      "id": "b2_bildband",
+      "article": "der",
+      "de": "Bildband",
+      "ar": "كتاب مصور",
+      "example": "Der Bildband zeigt alte Fotos."
+    },
+    {
+      "id": "b2_kunstwerk",
+      "article": "das",
+      "de": "Kunstwerk",
+      "ar": "العمل الفني",
+      "example": "Das Kunstwerk ist unbezahlbar."
+    },
+    {
+      "id": "b2_buehnenbild",
+      "article": "die",
+      "de": "Bühnenbild",
+      "ar": "الديكور المسرحي",
+      "example": "Das Bühnenbild war sehr modern."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Modalpartikeln (ja، doch، eben، halt، denn، wohl)",
+      "explain_ar": "الـ Modalpartikeln كلمات صغيرة مالهاش معنى لوحدها، بس بتضيف إحساس للكلام: ja (أنت عارف / معروف)، doch (بس / صح)، eben (يعني / خلاص)، halt (يعني / كده)، denn (بتاعة السؤال)، wohl (غالبًا / يمكن). بتيجي في وسط الجملة بعد الفاعل غالبًا.",
+      "examples": [
+        {
+          "de": "Das ist ja interessant!",
+          "ar": "ده فعلاً مثير للاهتمام، عارف."
+        },
+        {
+          "de": "Komm doch mit ins Museum!",
+          "ar": "طب تعالى معايا المتحف بس!"
+        },
+        {
+          "de": "Das ist eben so.",
+          "ar": "ده يعني كده خلاص."
+        },
+        {
+          "de": "Wo ist denn der Schlüssel?",
+          "ar": "هو المفتاح فين بالظبط؟"
+        }
+      ],
+      "table": [
+        [
+          "الكلمة",
+          "الإحساس",
+          "مثال"
+        ],
+        [
+          "ja",
+          "أنت عارف / معروف",
+          "Das ist ja klar."
+        ],
+        [
+          "doch",
+          "تشجيع / اعتراض ناعم",
+          "Komm doch!"
+        ],
+        [
+          "denn",
+          "سؤال فيه استغراب",
+          "Was denn?"
+        ],
+        [
+          "wohl",
+          "تخمين",
+          "Er ist wohl müde."
+        ]
+      ],
+      "tip_ar": "الـ Partikeln بتتقال في الكلام أكتر من الكتابة، بس فهمها مهم جدًا لما تسمع أو تقرأ حوار."
+    },
+    {
+      "title": "Wunschsätze mit Konjunktiv II (hätte ich doch، wenn nur)",
+      "explain_ar": "عشان نعبر عن أمنية أو ندم: hätte ich doch + Partizip II للماضي، وwenn nur + Konjunktiv II للحاضر. جملة التمني بتبدأ بالفعل في الأول أو بـ wenn nur.",
+      "examples": [
+        {
+          "de": "Hätte ich doch früher angefangen!",
+          "ar": "ياريتني بدأت بدري!"
+        },
+        {
+          "de": "Wenn ich nur mehr Zeit hätte!",
+          "ar": "ياريت كان عندي وقت أكتر!"
+        },
+        {
+          "de": "Wäre ich doch nicht gegangen!",
+          "ar": "ياريتني ماكنتش مشيت!"
+        }
+      ],
+      "table": [
+        [
+          "النوع",
+          "الصيغة",
+          "مثال"
+        ],
+        [
+          "أمنية في الحاضر",
+          "wenn nur + Konjunktiv II",
+          "Wenn ich nur Zeit hätte!"
+        ],
+        [
+          "ندم على الماضي",
+          "hätte/wäre doch + Partizip II",
+          "Hätte ich doch gefragt!"
+        ]
+      ],
+      "tip_ar": "doch هنا بتقوي الندم أو الأمنية، ومش بتعني \"لكن\" زي في الجمل العادية."
+    }
+  ],
+  "reading": {
+    "title": "Ein Museum öffnet sich",
+    "text": "Das städtische Museum hat nach einer dreijährigen Umbauphase wiedereröffnet. Die Architektin hatte vorgeschlagen, die alten Säle nicht vollständig zu verändern, sondern sie behutsam mit moderner Technik zu ergänzen. Besucher können nun bestimmte Gemälde per Tablet genauer betrachten, während Hintergrundinformationen zu den Künstlern über Audioguides abrufbar sind. Die Kuratorin erklärt, das Ziel sei, auch jüngere Menschen anzusprechen, ohne die Sammlung zu verfälschen. Manche Kritiker bemängeln allerdings, dass die digitalen Angebote die Konzentration vor den Originalen stören. Andere loben vor allem die Barrierefreiheit, die nach dem Umbau deutlich verbessert wurde. Das Museum plant nun eine Sonderausstellung, in der zeitgenössische Künstler auf die Werke der Sammlung reagieren sollen. Ein wichtiger Teil des Projekts ist außerdem eine Werkstatt für Schulklassen, in der die Kinder selbst Bilder entwerfen. Die Lehrer loben, dass die Schüler dabei lernen, Kunst nicht nur zu betrachten, sondern auch zu verstehen, wie sie entsteht. Der Eintritt für Jugendliche bleibt deshalb kostenlos.",
+    "questions": [
+      {
+        "q": "Was wurde beim Umbau gemacht?",
+        "options": [
+          "Die alten Säle wurden behutsam mit moderner Technik ergänzt.",
+          "Die alten Säle wurden komplett abgerissen.",
+          "Die Sammlung wurde in ein anderes Gebäude verlegt."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wozu dienen die Tablets?",
+        "options": [
+          "Besucher können Eintrittskarten online kaufen.",
+          "Besucher können Gemälde genauer betrachten.",
+          "Die Aufseher können Besucher zählen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ist das Ziel der Kuratorin?",
+        "options": [
+          "Die Sammlung zu verkaufen, um den Umbau zu bezahlen.",
+          "Nur Fachleute als Besucher zu gewinnen.",
+          "Jüngere Menschen anzusprechen, ohne die Sammlung zu verfälschen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was kritisieren manche Besucher?",
+        "options": [
+          "Die digitalen Angebote lenken von den Originalen ab.",
+          "Die Eintrittspreise sind zu hoch.",
+          "Die Räume sind zu dunkel für Fotos."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was plant das Museum?",
+        "options": [
+          "Die Schließung des Museums für einen weiteren Umbau.",
+          "Eine Ausstellung, in der moderne Künstler auf die Sammlung reagieren.",
+          "Eine Reise der Sammlung in andere Städte."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Komm ___ mit ins Museum!",
+      "options": [
+        "doch",
+        "denn",
+        "wohl"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ist ___ klar, oder nicht?",
+      "options": [
+        "doch",
+        "ja",
+        "halt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er ist ___ müde nach der Arbeit.",
+      "options": [
+        "eben",
+        "denn",
+        "wohl"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wenn ich ___ mehr Zeit hätte!",
+      "options": [
+        "nur",
+        "doch",
+        "eben"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Hätte ich ___ früher angefangen!",
+      "options": [
+        "wohl",
+        "doch",
+        "ja"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Künstlerin ___ Gemälde aus den letzten Jahren.",
+      "options": [
+        "zeigen",
+        "gezeigt",
+        "zeigte"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Skulptur war aus Holz ___.",
+      "options": [
+        "gefertigt",
+        "fertigen",
+        "gefertigte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Publikum war ___.",
+      "options": [
+        "begeisterung",
+        "begeistert",
+        "begeistern"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Roman ___ eine Familiengeschichte.",
+      "options": [
+        "erzählen",
+        "erzählte",
+        "erzählt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ___ ist seit Jahrhunderten bekannt.",
+      "options": [
+        "kulturell",
+        "Kulturerbe",
+        "kultiviert"
+      ],
+      "answer": 1
+    }
+  ]
+}

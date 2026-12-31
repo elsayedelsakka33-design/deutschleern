@@ -1,0 +1,434 @@
+{
+  "id": "a1_unterwegs",
+  "level": "A1",
+  "title": "Unterwegs",
+  "source": "original",
+  "lessons": [
+    "Verkehrsmittel",
+    "Wohin fährst du?",
+    "Am Bahnhof"
+  ],
+  "words": [
+    {
+      "id": "a1_bus",
+      "article": "der",
+      "de": "Bus",
+      "ar": "الأتوبيس",
+      "example": "Ich fahre mit dem Bus."
+    },
+    {
+      "id": "a1_auto",
+      "article": "das",
+      "de": "Auto",
+      "ar": "السيارة",
+      "example": "Das Auto ist neu."
+    },
+    {
+      "id": "a1_fahrrad",
+      "article": "das",
+      "de": "Fahrrad",
+      "ar": "الدراجة",
+      "example": "Mein Bruder fährt Fahrrad."
+    },
+    {
+      "id": "a1_fahren",
+      "de": "fahren",
+      "ar": "يقود / يسافر",
+      "example": "Er fährt nach Alexandria."
+    },
+    {
+      "id": "a1_bahnhof",
+      "article": "der",
+      "de": "Bahnhof",
+      "ar": "المحطة",
+      "example": "Der Bahnhof ist groß."
+    },
+    {
+      "id": "a1_strasse",
+      "article": "die",
+      "de": "Straße",
+      "ar": "الشارع",
+      "example": "Die Straße ist lang."
+    },
+    {
+      "id": "a1_ticket",
+      "article": "das",
+      "de": "Ticket",
+      "ar": "التذكرة",
+      "example": "Das Ticket ist billig."
+    },
+    {
+      "id": "a1_mit",
+      "de": "mit",
+      "ar": "بـ / مع",
+      "example": "Ich fahre mit dem Auto."
+    },
+    {
+      "id": "a1_rechts",
+      "de": "rechts",
+      "ar": "يمين",
+      "example": "Der Bahnhof ist rechts."
+    },
+    {
+      "id": "a1_zug",
+      "article": "der",
+      "de": "Zug",
+      "ar": "القطر",
+      "example": "Der Zug kommt um acht."
+    },
+    {
+      "id": "a1_ubahn",
+      "article": "die",
+      "de": "U-Bahn",
+      "ar": "المترو",
+      "example": "Ich fahre mit der U-Bahn."
+    },
+    {
+      "id": "a1_flugzeug",
+      "article": "das",
+      "de": "Flugzeug",
+      "ar": "الطيارة",
+      "example": "Das Flugzeug ist groß."
+    },
+    {
+      "id": "a1_taxi",
+      "article": "das",
+      "de": "Taxi",
+      "ar": "التاكسي",
+      "example": "Ich nehme ein Taxi."
+    },
+    {
+      "id": "a1_flughafen",
+      "article": "der",
+      "de": "Flughafen",
+      "ar": "المطار",
+      "example": "Der Flughafen ist weit."
+    },
+    {
+      "id": "a1_haltestelle",
+      "article": "die",
+      "de": "Haltestelle",
+      "ar": "المحطة (الأتوبيس)",
+      "example": "Die Haltestelle ist hier."
+    },
+    {
+      "id": "a1_weg",
+      "article": "der",
+      "de": "Weg",
+      "ar": "الطريق",
+      "example": "Das ist ein langer Weg."
+    },
+    {
+      "id": "a1_geradeaus",
+      "de": "geradeaus",
+      "ar": "على طول",
+      "example": "Gehen Sie geradeaus."
+    },
+    {
+      "id": "a1_ampel",
+      "article": "die",
+      "de": "Ampel",
+      "ar": "الإشارة",
+      "example": "Die Ampel ist rot."
+    },
+    {
+      "id": "a1_kreuzung",
+      "article": "die",
+      "de": "Kreuzung",
+      "ar": "التقاطع",
+      "example": "An der Kreuzung links."
+    },
+    {
+      "id": "a1_brucke",
+      "article": "die",
+      "de": "Brücke",
+      "ar": "الكوبري",
+      "example": "Die Brücke ist lang."
+    },
+    {
+      "id": "a1_parkplatz",
+      "article": "der",
+      "de": "Parkplatz",
+      "ar": "موقف العربيات",
+      "example": "Der Parkplatz ist neben dem Bahnhof."
+    },
+    {
+      "id": "a1_fliegen",
+      "de": "fliegen",
+      "ar": "يطير",
+      "example": "Wir fliegen nach Berlin."
+    },
+    {
+      "id": "a1_einsteigen",
+      "de": "einsteigen",
+      "ar": "يركب",
+      "example": "Wir steigen in den Bus ein."
+    },
+    {
+      "id": "a1_aussteigen",
+      "de": "aussteigen",
+      "ar": "ينزل",
+      "example": "Ich steige hier aus."
+    },
+    {
+      "id": "a1_ankommen",
+      "de": "ankommen",
+      "ar": "يوصل",
+      "example": "Der Zug kommt pünktlich an."
+    },
+    {
+      "id": "a1_nah",
+      "de": "nah",
+      "ar": "قريب",
+      "example": "Die Schule ist nah."
+    },
+    {
+      "id": "a1_weit",
+      "de": "weit",
+      "ar": "بعيد",
+      "example": "Der Flughafen ist weit."
+    },
+    {
+      "id": "a1_links",
+      "de": "links",
+      "ar": "شمال / يسار",
+      "example": "Die Apotheke ist links."
+    },
+    {
+      "id": "a1_punktlich",
+      "de": "pünktlich",
+      "ar": "في معاده",
+      "example": "Der Bus ist pünktlich."
+    },
+    {
+      "id": "a1_strassenbahn",
+      "article": "die",
+      "de": "Straßenbahn",
+      "ar": "الترام",
+      "example": "Die Straßenbahn fährt schnell."
+    },
+    {
+      "id": "a1_platz",
+      "article": "der",
+      "de": "Platz",
+      "ar": "المكان / الكرسي",
+      "example": "Ist dieser Platz frei?"
+    },
+    {
+      "id": "a1_frei",
+      "de": "frei",
+      "ar": "فاضي",
+      "example": "Der Platz ist frei."
+    },
+    {
+      "id": "a1_reise",
+      "article": "die",
+      "de": "Reise",
+      "ar": "الرحلة",
+      "example": "Die Reise ist lang."
+    },
+    {
+      "id": "a1_bahnsteig",
+      "article": "der",
+      "de": "Bahnsteig",
+      "ar": "الرصيف",
+      "example": "Der Zug steht am Bahnsteig 3."
+    },
+    {
+      "id": "a1_verspatung",
+      "article": "die",
+      "de": "Verspätung",
+      "ar": "التأخير",
+      "example": "Der Zug hat Verspätung."
+    },
+    {
+      "id": "a1_fahrplan",
+      "article": "der",
+      "de": "Fahrplan",
+      "ar": "جدول المواعيد",
+      "example": "Der Fahrplan ist hier."
+    },
+    {
+      "id": "a1_reisepass",
+      "article": "der",
+      "de": "Reisepass",
+      "ar": "الباسبور",
+      "example": "Mein Reisepass ist im Koffer."
+    },
+    {
+      "id": "a1_koffer",
+      "article": "der",
+      "de": "Koffer",
+      "ar": "الشنطة الكبيرة",
+      "example": "Der Koffer ist schwer."
+    },
+    {
+      "id": "a1_schwer",
+      "de": "schwer",
+      "ar": "تقيل",
+      "example": "Der Koffer ist schwer."
+    },
+    {
+      "id": "a1_leicht",
+      "de": "leicht",
+      "ar": "خفيف",
+      "example": "Die Tasche ist leicht."
+    },
+    {
+      "id": "a1_gerade",
+      "de": "gerade",
+      "ar": "مستقيم",
+      "example": "Die Straße ist gerade."
+    },
+    {
+      "id": "a1_richtung",
+      "article": "die",
+      "de": "Richtung",
+      "ar": "الاتجاه",
+      "example": "In welche Richtung?"
+    },
+    {
+      "id": "a1_wohin",
+      "de": "wohin",
+      "ar": "لفين",
+      "example": "Wohin fährst du?"
+    },
+    {
+      "id": "a1_zuruck",
+      "de": "zurück",
+      "ar": "راجع",
+      "example": "Ich fahre zurück."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "mit + Verkehrsmittel",
+      "note_ar": "بعد mit بنقول dem للمذكر والمحايد، و der للمؤنث: mit dem Bus، mit der Bahn.",
+      "examples": [
+        "mit dem Bus",
+        "mit dem Auto",
+        "mit der Bahn"
+      ]
+    },
+    {
+      "title": "fahren",
+      "note_ar": "الفعل ده بيتغير في du و er: ich fahre، du fährst، er fährt.",
+      "table": [
+        [
+          "",
+          "fahren"
+        ],
+        [
+          "ich",
+          "fahre"
+        ],
+        [
+          "du",
+          "fährst"
+        ],
+        [
+          "er/sie",
+          "fährt"
+        ]
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Der Weg zur Arbeit",
+    "text": "Am Morgen fahre ich mit dem Bus zur Arbeit. Mein Bruder fährt mit dem Fahrrad zur Schule. Das Ticket ist billig. Der Bahnhof ist rechts von der Straße.",
+    "questions": [
+      {
+        "q": "Wie fährt die Person zur Arbeit?",
+        "options": [
+          "mit dem Auto",
+          "mit dem Bus",
+          "mit dem Fahrrad"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie fährt der Bruder zur Schule?",
+        "options": [
+          "mit dem Bus",
+          "mit der Bahn",
+          "mit dem Fahrrad"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich fahre mit ___ Bus.",
+      "options": [
+        "dem",
+        "der",
+        "den"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ mit dem Auto.",
+      "options": [
+        "fahre",
+        "fährt",
+        "fahren"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Gegenteil von «links» ist:",
+      "options": [
+        "Straße",
+        "Bus",
+        "rechts"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Bus hält an der ___.",
+      "options": [
+        "Haltestelle",
+        "Haltestellen",
+        "Halt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich fahre mit dem ___ zur Arbeit.",
+      "options": [
+        "Zugs",
+        "Zug",
+        "Zuge"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Ampel ist ___.",
+      "options": [
+        "rote",
+        "rotes",
+        "rot"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Gegenteil von «nah» ist ___.",
+      "options": [
+        "weit",
+        "klein",
+        "neu"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ am Flughafen aus.",
+      "options": [
+        "steigst",
+        "steige",
+        "steigt"
+      ],
+      "answer": 1
+    }
+  ]
+}

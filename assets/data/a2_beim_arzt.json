@@ -1,0 +1,540 @@
+{
+  "id": "a2_beim_arzt",
+  "level": "A2",
+  "title": "Beim Arzt",
+  "source": "original",
+  "lessons": [
+    "Symptome beschreiben",
+    "In der Praxis",
+    "Medikamente und Rat"
+  ],
+  "words": [
+    {
+      "id": "a2_rezept",
+      "article": "das",
+      "de": "Rezept",
+      "ar": "الروشتة",
+      "example": "Der Arzt schreibt ein Rezept."
+    },
+    {
+      "id": "a2_sprechstunde",
+      "article": "die",
+      "de": "Sprechstunde",
+      "ar": "ساعة الكشف",
+      "example": "Die Sprechstunde beginnt um neun."
+    },
+    {
+      "id": "a2_wartezimmer",
+      "article": "das",
+      "de": "Wartezimmer",
+      "ar": "صالة الانتظار",
+      "example": "Das Wartezimmer ist heute voll."
+    },
+    {
+      "id": "a2_patient",
+      "article": "der",
+      "de": "Patient",
+      "ar": "المريض",
+      "example": "Der Patient wartet im Wartezimmer."
+    },
+    {
+      "id": "a2_patientin",
+      "article": "die",
+      "de": "Patientin",
+      "ar": "المريضة",
+      "example": "Die Patientin ist sehr müde."
+    },
+    {
+      "id": "a2_untersuchen",
+      "de": "untersuchen",
+      "ar": "يكشف على",
+      "example": "Der Arzt untersucht mich."
+    },
+    {
+      "id": "a2_untersuchung",
+      "article": "die",
+      "de": "Untersuchung",
+      "ar": "الكشف الطبي",
+      "example": "Die Untersuchung dauert nicht lange."
+    },
+    {
+      "id": "a2_roentgenbild",
+      "article": "das",
+      "de": "Röntgenbild",
+      "ar": "صورة الأشعة",
+      "example": "Das Röntgenbild zeigt nichts Schlimmes."
+    },
+    {
+      "id": "a2_diagnose",
+      "article": "die",
+      "de": "Diagnose",
+      "ar": "التشخيص",
+      "example": "Die Diagnose ist klar."
+    },
+    {
+      "id": "a2_symptom",
+      "article": "das",
+      "de": "Symptom",
+      "ar": "العرض المرضي",
+      "example": "Fieber ist ein Symptom."
+    },
+    {
+      "id": "a2_erkaeltung",
+      "article": "die",
+      "de": "Erkältung",
+      "ar": "البرد / الزكام",
+      "example": "Ich habe eine Erkältung."
+    },
+    {
+      "id": "a2_grippe",
+      "article": "die",
+      "de": "Grippe",
+      "ar": "الإنفلونزا",
+      "example": "Meine Schwester hat die Grippe."
+    },
+    {
+      "id": "a2_schwindel",
+      "article": "der",
+      "de": "Schwindel",
+      "ar": "الدوخة",
+      "example": "Ich habe Schwindel."
+    },
+    {
+      "id": "a2_uebelkeit",
+      "article": "die",
+      "de": "Übelkeit",
+      "ar": "الغثيان",
+      "example": "Ich habe Übelkeit."
+    },
+    {
+      "id": "a2_allergie",
+      "article": "die",
+      "de": "Allergie",
+      "ar": "الحساسية",
+      "example": "Ich habe eine Allergie gegen Nüsse."
+    },
+    {
+      "id": "a2_verletzung",
+      "article": "die",
+      "de": "Verletzung",
+      "ar": "الإصابة",
+      "example": "Die Verletzung ist nicht schlimm."
+    },
+    {
+      "id": "a2_sich_verletzen",
+      "de": "sich verletzen",
+      "ar": "يتصاب",
+      "example": "Ich habe mich am Knie verletzt."
+    },
+    {
+      "id": "a2_wunde",
+      "article": "die",
+      "de": "Wunde",
+      "ar": "الجرح",
+      "example": "Die Wunde blutet."
+    },
+    {
+      "id": "a2_bluten",
+      "de": "bluten",
+      "ar": "ينزف",
+      "example": "Die Nase blutet."
+    },
+    {
+      "id": "a2_schlimm",
+      "de": "schlimm",
+      "ar": "وحش / خطير",
+      "example": "Das ist nicht so schlimm."
+    },
+    {
+      "id": "a2_gefaehrlich",
+      "de": "gefährlich",
+      "ar": "خطير",
+      "example": "Die Krankheit ist gefährlich."
+    },
+    {
+      "id": "a2_krankenkasse",
+      "article": "die",
+      "de": "Krankenkasse",
+      "ar": "التأمين الصحي",
+      "example": "Meine Krankenkasse zahlt den Arzt."
+    },
+    {
+      "id": "a2_notfall",
+      "article": "der",
+      "de": "Notfall",
+      "ar": "حالة طارئة",
+      "example": "Im Notfall rufe ich den Krankenwagen."
+    },
+    {
+      "id": "a2_krankenwagen",
+      "article": "der",
+      "de": "Krankenwagen",
+      "ar": "الإسعاف",
+      "example": "Der Krankenwagen kommt schnell."
+    },
+    {
+      "id": "a2_pflege",
+      "article": "die",
+      "de": "Pflege",
+      "ar": "الرعاية الصحية / التمريض",
+      "example": "Die Pflege im Krankenhaus ist gut."
+    },
+    {
+      "id": "a2_husten",
+      "de": "husten",
+      "ar": "يكح",
+      "example": "Ich huste die ganze Nacht."
+    },
+    {
+      "id": "a2_niesen",
+      "de": "niesen",
+      "ar": "يعطس",
+      "example": "Er niest sehr oft."
+    },
+    {
+      "id": "a2_frieren",
+      "de": "frieren",
+      "ar": "يتبرد",
+      "example": "Ich friere, weil ich Fieber habe."
+    },
+    {
+      "id": "a2_schwitzen",
+      "de": "schwitzen",
+      "ar": "يعرق",
+      "example": "Bei Fieber schwitzt man viel."
+    },
+    {
+      "id": "a2_sich_fuehlen",
+      "de": "sich fühlen",
+      "ar": "يحس",
+      "example": "Ich fühle mich nicht gut."
+    },
+    {
+      "id": "a2_verschreiben",
+      "de": "verschreiben",
+      "ar": "يكتب (دوا)",
+      "example": "Die Ärztin verschreibt eine Salbe."
+    },
+    {
+      "id": "a2_einnehmen",
+      "de": "einnehmen",
+      "ar": "ياخد (دوا)",
+      "example": "Ich nehme die Tablette zweimal am Tag ein."
+    },
+    {
+      "id": "a2_dosis",
+      "article": "die",
+      "de": "Dosis",
+      "ar": "الجرعة",
+      "example": "Die Dosis ist auf der Packung."
+    },
+    {
+      "id": "a2_nebenwirkung",
+      "article": "die",
+      "de": "Nebenwirkung",
+      "ar": "الأثر الجانبي",
+      "example": "Das Medikament hat Nebenwirkungen."
+    },
+    {
+      "id": "a2_salbe",
+      "article": "die",
+      "de": "Salbe",
+      "ar": "المرهم",
+      "example": "Ich brauche eine Salbe."
+    },
+    {
+      "id": "a2_tropfen",
+      "article": "der",
+      "de": "Tropfen",
+      "ar": "النقط",
+      "example": "Die Tropfen sind für die Augen."
+    },
+    {
+      "id": "a2_hustensaft",
+      "article": "der",
+      "de": "Hustensaft",
+      "ar": "شراب الكحة",
+      "example": "Der Hustensaft schmeckt süß."
+    },
+    {
+      "id": "a2_diaet",
+      "article": "die",
+      "de": "Diät",
+      "ar": "الرجيم",
+      "example": "Der Arzt empfiehlt eine Diät."
+    },
+    {
+      "id": "a2_empfehlen",
+      "de": "empfehlen",
+      "ar": "ينصح بـ",
+      "example": "Der Arzt empfiehlt viel Wasser."
+    },
+    {
+      "id": "a2_schmerzhaft",
+      "de": "schmerzhaft",
+      "ar": "مؤلم",
+      "example": "Die Spritze ist schmerzhaft."
+    },
+    {
+      "id": "a2_vorbeikommen",
+      "de": "vorbeikommen",
+      "ar": "يعدّي / يمرّ",
+      "example": "Ich komme morgen bei dir vorbei."
+    },
+    {
+      "id": "a2_blutdruck",
+      "article": "der",
+      "de": "Blutdruck",
+      "ar": "ضغط الدم",
+      "example": "Mein Blutdruck ist zu hoch."
+    },
+    {
+      "id": "a2_fieberthermometer",
+      "article": "das",
+      "de": "Fieberthermometer",
+      "ar": "ترمومتر الحرارة",
+      "example": "Wo ist das Fieberthermometer?"
+    },
+    {
+      "id": "a2_messen",
+      "de": "messen",
+      "ar": "يقيس",
+      "example": "Die Schwester misst meinen Blutdruck."
+    },
+    {
+      "id": "a2_atmen",
+      "de": "atmen",
+      "ar": "يتنفس",
+      "example": "Ich habe Probleme beim Atmen."
+    },
+    {
+      "id": "a2_atem",
+      "article": "der",
+      "de": "Atem",
+      "ar": "النفس",
+      "example": "Mein Atem ist schwer."
+    },
+    {
+      "id": "a2_rauchen",
+      "de": "rauchen",
+      "ar": "يدخّن",
+      "example": "Rauchen ist nicht gesund."
+    },
+    {
+      "id": "a2_vorsorgeuntersuchung",
+      "article": "die",
+      "de": "Vorsorgeuntersuchung",
+      "ar": "الكشف الدوري",
+      "example": "Die Vorsorgeuntersuchung ist wichtig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Imperativ mit Sie (أمر للمريض والحد الكبير)",
+      "explain_ar": "لما نطلب من حد بـ Sie نبدأ بالفعل وبعده Sie: Trinken Sie! الفعل بيبقى زي صيغة sie، والـ Sie بتيجي بعده مباشرة.",
+      "table": [
+        [
+          "الفعل",
+          "Imperativ (Sie)"
+        ],
+        [
+          "nehmen",
+          "Nehmen Sie die Tablette!"
+        ],
+        [
+          "trinken",
+          "Trinken Sie viel Wasser!"
+        ],
+        [
+          "bleiben",
+          "Bleiben Sie im Bett!"
+        ],
+        [
+          "gehen",
+          "Gehen Sie nach Hause!"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Bitte warten Sie einen Moment.",
+          "ar": "من فضلك استنى لحظة."
+        },
+        {
+          "de": "Kommen Sie bitte herein.",
+          "ar": "تفضل ادخل."
+        }
+      ],
+      "tip_ar": "الفعل في الأول والـ Sie بعده، زي Kommen Sie herein."
+    },
+    {
+      "title": "sollte(n) لتقديم النصيحة",
+      "explain_ar": "عشان تنصح حد بنستخدم sollte وsollten. ده بيدي معنى «المفروض / الأحسن إنك».",
+      "table": [
+        [
+          "",
+          "sollen (Konjunktiv II)"
+        ],
+        [
+          "ich",
+          "sollte"
+        ],
+        [
+          "du",
+          "solltest"
+        ],
+        [
+          "er / sie / es",
+          "sollte"
+        ],
+        [
+          "wir",
+          "sollten"
+        ],
+        [
+          "ihr",
+          "solltet"
+        ],
+        [
+          "sie / Sie",
+          "sollten"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Du solltest mehr schlafen.",
+          "ar": "الأحسن تنام أكتر."
+        },
+        {
+          "de": "Sie sollten viel Tee trinken.",
+          "ar": "الأحسن تشربوا شاي كتير."
+        }
+      ],
+      "tip_ar": "sollte بيتقال لما تنصح، والفعل الأساسي بيروح في الآخر بصيغة المصدر."
+    }
+  ],
+  "reading": {
+    "title": "Beim Arzt",
+    "text": "Ich habe seit zwei Tagen Husten und Fieber. Deshalb gehe ich zum Arzt. Die Sprechstunde beginnt um neun, aber ich warte eine Stunde im Wartezimmer. Der Arzt untersucht mich und schreibt ein Rezept. Er sagt: Trinken Sie viel Wasser und bleiben Sie im Bett.",
+    "questions": [
+      {
+        "q": "Wie lange ist die Person schon krank?",
+        "options": [
+          "seit einer Woche",
+          "seit zwei Tagen",
+          "seit einem Monat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie lange wartet die Person?",
+        "options": [
+          "eine halbe Stunde",
+          "zwei Stunden",
+          "eine Stunde"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was soll die Person tun?",
+        "options": [
+          "viel Wasser trinken",
+          "viel Sport machen",
+          "nach Hause fahren"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Der Arzt ___ mich.",
+      "options": [
+        "untersuchen",
+        "untersuche",
+        "untersucht"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ Sie viel Wasser!",
+      "options": [
+        "Trink",
+        "Trinken",
+        "Trinkt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Du ___ mehr schlafen.",
+      "options": [
+        "sollst",
+        "soll",
+        "solltest"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich habe ___ im Hals.",
+      "options": [
+        "Schmerzen",
+        "Schmerz",
+        "Schmerzt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Tabletten ___ Sie dreimal am Tag ein.",
+      "options": [
+        "nehme",
+        "nehmen",
+        "nehmt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe eine ___ gegen Nüsse.",
+      "options": [
+        "Allergie",
+        "Krankheit",
+        "Medizin"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Wunde ___.",
+      "options": [
+        "bluten",
+        "blute",
+        "blutet"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Krankenwagen kommt ___.",
+      "options": [
+        "schneller",
+        "schnell",
+        "schnelle"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ eine Erkältung.",
+      "options": [
+        "habe",
+        "hast",
+        "hat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Arzt ___ eine Salbe.",
+      "options": [
+        "verschreiben",
+        "verschreibe",
+        "verschreibt"
+      ],
+      "answer": 2
+    }
+  ]
+}

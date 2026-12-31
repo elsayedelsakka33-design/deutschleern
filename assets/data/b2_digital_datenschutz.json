@@ -1,0 +1,567 @@
+{
+  "id": "b2_digital_datenschutz",
+  "level": "B2",
+  "title": "Digitalisierung und Datenschutz",
+  "source": "original",
+  "lessons": [
+    "Sicher im Netz",
+    "Daten und Rechte",
+    "Digitale Medien"
+  ],
+  "words": [
+    {
+      "id": "b2_datensicherheit",
+      "article": "die",
+      "de": "Datensicherheit",
+      "ar": "أمن البيانات",
+      "example": "Die Datensicherheit muss garantiert sein."
+    },
+    {
+      "id": "b2_privatsphaere",
+      "article": "die",
+      "de": "Privatsphäre",
+      "ar": "الخصوصية",
+      "example": "Die Privatsphäre ist im Netz schwer zu schützen."
+    },
+    {
+      "id": "b2_zugangsdaten",
+      "article": "die",
+      "de": "Zugangsdaten",
+      "ar": "بيانات الدخول",
+      "example": "Die Zugangsdaten dürfen nicht weitergegeben werden."
+    },
+    {
+      "id": "b2_verschluesselung",
+      "article": "die",
+      "de": "Verschlüsselung",
+      "ar": "التشفير",
+      "example": "Die Verschlüsselung schützt die Nachrichten."
+    },
+    {
+      "id": "b2_hacker",
+      "article": "der",
+      "de": "Hacker",
+      "ar": "القرصان",
+      "example": "Der Hacker stahl die Daten aus dem System."
+    },
+    {
+      "id": "b2_cyberangriff",
+      "article": "der",
+      "de": "Cyberangriff",
+      "ar": "الهجوم الإلكتروني",
+      "example": "Der Cyberangriff traf mehrere Firmen."
+    },
+    {
+      "id": "b2_virus",
+      "article": "der",
+      "de": "Virus",
+      "ar": "الفيروس",
+      "example": "Der Virus hat den Computer lahmgelegt."
+    },
+    {
+      "id": "b2_plattform",
+      "article": "die",
+      "de": "Plattform",
+      "ar": "المنصة",
+      "example": "Die Plattform hat viele Nutzer."
+    },
+    {
+      "id": "b2_nutzerin",
+      "article": "die",
+      "de": "Nutzerin",
+      "ar": "المستخدمة",
+      "example": "Die Nutzerin hat die Einstellungen geändert."
+    },
+    {
+      "id": "b2_einwilligung",
+      "article": "die",
+      "de": "Einwilligung",
+      "ar": "الموافقة",
+      "example": "Die Einwilligung muss freiwillig sein."
+    },
+    {
+      "id": "b2_datenspur",
+      "article": "die",
+      "de": "Datenspur",
+      "ar": "أثر البيانات",
+      "example": "Jede Suche hinterlässt eine Datenspur."
+    },
+    {
+      "id": "b2_cookies",
+      "article": "die",
+      "de": "Cookies",
+      "ar": "ملفات تعريف الارتباط",
+      "example": "Die Cookies speichern Informationen."
+    },
+    {
+      "id": "b2_vernetzung",
+      "article": "die",
+      "de": "Vernetzung",
+      "ar": "الترابط الشبكي",
+      "example": "Die Vernetzung der Geräte nimmt zu."
+    },
+    {
+      "id": "b2_internet_der_dinge",
+      "article": "das",
+      "de": "Internet der Dinge",
+      "ar": "إنترنت الأشياء",
+      "example": "Das Internet der Dinge verbindet Haushaltsgeräte."
+    },
+    {
+      "id": "b2_infrastruktur",
+      "article": "die",
+      "de": "Infrastruktur",
+      "ar": "البنية التحتية",
+      "example": "Die digitale Infrastruktur ist ausgebaut worden."
+    },
+    {
+      "id": "b2_glasfaser",
+      "article": "die",
+      "de": "Glasfaser",
+      "ar": "الألياف الزجاجية",
+      "example": "Glasfaser ist sehr schnell."
+    },
+    {
+      "id": "b2_empfang",
+      "article": "der",
+      "de": "Empfang",
+      "ar": "الاستقبال (الإشارة)",
+      "example": "Der Empfang im Keller ist schlecht."
+    },
+    {
+      "id": "b2_bandbreite",
+      "article": "die",
+      "de": "Bandbreite",
+      "ar": "سعة النطاق",
+      "example": "Die Bandbreite reicht für Videos."
+    },
+    {
+      "id": "b2_speicherkapazitaet",
+      "article": "die",
+      "de": "Speicherkapazität",
+      "ar": "سعة التخزين",
+      "example": "Die Speicherkapazität des Handys ist groß."
+    },
+    {
+      "id": "b2_lesezeichen",
+      "article": "das",
+      "de": "Lesezeichen",
+      "ar": "الإشارة المرجعية",
+      "example": "Das Lesezeichen hilft beim Wiederfinden."
+    },
+    {
+      "id": "b2_benachrichtigung",
+      "article": "die",
+      "de": "Benachrichtigung",
+      "ar": "الإشعار",
+      "example": "Die Benachrichtigung kam mitten in der Nacht."
+    },
+    {
+      "id": "b2_bildschirmzeit",
+      "article": "die",
+      "de": "Bildschirmzeit",
+      "ar": "وقت الشاشة",
+      "example": "Die Bildschirmzeit der Kinder wird begrenzt."
+    },
+    {
+      "id": "b2_medienkompetenz",
+      "article": "die",
+      "de": "Medienkompetenz",
+      "ar": "الكفاءة الإعلامية",
+      "example": "Medienkompetenz ist heute wichtig."
+    },
+    {
+      "id": "b2_falschmeldung",
+      "article": "die",
+      "de": "Falschmeldung",
+      "ar": "الخبر الكاذب",
+      "example": "Falschmeldungen verbreiten sich schnell."
+    },
+    {
+      "id": "b2_faktencheck",
+      "article": "der",
+      "de": "Faktencheck",
+      "ar": "التحقق من الحقائق",
+      "example": "Ein Faktencheck hilft bei Zweifeln."
+    },
+    {
+      "id": "b2_hasskommentar",
+      "article": "die",
+      "de": "Hasskommentar",
+      "ar": "تعليق الكراهية",
+      "example": "Hasskommentare sind ein großes Problem."
+    },
+    {
+      "id": "b2_anwendung",
+      "article": "die",
+      "de": "Anwendung",
+      "ar": "التطبيق",
+      "example": "Die Anwendung ist kostenlos."
+    },
+    {
+      "id": "b2_zugriff",
+      "article": "der",
+      "de": "Zugriff",
+      "ar": "الوصول",
+      "example": "Der Zugriff auf die Datei ist gesperrt."
+    },
+    {
+      "id": "b2_loeschung",
+      "article": "die",
+      "de": "Löschung",
+      "ar": "الحذف",
+      "example": "Die Löschung der Daten dauert eine Woche."
+    },
+    {
+      "id": "b2_haftung",
+      "article": "die",
+      "de": "Haftung",
+      "ar": "المسؤولية القانونية",
+      "example": "Die Haftung bei Datenverlust ist unklar."
+    },
+    {
+      "id": "b2_weitergeben",
+      "de": "weitergeben",
+      "ar": "يشارك / ينقل",
+      "example": "Man darf Daten nicht einfach weitergeben."
+    },
+    {
+      "id": "b2_verarbeiten",
+      "de": "verarbeiten",
+      "ar": "يعالج (بيانات)",
+      "example": "Die Firma verarbeitet persönliche Daten."
+    },
+    {
+      "id": "b2_schnittstelle",
+      "article": "die",
+      "de": "Schnittstelle",
+      "ar": "الواجهة البرمجية",
+      "example": "Die Schnittstelle verbindet zwei Programme."
+    },
+    {
+      "id": "b2_server",
+      "article": "der",
+      "de": "Server",
+      "ar": "الخادم",
+      "example": "Der Server war eine Stunde ausgefallen."
+    },
+    {
+      "id": "b2_firewall",
+      "article": "die",
+      "de": "Firewall",
+      "ar": "الجدار الناري",
+      "example": "Die Firewall blockiert verdächtige Zugriffe."
+    },
+    {
+      "id": "b2_betriebssystem",
+      "article": "das",
+      "de": "Betriebssystem",
+      "ar": "نظام التشغيل",
+      "example": "Das Betriebssystem braucht ein Update."
+    },
+    {
+      "id": "b2_lizenz",
+      "article": "die",
+      "de": "Lizenz",
+      "ar": "الترخيص",
+      "example": "Die Lizenz für das Programm ist teuer."
+    },
+    {
+      "id": "b2_phishing_versuch",
+      "article": "der",
+      "de": "Phishing-Versuch",
+      "ar": "محاولة احتيال إلكتروني",
+      "example": "Ein Phishing-Versuch kam per E-Mail."
+    },
+    {
+      "id": "b2_identitaetsdiebstahl",
+      "article": "der",
+      "de": "Identitätsdiebstahl",
+      "ar": "سرقة الهوية",
+      "example": "Identitätsdiebstahl ist eine Straftat."
+    },
+    {
+      "id": "b2_datenverlust",
+      "article": "der",
+      "de": "Datenverlust",
+      "ar": "فقدان البيانات",
+      "example": "Der Datenverlust war ein großer Schock."
+    },
+    {
+      "id": "b2_sicherung",
+      "article": "die",
+      "de": "Sicherung",
+      "ar": "النسخ الاحتياطي",
+      "example": "Eine Sicherung der Daten ist wichtig."
+    },
+    {
+      "id": "b2_router",
+      "article": "der",
+      "de": "Router",
+      "ar": "الراوتر",
+      "example": "Der Router steht im Flur."
+    },
+    {
+      "id": "b2_schulung",
+      "article": "die",
+      "de": "Schulung",
+      "ar": "التدريب",
+      "example": "Die Schulung zu Datenschutz war Pflicht."
+    },
+    {
+      "id": "b2_zwei_faktor_authentifizierung",
+      "article": "die",
+      "de": "Zwei-Faktor-Authentifizierung",
+      "ar": "المصادقة الثنائية",
+      "example": "Die Zwei-Faktor-Authentifizierung schützt das Konto."
+    },
+    {
+      "id": "b2_download",
+      "article": "der",
+      "de": "Download",
+      "ar": "التنزيل",
+      "example": "Der Download dauert lange."
+    },
+    {
+      "id": "b2_sperre",
+      "article": "die",
+      "de": "Sperre",
+      "ar": "الحظر / القفل",
+      "example": "Die Sperre des Kontos dauerte einen Tag."
+    },
+    {
+      "id": "b2_kennwort",
+      "article": "das",
+      "de": "Kennwort",
+      "ar": "كلمة المرور",
+      "example": "Das Kennwort darf nicht zu einfach sein."
+    },
+    {
+      "id": "b2_benutzeroberflaeche",
+      "article": "die",
+      "de": "Benutzeroberfläche",
+      "ar": "واجهة الاستخدام",
+      "example": "Die Benutzeroberfläche ist übersichtlich."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Konditionale Konnektoren (sofern، vorausgesetzt dass، falls، im Falle dass)",
+      "explain_ar": "sofern معناها \"بشرط إن\"، وvorausgesetzt dass معناها \"بافتراض إن\"، وfalls وim Falle dass معناها \"لو حصل إن\". الفعل بيكون في الآخر، وبيتقال غالبًا في الكتابة الرسمية أو الشروط القانونية.",
+      "examples": [
+        {
+          "de": "Sie dürfen die Daten nutzen, sofern Sie zustimmen.",
+          "ar": "ممكن تستخدم البيانات بشرط توافق."
+        },
+        {
+          "de": "Vorausgesetzt, dass das Passwort sicher ist, bleibt das Konto geschützt.",
+          "ar": "بافتراض إن الباسورد قوي، الحساب هيفضل محمي."
+        },
+        {
+          "de": "Falls ein Problem auftritt, rufen Sie den Support an.",
+          "ar": "لو حصلت مشكلة، كلم الدعم."
+        }
+      ],
+      "table": [
+        [
+          "الرابط",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "sofern",
+          "بشرط إن",
+          "sofern Sie zustimmen"
+        ],
+        [
+          "vorausgesetzt, dass",
+          "بافتراض إن",
+          "vorausgesetzt, dass Sie …"
+        ],
+        [
+          "falls",
+          "لو",
+          "falls es regnet"
+        ],
+        [
+          "im Falle, dass",
+          "في حالة إن",
+          "im Falle, dass Daten verloren gehen"
+        ]
+      ],
+      "tip_ar": "sofern وfalls بيتقالوا لوحدهم، أما vorausgesetzt وim Falle لازم يكون معاهم dass."
+    },
+    {
+      "title": "Passiv im Nebensatz (weil das Gesetz beschlossen wurde)",
+      "explain_ar": "الـ Passiv في الجملة الفرعية بيتكون من Partizip II + werden، والـ werden بيكون في آخر الجملة بعد Partizip II: weil die Daten gelöscht wurden. في Perfekt بيكون sein + Partizip II + worden في الآخر.",
+      "examples": [
+        {
+          "de": "Das Konto wurde gesperrt, weil das Passwort falsch war.",
+          "ar": "الحساب اتقفل لأن الباسورد كان غلط."
+        },
+        {
+          "de": "Man weiß nicht, ob die Daten gelöscht worden sind.",
+          "ar": "مش عارفين هل البيانات اتحذفت ولا لأ."
+        }
+      ],
+      "table": [
+        [
+          "الزمن",
+          "الجملة الفرعية"
+        ],
+        [
+          "Präteritum",
+          "…, weil das Konto gesperrt wurde."
+        ],
+        [
+          "Perfekt",
+          "…, weil das Konto gesperrt worden ist."
+        ]
+      ],
+      "tip_ar": "في الجملة الفرعية، الفعل المساعد werden أو sein بيتحط في الآخر حتى لو الجملة طويلة."
+    }
+  ],
+  "reading": {
+    "title": "Wer liest eigentlich mit?",
+    "text": "Wer eine kostenlose App nutzt, zahlt oft mit seinen Daten. Diese Erkenntnis ist vielen Nutzern bekannt, doch selten werden die Folgen konkret bedacht. Viele Anbieter sammeln Informationen über Standort, Suchverlauf und Kontakte, um Werbung gezielt zu platzieren. Datenschützer kritisieren, dass die Einwilligungserklärungen so lang und kompliziert formuliert sind, dass sie kaum jemand liest. Die Verbraucherzentrale empfiehlt deshalb, nur die notwendigen Berechtigungen zu erteilen und die Einstellungen regelmäßig zu prüfen. Zudem sollten Passwörter nicht mehrfach verwendet werden, weil bei einem Datenleck sonst auch andere Konten gefährdet sind. Wer ein Konto nicht mehr nutzt, kann es oft löschen lassen, wobei die Anbieter diesen Wunsch nur dann erfüllen müssen, wenn er ausdrücklich gestellt wird. Außerdem raten Experten, bei Apps genau auf den Anbieter zu achten, da manche Firmen ihren Sitz im Ausland haben und dort andere Regeln gelten. Wer unsicher ist, kann sich vor der Installation im Internet über Erfahrungen anderer Nutzer informieren, ohne dabei selbst weitere Daten preiszugeben.",
+    "questions": [
+      {
+        "q": "Was bedeutet der Satz „zahlt oft mit seinen Daten“?",
+        "options": [
+          "Die Nutzer geben ihre Informationen, damit die Anbieter Werbung gezielt platzieren können.",
+          "Die Nutzer bezahlen für jede Nutzung der App mit Geld.",
+          "Die Anbieter verkaufen die App an Werbekunden."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was kritisieren die Datenschützer?",
+        "options": [
+          "Die Apps sind zu teuer für normale Nutzer.",
+          "Die Einwilligungserklärungen sind so kompliziert, dass sie kaum jemand liest.",
+          "Die Apps funktionieren auf älteren Geräten nicht."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was empfiehlt die Verbraucherzentrale?",
+        "options": [
+          "Alle Berechtigungen generell zu erteilen.",
+          "Kostenpflichtige Apps zu meiden.",
+          "Nur die notwendigen Berechtigungen zu erteilen und Einstellungen zu prüfen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum sollte man Passwörter nicht mehrfach verwenden?",
+        "options": [
+          "Bei einem Datenleck wären sonst auch andere Konten in Gefahr.",
+          "Weil Passwörter nach kurzer Zeit automatisch ablaufen.",
+          "Weil die Anbieter mehrere Passwörter verlangen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was gilt für die Löschung eines Kontos?",
+        "options": [
+          "Das Konto wird nach einem Jahr ohne Nutzung automatisch gelöscht.",
+          "Der Anbieter muss den Wunsch nur erfüllen, wenn er ausdrücklich gestellt wird.",
+          "Die Löschung ist grundsätzlich kostenlos und sofort wirksam."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Sie dürfen die Daten nutzen, ___ Sie zustimmen.",
+      "options": [
+        "sofern",
+        "sodass",
+        "während"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Falls ein Problem ___, rufen Sie an.",
+      "options": [
+        "auftreten",
+        "auftritt",
+        "aufgetreten"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ dass das Passwort sicher ist, bleibt das Konto geschützt.",
+      "options": [
+        "Obwohl",
+        "Damit",
+        "Vorausgesetzt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Konto wurde gesperrt, weil das Passwort ___.",
+      "options": [
+        "falsch war",
+        "falsch ist",
+        "falsch sein"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Firma ___ die App aktualisiert.",
+      "options": [
+        "ist",
+        "hat",
+        "wird"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Daten werden ___ gespeichert.",
+      "options": [
+        "verschlüsseln",
+        "verschlüsselte",
+        "verschlüsselt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ das Foto in die Cloud hoch.",
+      "options": [
+        "lade",
+        "lädst",
+        "laden"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Man darf Daten nicht einfach ___.",
+      "options": [
+        "weitergegeben",
+        "weitergeben",
+        "weitergibt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die ___ der Daten dauert eine Woche.",
+      "options": [
+        "löschen",
+        "gelöscht",
+        "Löschung"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie ___ den Bedingungen zu.",
+      "options": [
+        "zustimmt",
+        "stimmt",
+        "zugestimmt"
+      ],
+      "answer": 1
+    }
+  ]
+}

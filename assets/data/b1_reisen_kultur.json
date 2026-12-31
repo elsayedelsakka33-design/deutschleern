@@ -1,0 +1,536 @@
+{
+  "id": "b1_reisen_kultur",
+  "level": "B1",
+  "title": "Reisen und Kultur",
+  "source": "original",
+  "lessons": [
+    "Unterwegs",
+    "Kultur und Traditionen",
+    "Vermutungen"
+  ],
+  "words": [
+    {
+      "id": "b1_kulturkreis",
+      "article": "der",
+      "de": "Kulturkreis",
+      "ar": "الدائرة الثقافية",
+      "example": "Die Kulturkreise sind vielfältig."
+    },
+    {
+      "id": "b1_brauchtum",
+      "article": "das",
+      "de": "Brauchtum",
+      "ar": "العادات والتقاليد",
+      "example": "Das Brauchtum ist im Dorf lebendig."
+    },
+    {
+      "id": "b1_ausstellung",
+      "article": "die",
+      "de": "Ausstellung",
+      "ar": "المعرض",
+      "example": "Die Ausstellung war interessant."
+    },
+    {
+      "id": "b1_denkmal",
+      "article": "das",
+      "de": "Denkmal",
+      "ar": "النصب التذكاري",
+      "example": "Das Denkmal steht im Zentrum."
+    },
+    {
+      "id": "b1_kulturerbe",
+      "article": "das",
+      "de": "Kulturerbe",
+      "ar": "التراث الثقافي",
+      "example": "Die Pyramiden sind Kulturerbe."
+    },
+    {
+      "id": "b1_altstadt",
+      "article": "die",
+      "de": "Altstadt",
+      "ar": "المدينة القديمة",
+      "example": "Die Altstadt ist sehr schön."
+    },
+    {
+      "id": "b1_ufer",
+      "article": "das",
+      "de": "Ufer",
+      "ar": "الشاطئ / الضفة",
+      "example": "Am Ufer sitzen viele Leute."
+    },
+    {
+      "id": "b1_pension",
+      "article": "die",
+      "de": "Pension",
+      "ar": "البانسيون",
+      "example": "Wir wohnen in einer kleinen Pension."
+    },
+    {
+      "id": "b1_anschluss",
+      "article": "der",
+      "de": "Anschluss",
+      "ar": "الاتصال / القطار الآخر",
+      "example": "Den Anschluss haben wir verpasst."
+    },
+    {
+      "id": "b1_zwischenlandung",
+      "article": "die",
+      "de": "Zwischenlandung",
+      "ar": "الهبوط المؤقت",
+      "example": "Die Zwischenlandung dauerte eine Stunde."
+    },
+    {
+      "id": "b1_reiseveranstalter",
+      "article": "der",
+      "de": "Reiseveranstalter",
+      "ar": "منظم الرحلات",
+      "example": "Der Reiseveranstalter hat alles organisiert."
+    },
+    {
+      "id": "b1_verreisen",
+      "de": "verreisen",
+      "ar": "يسافر (لفترة)",
+      "example": "Wir verreisen im Sommer."
+    },
+    {
+      "id": "b1_gastfreundschaft",
+      "article": "die",
+      "de": "Gastfreundschaft",
+      "ar": "كرم الضيافة",
+      "example": "Die Gastfreundschaft ist hier groß."
+    },
+    {
+      "id": "b1_mentalitaet",
+      "article": "die",
+      "de": "Mentalität",
+      "ar": "العقلية",
+      "example": "Die Mentalität ist anders."
+    },
+    {
+      "id": "b1_verhalten",
+      "article": "das",
+      "de": "Verhalten",
+      "ar": "التصرف",
+      "example": "Das Verhalten der Leute ist freundlich."
+    },
+    {
+      "id": "b1_begruessung",
+      "article": "die",
+      "de": "Begrüßung",
+      "ar": "التحية",
+      "example": "Die Begrüßung war herzlich."
+    },
+    {
+      "id": "b1_begruessen",
+      "de": "begrüßen",
+      "ar": "يرحّب",
+      "example": "Der Chef begrüßt die Gäste."
+    },
+    {
+      "id": "b1_speise",
+      "article": "die",
+      "de": "Speise",
+      "ar": "الأكلة",
+      "example": "Das ist eine traditionelle Speise."
+    },
+    {
+      "id": "b1_gericht",
+      "article": "das",
+      "de": "Gericht",
+      "ar": "الطبق",
+      "example": "Das Gericht ist sehr lecker."
+    },
+    {
+      "id": "b1_tanz",
+      "article": "der",
+      "de": "Tanz",
+      "ar": "الرقص",
+      "example": "Der Tanz war wunderschön."
+    },
+    {
+      "id": "b1_malerei",
+      "article": "die",
+      "de": "Malerei",
+      "ar": "الرسم",
+      "example": "Die Malerei ist beeindruckend."
+    },
+    {
+      "id": "b1_architektur",
+      "article": "die",
+      "de": "Architektur",
+      "ar": "العمارة",
+      "example": "Die Architektur ist modern."
+    },
+    {
+      "id": "b1_festival",
+      "article": "das",
+      "de": "Festival",
+      "ar": "المهرجان",
+      "example": "Das Festival dauert drei Tage."
+    },
+    {
+      "id": "b1_vermutung",
+      "article": "die",
+      "de": "Vermutung",
+      "ar": "التخمين",
+      "example": "Das ist nur eine Vermutung."
+    },
+    {
+      "id": "b1_vermuten",
+      "de": "vermuten",
+      "ar": "يخمّن",
+      "example": "Ich vermute, dass er schon da ist."
+    },
+    {
+      "id": "b1_wahrscheinlichkeit",
+      "article": "die",
+      "de": "Wahrscheinlichkeit",
+      "ar": "الاحتمال",
+      "example": "Die Wahrscheinlichkeit ist hoch."
+    },
+    {
+      "id": "b1_zufall",
+      "article": "der",
+      "de": "Zufall",
+      "ar": "الصدفة",
+      "example": "Das war ein Zufall."
+    },
+    {
+      "id": "b1_begeisterung",
+      "article": "die",
+      "de": "Begeisterung",
+      "ar": "الحماس",
+      "example": "Seine Begeisterung ist ansteckend."
+    },
+    {
+      "id": "b1_begeistert_sein",
+      "de": "begeistert sein",
+      "ar": "متحمس",
+      "example": "Ich bin von der Stadt begeistert."
+    },
+    {
+      "id": "b1_austausch",
+      "article": "der",
+      "de": "Austausch",
+      "ar": "التبادل",
+      "example": "Der Austausch zwischen Kulturen ist wichtig."
+    },
+    {
+      "id": "b1_sich_austauschen",
+      "de": "sich austauschen",
+      "ar": "يتبادل الأفكار",
+      "example": "Wir tauschen uns über Bücher aus."
+    },
+    {
+      "id": "b1_pyramide",
+      "article": "die",
+      "de": "Pyramide",
+      "ar": "الهرم",
+      "example": "Die Pyramide ist sehr alt."
+    },
+    {
+      "id": "b1_tempel",
+      "article": "der",
+      "de": "Tempel",
+      "ar": "المعبد",
+      "example": "Der Tempel liegt am Fluss."
+    },
+    {
+      "id": "b1_oase",
+      "article": "die",
+      "de": "Oase",
+      "ar": "الواحة",
+      "example": "Die Oase ist grün und ruhig."
+    },
+    {
+      "id": "b1_duene",
+      "article": "die",
+      "de": "Düne",
+      "ar": "الكثيب الرملي",
+      "example": "Die Dünen sind sehr hoch."
+    },
+    {
+      "id": "b1_kamel",
+      "article": "das",
+      "de": "Kamel",
+      "ar": "الجمل",
+      "example": "Das Kamel trägt die Sachen."
+    },
+    {
+      "id": "b1_nil",
+      "article": "der",
+      "de": "Nil",
+      "ar": "النيل",
+      "example": "Der Nil fließt durch Kairo."
+    },
+    {
+      "id": "b1_bootsfahrt",
+      "article": "die",
+      "de": "Bootsfahrt",
+      "ar": "رحلة بالمركب",
+      "example": "Die Bootsfahrt war sehr schön."
+    },
+    {
+      "id": "b1_stadtfuehrung",
+      "article": "die",
+      "de": "Stadtführung",
+      "ar": "الجولة الإرشادية",
+      "example": "Die Stadtführung dauert zwei Stunden."
+    },
+    {
+      "id": "b1_ruine",
+      "article": "die",
+      "de": "Ruine",
+      "ar": "الخرابة الأثرية",
+      "example": "Die Ruine ist über 2000 Jahre alt."
+    },
+    {
+      "id": "b1_hafenstadt",
+      "article": "die",
+      "de": "Hafenstadt",
+      "ar": "المدينة الساحلية",
+      "example": "Alexandria ist eine Hafenstadt."
+    },
+    {
+      "id": "b1_hauptstadt",
+      "article": "die",
+      "de": "Hauptstadt",
+      "ar": "العاصمة",
+      "example": "Kairo ist die Hauptstadt."
+    },
+    {
+      "id": "b1_landessprache",
+      "article": "die",
+      "de": "Landessprache",
+      "ar": "لغة البلد",
+      "example": "Die Landessprache ist Arabisch."
+    },
+    {
+      "id": "b1_einheimische",
+      "article": "der",
+      "de": "Einheimische",
+      "ar": "أهل البلد",
+      "example": "Die Einheimischen sind sehr freundlich."
+    },
+    {
+      "id": "b1_touristin",
+      "article": "die",
+      "de": "Touristin",
+      "ar": "السائحة",
+      "example": "Die Touristin fotografiert alles."
+    },
+    {
+      "id": "b1_tourist",
+      "article": "der",
+      "de": "Tourist",
+      "ar": "السائح",
+      "example": "Der Tourist kauft Souvenirs."
+    },
+    {
+      "id": "b1_tourismus",
+      "article": "der",
+      "de": "Tourismus",
+      "ar": "السياحة",
+      "example": "Der Tourismus ist wichtig für das Land."
+    },
+    {
+      "id": "b1_gepaeckausgabe",
+      "article": "die",
+      "de": "Gepäckausgabe",
+      "ar": "استلام الشنط",
+      "example": "Die Gepäckausgabe ist links."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Futur II (wird ... haben / sein)",
+      "explain_ar": "Futur II بنستخدمه لحدث هيكون خلص قبل وقت معين في المستقبل، أو لتخمين عن حاجة حصلت. الشكل: wird + Partizip II + haben أو sein في آخر الجملة.",
+      "table": [
+        [
+          "الاستخدام",
+          "الشكل",
+          "مثال"
+        ],
+        [
+          "حدث هيخلص قبل وقت",
+          "wird ... haben",
+          "Bis Montag werde ich das Buch gelesen haben."
+        ],
+        [
+          "تخمين عن الماضي",
+          "wird ... sein",
+          "Er wird wohl schon angekommen sein."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Bis morgen wird er die Arbeit beendet haben.",
+          "ar": "لحد بكرة هيكون خلص الشغل."
+        },
+        {
+          "de": "Sie wird den Zug verpasst haben.",
+          "ar": "غالبًا هي فاتتها القطر."
+        }
+      ],
+      "tip_ar": "Futur II بيتعمل بـ wird + Partizip II + haben أو sein، و wohl معناها غالبًا."
+    },
+    {
+      "title": "Vermutungen mit Modalverben (müssen، können، dürfen)",
+      "explain_ar": "عشان نخمّن بنستخدم müssen (لازم يكون — تخمين قوي)، können (ممكن يكون)، dürfte (غالبًا). الشكل: Modalverb + sein أو فعل في آخر الجملة.",
+      "table": [
+        [
+          "الفعل",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "müssen",
+          "لازم يكون",
+          "Er muss müde sein."
+        ],
+        [
+          "können",
+          "ممكن يكون",
+          "Das kann stimmen."
+        ],
+        [
+          "dürfte",
+          "غالبًا يكون",
+          "Sie dürfte schon zu Hause sein."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Das muss ein Missverständnis gewesen sein.",
+          "ar": "لازم ده كان سوء تفاهم."
+        }
+      ],
+      "tip_ar": "للتخمين بنستخدم الـ Modalverb مع sein أو haben في آخر الجملة."
+    }
+  ],
+  "reading": {
+    "title": "Eine Reise nach Luxor",
+    "text": "Im Sommer haben wir eine Reise nach Luxor gemacht. Die Altstadt war sehr schön, und die Leute waren sehr gastfreundlich. Wir haben ein Museum besucht und die Ausstellung über alte Tempel gesehen. Der Reiseführer hat viel über die Geschichte erzählt. Bis zum Abend werden wir alle Fotos bearbeitet haben.",
+    "questions": [
+      {
+        "q": "Wohin ist die Familie gereist?",
+        "options": [
+          "nach Berlin",
+          "nach Luxor",
+          "nach Paris"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie waren die Leute?",
+        "options": [
+          "unfreundlich",
+          "müde",
+          "gastfreundlich"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was haben sie besucht?",
+        "options": [
+          "ein Museum",
+          "einen Strand",
+          "einen Zoo"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Bis Montag ___ ich das Buch gelesen haben.",
+      "options": [
+        "werde",
+        "würde",
+        "wurde"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ wohl schon angekommen sein.",
+      "options": [
+        "wurde",
+        "wird",
+        "würde"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er ___ müde sein.",
+      "options": [
+        "soll",
+        "will",
+        "muss"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ___ stimmen.",
+      "options": [
+        "kann",
+        "soll",
+        "muss"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie ___ schon zu Hause sein.",
+      "options": [
+        "sollte",
+        "dürfte",
+        "möchte"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Zug hat ___.",
+      "options": [
+        "verspätet",
+        "Verspätungen",
+        "Verspätung"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir ___ im Sommer ans Meer.",
+      "options": [
+        "verreisen",
+        "verreist",
+        "verreisten"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Essen ist ein ___ Gericht.",
+      "options": [
+        "traditionell",
+        "traditionelles",
+        "traditionellen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Kinder ___ über die Berge.",
+      "options": [
+        "staunt",
+        "staunst",
+        "staunen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Bis morgen ___ er die Arbeit beendet haben.",
+      "options": [
+        "würde",
+        "wird",
+        "hat"
+      ],
+      "answer": 1
+    }
+  ]
+}

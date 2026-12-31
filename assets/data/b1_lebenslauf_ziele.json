@@ -1,0 +1,533 @@
+{
+  "id": "b1_lebenslauf_ziele",
+  "level": "B1",
+  "title": "Lebenslauf und Ziele",
+  "source": "original",
+  "lessons": [
+    "Über mich sprechen",
+    "Ausbildung und Erfahrung",
+    "Ziele und Pläne"
+  ],
+  "words": [
+    {
+      "id": "b1_sich_bewerben",
+      "de": "sich bewerben",
+      "ar": "يتقدم لوظيفة",
+      "example": "Ich bewerbe mich um eine Stelle."
+    },
+    {
+      "id": "b1_praktikum",
+      "article": "das",
+      "de": "Praktikum",
+      "ar": "التدريب العملي",
+      "example": "Das Praktikum war sehr hilfreich."
+    },
+    {
+      "id": "b1_berufserfahrung",
+      "article": "die",
+      "de": "Berufserfahrung",
+      "ar": "الخبرة العملية",
+      "example": "Er hat fünf Jahre Berufserfahrung."
+    },
+    {
+      "id": "b1_faehigkeit",
+      "article": "die",
+      "de": "Fähigkeit",
+      "ar": "المهارة / القدرة",
+      "example": "Diese Fähigkeit ist sehr wichtig."
+    },
+    {
+      "id": "b1_stellenanzeige",
+      "article": "die",
+      "de": "Stellenanzeige",
+      "ar": "الإعلان عن الوظيفة",
+      "example": "Die Stellenanzeige hat mich interessiert."
+    },
+    {
+      "id": "b1_verfolgen",
+      "de": "verfolgen",
+      "ar": "يتابع",
+      "example": "Ich verfolge mein Ziel."
+    },
+    {
+      "id": "b1_gruenden",
+      "de": "gründen",
+      "ar": "يؤسس",
+      "example": "Sie will eine Firma gründen."
+    },
+    {
+      "id": "b1_motivation",
+      "article": "die",
+      "de": "Motivation",
+      "ar": "الدافع / الحماس",
+      "example": "Seine Motivation ist sehr groß."
+    },
+    {
+      "id": "b1_selbststaendig",
+      "de": "selbstständig",
+      "ar": "مستقل",
+      "example": "Ich arbeite gern selbstständig."
+    },
+    {
+      "id": "b1_fremdsprache",
+      "article": "die",
+      "de": "Fremdsprache",
+      "ar": "اللغة الأجنبية",
+      "example": "Englisch ist meine erste Fremdsprache."
+    },
+    {
+      "id": "b1_muttersprache",
+      "article": "die",
+      "de": "Muttersprache",
+      "ar": "اللغة الأم",
+      "example": "Arabisch ist meine Muttersprache."
+    },
+    {
+      "id": "b1_sprachkenntnisse",
+      "article": "die",
+      "de": "Sprachkenntnisse",
+      "ar": "المعرفة باللغة",
+      "example": "Meine Sprachkenntnisse sind gut."
+    },
+    {
+      "id": "b1_kenntnis",
+      "article": "die",
+      "de": "Kenntnis",
+      "ar": "المعرفة",
+      "example": "Ich habe gute Kenntnisse in Excel."
+    },
+    {
+      "id": "b1_interesse",
+      "article": "das",
+      "de": "Interesse",
+      "ar": "الاهتمام",
+      "example": "Ich habe großes Interesse an Technik."
+    },
+    {
+      "id": "b1_sich_interessieren",
+      "de": "sich interessieren",
+      "ar": "يهتم",
+      "example": "Ich interessiere mich für Software."
+    },
+    {
+      "id": "b1_uebernehmen",
+      "de": "übernehmen",
+      "ar": "يتحمل / يستلم",
+      "example": "Sie übernimmt ein neues Projekt."
+    },
+    {
+      "id": "b1_gehaltsvorstellung",
+      "article": "die",
+      "de": "Gehaltsvorstellung",
+      "ar": "التوقع للراتب",
+      "example": "Meine Gehaltsvorstellung ist realistisch."
+    },
+    {
+      "id": "b1_teamfaehigkeit",
+      "article": "die",
+      "de": "Teamfähigkeit",
+      "ar": "القدرة على العمل الجماعي",
+      "example": "Teamfähigkeit ist sehr gefragt."
+    },
+    {
+      "id": "b1_fortbilden",
+      "de": "fortbilden",
+      "ar": "يتعلّم أكتر في الشغل",
+      "example": "Er will sich weiter fortbilden."
+    },
+    {
+      "id": "b1_lebenslauf_abschnitt",
+      "article": "der",
+      "de": "Lebenslauf-Abschnitt",
+      "ar": "قسم في السيرة الذاتية",
+      "example": "Der Abschnitt über Erfahrung ist wichtig."
+    },
+    {
+      "id": "b1_erwarten",
+      "de": "erwarten",
+      "ar": "يتوقع",
+      "example": "Der Chef erwartet pünktliche Arbeit."
+    },
+    {
+      "id": "b1_anforderung",
+      "article": "die",
+      "de": "Anforderung",
+      "ar": "المتطلب",
+      "example": "Die Anforderungen sind hoch."
+    },
+    {
+      "id": "b1_erfuellen",
+      "de": "erfüllen",
+      "ar": "يحقق / يستوفي",
+      "example": "Ich erfülle alle Anforderungen."
+    },
+    {
+      "id": "b1_herausforderung",
+      "article": "die",
+      "de": "Herausforderung",
+      "ar": "التحدي",
+      "example": "Die neue Stelle ist eine Herausforderung."
+    },
+    {
+      "id": "b1_sich_entwickeln",
+      "de": "sich entwickeln",
+      "ar": "يتطور",
+      "example": "Meine Karriere entwickelt sich gut."
+    },
+    {
+      "id": "b1_karriere",
+      "article": "die",
+      "de": "Karriere",
+      "ar": "المسار المهني",
+      "example": "Ihre Karriere begann im Ausland."
+    },
+    {
+      "id": "b1_aufstieg",
+      "article": "der",
+      "de": "Aufstieg",
+      "ar": "الترقية",
+      "example": "Der Aufstieg im Job dauert Zeit."
+    },
+    {
+      "id": "b1_bewaehrt",
+      "de": "bewährt",
+      "ar": "مجرب وناجح",
+      "example": "Die Methode hat sich bewährt."
+    },
+    {
+      "id": "b1_position",
+      "article": "die",
+      "de": "Position",
+      "ar": "المنصب",
+      "example": "Er hat eine leitende Position."
+    },
+    {
+      "id": "b1_leiten",
+      "de": "leiten",
+      "ar": "يدير",
+      "example": "Sie leitet das Team."
+    },
+    {
+      "id": "b1_kompetenz",
+      "article": "die",
+      "de": "Kompetenz",
+      "ar": "الكفاءة",
+      "example": "Seine Kompetenz ist anerkannt."
+    },
+    {
+      "id": "b1_anerkennen",
+      "de": "anerkennen",
+      "ar": "يعترف بـ",
+      "example": "Der Abschluss wird in Deutschland anerkannt."
+    },
+    {
+      "id": "b1_probezeit",
+      "article": "die",
+      "de": "Probezeit",
+      "ar": "فترة التجربة",
+      "example": "In der Probezeit kann man schnell kündigen."
+    },
+    {
+      "id": "b1_ueberstunden",
+      "article": "die",
+      "de": "Überstunden",
+      "ar": "الساعات الإضافية",
+      "example": "Ich mache oft Überstunden."
+    },
+    {
+      "id": "b1_bezahlung",
+      "article": "die",
+      "de": "Bezahlung",
+      "ar": "الأجر",
+      "example": "Die Bezahlung ist sehr gut."
+    },
+    {
+      "id": "b1_vorgesetzte",
+      "article": "der",
+      "de": "Vorgesetzte",
+      "ar": "المسؤول المباشر",
+      "example": "Mein Vorgesetzter hilft mir sehr."
+    },
+    {
+      "id": "b1_zusammenarbeit",
+      "article": "die",
+      "de": "Zusammenarbeit",
+      "ar": "التعاون",
+      "example": "Die Zusammenarbeit im Team ist gut."
+    },
+    {
+      "id": "b1_chance",
+      "article": "die",
+      "de": "Chance",
+      "ar": "الفرصة",
+      "example": "Das ist eine große Chance."
+    },
+    {
+      "id": "b1_gelegenheit",
+      "article": "die",
+      "de": "Gelegenheit",
+      "ar": "المناسبة",
+      "example": "Ich nutze die Gelegenheit."
+    },
+    {
+      "id": "b1_gelingen",
+      "de": "gelingen",
+      "ar": "ينجح (في تحقيق)",
+      "example": "Das Projekt ist gut gelungen."
+    },
+    {
+      "id": "b1_empfehlung",
+      "article": "die",
+      "de": "Empfehlung",
+      "ar": "التوصية",
+      "example": "Ich brauche eine Empfehlung von meinem Chef."
+    },
+    {
+      "id": "b1_ansprechpartner",
+      "article": "der",
+      "de": "Ansprechpartner",
+      "ar": "الشخص المسؤول للتواصل",
+      "example": "Wer ist mein Ansprechpartner?"
+    },
+    {
+      "id": "b1_staerke",
+      "article": "die",
+      "de": "Stärke",
+      "ar": "النقطة القوية",
+      "example": "Meine größte Stärke ist Geduld."
+    },
+    {
+      "id": "b1_schwaeche",
+      "article": "die",
+      "de": "Schwäche",
+      "ar": "النقطة الضعيفة",
+      "example": "Meine Schwäche ist Ungeduld."
+    },
+    {
+      "id": "b1_sich_vorbereiten",
+      "de": "sich vorbereiten",
+      "ar": "يستعد",
+      "example": "Ich bereite mich auf das Gespräch vor."
+    },
+    {
+      "id": "b1_vorbereitung",
+      "article": "die",
+      "de": "Vorbereitung",
+      "ar": "الاستعداد",
+      "example": "Die Vorbereitung dauert zwei Tage."
+    },
+    {
+      "id": "b1_zufrieden",
+      "de": "zufrieden",
+      "ar": "راضي",
+      "example": "Ich bin mit dem Job zufrieden."
+    },
+    {
+      "id": "b1_bewertung",
+      "article": "die",
+      "de": "Bewertung",
+      "ar": "التقييم",
+      "example": "Die Bewertung war sehr positiv."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Plusquamperfekt (hatte / war + Partizip II)",
+      "explain_ar": "الـ Plusquamperfekt بنستخدمه لحدث حصل قبل حدث تاني في الماضي. بنعمله بـ hatte أو hatten (أو war/waren مع الأفعال زي gehen وfahren) + Partizip II في آخر الجملة. وبنستخدمه غالبًا مع nachdem وbevor وals.",
+      "table": [
+        [
+          "الضمير",
+          "haben (Präteritum)",
+          "sein (Präteritum)",
+          "مثال"
+        ],
+        [
+          "ich / er",
+          "hatte",
+          "war",
+          "Ich hatte schon gegessen."
+        ],
+        [
+          "wir / sie",
+          "hatten",
+          "waren",
+          "Wir waren schon gegangen."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Nachdem ich das Praktikum beendet hatte, bekam ich eine Stelle.",
+          "ar": "بعد ما خلّصت التدريب، اتقبلت في وظيفة."
+        },
+        {
+          "de": "Ich hatte schon zwei Jahre in Berlin gewohnt, als ich die Stelle fand.",
+          "ar": "كنت ساكن في برلين من سنتين لما لقيت الوظيفة."
+        }
+      ],
+      "tip_ar": "الفعل اللي حصل الأول بيكون Plusquamperfekt، والفعل اللي حصل بعده بيكون Präteritum أو Perfekt."
+    },
+    {
+      "title": "Zeitangaben في الجمل الفرعية (nachdem، bevor، sobald، seit)",
+      "explain_ar": "nachdem = بعد ما، bevor = قبل ما، sobald = أول ما، seit = من وقت. الفعل بيروح لآخر الجملة الفرعية. والـ Plusquamperfekt بيتستخدم مع nachdem لما الحدث اللي قبل يكون لسه مكمّل.",
+      "table": [
+        [
+          "الأداة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "nachdem",
+          "بعد ما",
+          "Nachdem ich gegessen hatte, ging ich."
+        ],
+        [
+          "bevor",
+          "قبل ما",
+          "Bevor ich schlafe, lese ich."
+        ],
+        [
+          "sobald",
+          "أول ما",
+          "Sobald ich das Zeugnis habe, bewerbe ich mich."
+        ],
+        [
+          "seit",
+          "من (وقت)",
+          "Seit zwei Jahren arbeite ich hier."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Bevor er die Stelle bekam, hatte er ein Praktikum gemacht.",
+          "ar": "قبل ما ياخد الوظيفة كان عامل تدريب."
+        }
+      ],
+      "tip_ar": "الأداة بتفصل الجملة الفرعية عن الرئيسية، والفعل المصرّف بيروح لآخرها."
+    }
+  ],
+  "reading": {
+    "title": "Mein Lebenslauf",
+    "text": "Ich heiße Lina Hassan. Nach dem Abitur hatte ich ein Jahr in Kairo im Büro gearbeitet. Danach habe ich ein Studium der Informatik begonnen. Seit zwei Jahren arbeite ich in einer Firma in Berlin. Mein Ziel ist es, eines Tages eine eigene Software-Firma zu gründen.",
+    "questions": [
+      {
+        "q": "Wo hat Lina nach dem Abitur gearbeitet?",
+        "options": [
+          "in Berlin",
+          "in Kairo",
+          "in einer Schule"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was studiert Lina?",
+        "options": [
+          "Informatik",
+          "Medizin",
+          "Deutsch"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was ist Linas Ziel?",
+        "options": [
+          "eine Reise machen",
+          "eine eigene Firma gründen",
+          "nach Kairo zurückgehen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Nachdem ich das Praktikum ___, bekam ich eine Stelle.",
+      "options": [
+        "beendet hatte",
+        "hatte beendet",
+        "beendete habe"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ schon zwei Jahre in Berlin gewohnt, als ich die Stelle fand.",
+      "options": [
+        "habe",
+        "hatte",
+        "war"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Bevor ich ___, habe ich meinen Lebenslauf geschrieben.",
+      "options": [
+        "mich beworben habe",
+        "mich beworben hatte",
+        "mich bewerbe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Seit ___ Jahren arbeite ich in dieser Firma.",
+      "options": [
+        "zwei",
+        "zweier",
+        "zwei Jahr"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Mein Ziel ist, eine eigene Firma ___.",
+      "options": [
+        "gründen",
+        "zu gründen",
+        "zum Gründen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe Erfahrung ___ Kundenbetreuung.",
+      "options": [
+        "an",
+        "mit",
+        "in"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Arbeitgeber ___ mir eine Stelle angeboten.",
+      "options": [
+        "hat",
+        "ist",
+        "wird"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Bewerbung, ___ ich geschrieben habe, ist gut.",
+      "options": [
+        "der",
+        "die",
+        "den"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sobald ich das Zeugnis habe, ___ ich mich bewerben.",
+      "options": [
+        "würde",
+        "wurde",
+        "werde"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich bin ___ und arbeite gern im Team.",
+      "options": [
+        "Zuverlässigkeit",
+        "zuverlässig",
+        "zuverlässige"
+      ],
+      "answer": 1
+    }
+  ]
+}

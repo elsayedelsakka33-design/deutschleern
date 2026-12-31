@@ -1,0 +1,1311 @@
+{
+  "stories": [
+    {
+      "id": "a1_mein_morgen",
+      "level": "A1",
+      "title": "Mein Morgen",
+      "paragraphs": [
+        "Mein Name ist Anna. Ich wohne in Berlin. Jeden Morgen stehe ich um sieben Uhr auf.",
+        "Zuerst dusche ich. Dann frühstücke ich mit meiner Mutter. Ich esse Brot und trinke Kaffee.",
+        "Um acht Uhr fahre ich mit dem Bus zur Arbeit. Die Fahrt dauert zwanzig Minuten.",
+        "Ich arbeite in einem Büro. Mein Chef ist nett. Am Mittag esse ich in der Kantine."
+      ],
+      "glossary": [
+        {
+          "de": "aufstehen",
+          "ar": "يصحى"
+        },
+        {
+          "de": "duschen",
+          "ar": "يستحمّ"
+        },
+        {
+          "de": "frühstücken",
+          "ar": "يفطر"
+        },
+        {
+          "de": "der Bus",
+          "ar": "الأوتوبيس"
+        },
+        {
+          "de": "die Fahrt",
+          "ar": "المشوار"
+        },
+        {
+          "de": "das Büro",
+          "ar": "المكتب"
+        },
+        {
+          "de": "nett",
+          "ar": "لطيف"
+        },
+        {
+          "de": "die Kantine",
+          "ar": "الكافتيريا"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann steht Anna auf?",
+          "options": [
+            "um sechs Uhr",
+            "um sieben Uhr",
+            "um acht Uhr"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie fährt Anna zur Arbeit?",
+          "options": [
+            "mit dem Auto",
+            "mit dem Fahrrad",
+            "mit dem Bus"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wo isst Anna am Mittag?",
+          "options": [
+            "zu Hause",
+            "in der Kantine",
+            "im Park"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a1_der_einkauf",
+      "level": "A1",
+      "title": "Der Einkauf",
+      "paragraphs": [
+        "Tom geht heute einkaufen. Er braucht Milch, Eier und Brot.",
+        "Im Supermarkt nimmt er einen Einkaufswagen. Die Milch ist im Kühlregal.",
+        "Die Eier kosten zwei Euro. Das Brot ist frisch und sehr gut.",
+        "An der Kasse bezahlt er mit Karte. Dann geht er nach Hause und kocht Frühstück."
+      ],
+      "glossary": [
+        {
+          "de": "einkaufen",
+          "ar": "يتسوق"
+        },
+        {
+          "de": "der Supermarkt",
+          "ar": "السوبرماركت"
+        },
+        {
+          "de": "der Einkaufswagen",
+          "ar": "عربية التسوق"
+        },
+        {
+          "de": "das Kühlregal",
+          "ar": "رف التلاجة"
+        },
+        {
+          "de": "die Kasse",
+          "ar": "الكاشير"
+        },
+        {
+          "de": "bezahlen",
+          "ar": "يدفع"
+        },
+        {
+          "de": "frisch",
+          "ar": "طازة"
+        },
+        {
+          "de": "kosten",
+          "ar": "يكلّف"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was braucht Tom nicht?",
+          "options": [
+            "Milch",
+            "Käse",
+            "Eier"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viel kosten die Eier?",
+          "options": [
+            "einen Euro",
+            "zehn Euro",
+            "zwei Euro"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie bezahlt Tom?",
+          "options": [
+            "bar",
+            "gar nicht",
+            "mit Karte"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a1_neuer_nachbar",
+      "level": "A1",
+      "title": "Ein neuer Nachbar",
+      "paragraphs": [
+        "Lina hat einen neuen Nachbarn. Er heißt Karim und kommt aus Ägypten.",
+        "Karim hat eine Katze. Die Katze heißt Mimi. Lina findet die Katze süß.",
+        "Am Samstag lädt Lina Karim zum Tee ein. Sie sprechen auf Deutsch und Arabisch.",
+        "Sie lachen viel. Jetzt sind sie gute Freunde."
+      ],
+      "glossary": [
+        {
+          "de": "der Nachbar",
+          "ar": "الجار"
+        },
+        {
+          "de": "die Katze",
+          "ar": "القطة"
+        },
+        {
+          "de": "süß",
+          "ar": "حلو / لطيف"
+        },
+        {
+          "de": "einladen",
+          "ar": "يدعو"
+        },
+        {
+          "de": "lachen",
+          "ar": "يضحك"
+        },
+        {
+          "de": "der Freund",
+          "ar": "الصاحب"
+        },
+        {
+          "de": "der Samstag",
+          "ar": "يوم السبت"
+        },
+        {
+          "de": "der Tee",
+          "ar": "الشاي"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Woher kommt Karim?",
+          "options": [
+            "aus Berlin",
+            "aus Spanien",
+            "aus Ägypten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was hat Karim?",
+          "options": [
+            "einen Hund",
+            "eine Katze",
+            "einen Vogel"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wann lädt Lina Karim ein?",
+          "options": [
+            "am Samstag",
+            "am Montag",
+            "am Sonntag"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "a2_verlorene_tasche",
+      "level": "A2",
+      "title": "Die verlorene Tasche",
+      "paragraphs": [
+        "Letzte Woche verlor Sara ihre Tasche in der U-Bahn. Sie war sehr traurig.",
+        "Sie ging zum Fundbüro. Dort wartete sie zwanzig Minuten am Schalter.",
+        "Eine freundliche Frau half ihr. Die Tasche lag schon im Fundbüro.",
+        "Sara war sehr glücklich. Sie dankte der Frau und lud sie zum Kaffee ein."
+      ],
+      "glossary": [
+        {
+          "de": "verlieren",
+          "ar": "يضيّع"
+        },
+        {
+          "de": "das Fundbüro",
+          "ar": "مكتب المفقودات"
+        },
+        {
+          "de": "warten",
+          "ar": "يستنى"
+        },
+        {
+          "de": "helfen",
+          "ar": "يساعد"
+        },
+        {
+          "de": "danken",
+          "ar": "يشكر"
+        },
+        {
+          "de": "einladen",
+          "ar": "يدعو"
+        },
+        {
+          "de": "traurig",
+          "ar": "حزين"
+        },
+        {
+          "de": "glücklich",
+          "ar": "مبسوط"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo hat Sara ihre Tasche verloren?",
+          "options": [
+            "im Bus",
+            "im Café",
+            "in der U-Bahn"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wo lag die Tasche?",
+          "options": [
+            "zu Hause",
+            "bei der Frau",
+            "im Fundbüro"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was hat Sara danach gemacht?",
+          "options": [
+            "Sie ist nach Hause gegangen.",
+            "Sie hat die Frau zum Kaffee eingeladen.",
+            "Sie hat geweint."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_wochenende_berlin",
+      "level": "A2",
+      "title": "Ein Wochenende in Berlin",
+      "paragraphs": [
+        "Letztes Wochenende bin ich mit meinem Freund mit dem Zug nach Berlin gefahren.",
+        "Wir sind am Samstag früh angekommen und haben im Hotel gefrühstückt.",
+        "Am Nachmittag haben wir das Brandenburger Tor besichtigt und viele Fotos gemacht.",
+        "Abends haben wir in einem kleinen Restaurant gegessen. Das Essen war sehr lecker.",
+        "Am Sonntag sind wir zurückgefahren. Es war ein tolles Wochenende!"
+      ],
+      "glossary": [
+        {
+          "de": "das Wochenende",
+          "ar": "عطلة نهاية الأسبوع"
+        },
+        {
+          "de": "besichtigen",
+          "ar": "يزور / يتفرج على"
+        },
+        {
+          "de": "das Brandenburger Tor",
+          "ar": "بوابة براندنبورغ"
+        },
+        {
+          "de": "lecker",
+          "ar": "لذيذ"
+        },
+        {
+          "de": "zurückfahren",
+          "ar": "يرجع"
+        },
+        {
+          "de": "tolle",
+          "ar": "رائع"
+        },
+        {
+          "de": "früh",
+          "ar": "بدري"
+        },
+        {
+          "de": "das Restaurant",
+          "ar": "المطعم"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie sind sie nach Berlin gefahren?",
+          "options": [
+            "mit dem Auto",
+            "mit dem Flugzeug",
+            "mit dem Zug"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was haben sie am Nachmittag gemacht?",
+          "options": [
+            "Sie haben gekocht.",
+            "Sie haben geschlafen.",
+            "Sie haben das Brandenburger Tor besichtigt."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie war das Essen?",
+          "options": [
+            "schlecht",
+            "lecker",
+            "teuer"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2_umzug",
+      "level": "A2",
+      "title": "Der Umzug",
+      "paragraphs": [
+        "Nächsten Monat ziehe ich in eine neue Wohnung, weil meine alte Wohnung zu klein ist.",
+        "Ich habe eine Wohnung mit zwei Zimmern gefunden. Ich hoffe, dass die Miete nicht zu hoch ist.",
+        "Mein Bruder hilft mir beim Packen, weil er ein großes Auto hat.",
+        "Wenn ich in der neuen Wohnung bin, lade ich alle Freunde zum Essen ein.",
+        "Ich freue mich sehr, dass meine Nachbarn schon nett zu mir sind."
+      ],
+      "glossary": [
+        {
+          "de": "umziehen",
+          "ar": "يغيّر مكان السكن"
+        },
+        {
+          "de": "die Wohnung",
+          "ar": "الشقة"
+        },
+        {
+          "de": "die Miete",
+          "ar": "الإيجار"
+        },
+        {
+          "de": "packen",
+          "ar": "يحزم"
+        },
+        {
+          "de": "sich freuen",
+          "ar": "يفرح"
+        },
+        {
+          "de": "der Nachbar",
+          "ar": "الجار"
+        },
+        {
+          "de": "alt",
+          "ar": "قديم / كبير في السن"
+        },
+        {
+          "de": "hoch",
+          "ar": "عالي"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum zieht die Person um?",
+          "options": [
+            "weil die Arbeit weit ist",
+            "weil die Wohnung zu klein ist",
+            "weil sie reisen möchte"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer hilft beim Packen?",
+          "options": [
+            "die Nachbarn",
+            "die Freunde",
+            "der Bruder"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was macht die Person in der neuen Wohnung?",
+          "options": [
+            "Sie verkauft das Auto.",
+            "Sie lädt Freunde zum Essen ein.",
+            "Sie geht ins Bett."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1_erste_woche_hamburg",
+      "level": "B1",
+      "title": "Die erste Woche in Hamburg",
+      "paragraphs": [
+        "Anna stand am Montagmorgen früh auf, weil ihr erster Arbeitstag bei einer kleinen Softwarefirma im Hamburger Hafen begann. Sie war aufgeregt, denn sie kannte in der Stadt bisher niemanden außer ihrem Cousin Karim, der seit zwei Jahren dort lebte. Die neue Wohnung lag im Stadtteil Ottensen, nicht weit vom Bahnhof entfernt.",
+        "Im Büro empfing sie ihr Chef, Herr Brandt, persönlich. Er zeigte ihr den Arbeitsplatz am Fenster und stellte ihr die Kollegen vor. Die meisten waren freundlich, aber Anna merkte schnell, dass im Team viel Englisch gesprochen wurde. Sie hatte gute Deutschkenntnisse, doch bei schnellen Gesprächen fiel es ihr noch schwer, alles genau zu verstehen.",
+        "Am Mittwoch ging Anna zum Bürgeramt, weil sie sich anmelden musste. Die Schlange war lang, und sie musste mehrere Formulare ausfüllen, die sie zunächst nicht ganz verstand. Eine ältere Frau, die hinter ihr stand, erklärte ihr geduldig, welche Unterlagen sie mitbringen musste. Anna bedankte sich herzlich und dachte, dass es in dieser Stadt viele hilfsbereite Menschen gibt.",
+        "Am Donnerstagabend lud Karim sie zum Essen in ein kleines Restaurant ein, das er sehr mochte. Dort traf Anna auch Lukas, einen Freund von Karim, der als Lehrer an einer Gesamtschule arbeitete. Die beiden unterhielten sich über Bücher, Musik und die Unterschiede zwischen Berlin und Hamburg, und Anna merkte, dass die Zeit wie im Flug verging.",
+        "Obwohl die Woche anstrengend war, fühlte sich Anna am Ende besser als erwartet. Sie hatte noch keine feste Routine gefunden, doch sie wusste bereits, wo sie einkaufen konnte und welche Strecke zur Arbeit am schnellsten war. Außerdem hatte sie beschlossen, einen Deutschkurs an der Volkshochschule zu besuchen, weil sie ihre Sprachkenntnisse verbessern wollte.",
+        "Am Freitag rief ihre Mutter aus Kairo an und fragte, ob sie sich schon eingelebt habe. Anna lachte und sagte, dass sie noch dabei sei, aber dass sie sich auf die nächsten Wochen freue. Nach dem Telefonat ging sie an den Hafen spazieren und betrachtete die großen Schiffe, die langsam einliefen. Sie dachte daran, wie viel sich in den letzten Monaten verändert hatte.",
+        "Am Wochenende begleitete sie Lukas und Karim auf einer Hafenrundfahrt. Das Wetter war kühl, aber sonnig, und die Stadt zeigte sich von ihrer schönsten Seite. Während der Fahrt erzählte Lukas, dass viele Menschen aus aller Welt in Hamburg lebten und dass gerade diese Vielfalt die Stadt so lebendig mache."
+      ],
+      "glossary": [
+        {
+          "de": "aufgeregt",
+          "ar": "متحمس / متوتر"
+        },
+        {
+          "de": "der Arbeitstag",
+          "ar": "يوم الشغل"
+        },
+        {
+          "de": "der Cousin",
+          "ar": "ابن العم / ابن الخال"
+        },
+        {
+          "de": "die Softwarefirma",
+          "ar": "شركة برمجيات"
+        },
+        {
+          "de": "der Hafen",
+          "ar": "الميناء"
+        },
+        {
+          "de": "der Stadtteil",
+          "ar": "الحي"
+        },
+        {
+          "de": "das Bürgeramt",
+          "ar": "مكتب خدمات المواطنين"
+        },
+        {
+          "de": "das Formular",
+          "ar": "الاستمارة"
+        },
+        {
+          "de": "die Unterlagen",
+          "ar": "المستندات"
+        },
+        {
+          "de": "geduldig",
+          "ar": "صبور"
+        },
+        {
+          "de": "hilfsbereit",
+          "ar": "مستعد للمساعدة"
+        },
+        {
+          "de": "die Volkshochschule",
+          "ar": "مركز التعليم للكبار"
+        },
+        {
+          "de": "die Routine",
+          "ar": "الروتين"
+        },
+        {
+          "de": "sich einleben",
+          "ar": "يتأقلم"
+        },
+        {
+          "de": "die Hafenrundfahrt",
+          "ar": "جولة بحرية في الميناء"
+        },
+        {
+          "de": "die Vielfalt",
+          "ar": "التنوع"
+        },
+        {
+          "de": "lebendig",
+          "ar": "نابض بالحياة"
+        },
+        {
+          "de": "einlaufen",
+          "ar": "يرسو / يدخل الميناء"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum war Anna am Montag aufgeregt?",
+          "options": [
+            "Sie musste eine Prüfung schreiben.",
+            "Ihr erster Arbeitstag begann.",
+            "Ihr Cousin zog aus der Stadt aus."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was fiel Anna im Büro schwer?",
+          "options": [
+            "Schnelle Gespräche genau zu verstehen.",
+            "Die Arbeit am Computer.",
+            "Die Kollegen zu finden."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ging Anna am Mittwoch zum Bürgeramt?",
+          "options": [
+            "Sie musste sich anmelden.",
+            "Sie wollte einen Ausweis verlängern.",
+            "Sie suchte eine Arbeitsstelle."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer half Anna im Bürgeramt?",
+          "options": [
+            "Ihr Chef.",
+            "Ein Beamter mit Erfahrung.",
+            "Eine ältere Frau, die hinter ihr stand."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was hat Anna sich vorgenommen?",
+          "options": [
+            "Nach Berlin zurückzuziehen.",
+            "Eine eigene Firma zu gründen.",
+            "Einen Deutschkurs zu besuchen."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagte Lukas über Hamburg?",
+          "options": [
+            "Die Stadt sei langweilig.",
+            "Die Vielfalt mache die Stadt lebendig.",
+            "Im Hafen gebe es keine Arbeit."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1_opas_geburtstag",
+      "level": "B1",
+      "title": "Opas Geburtstag",
+      "paragraphs": [
+        "Am Samstag sollte Opa Hassan siebzig Jahre alt werden. Seine Kinder und Enkel hatten lange überlegt, was sie ihm schenken sollten. Leila wollte ein neues Buch kaufen, weil Opa jeden Abend Geschichten las. Ihr Bruder Samir fand das langweilig und schlug eine Reise nach Ägypten vor.",
+        "Die beiden stritten sich am Telefon fast eine Stunde lang. Leila war der Meinung, dass eine Reise zu teuer sei, und Samir sagte, dass Opa seit Jahren nicht mehr in seiner Heimat gewesen sei. Die Mutter hörte zu und versuchte zu vermitteln, doch beide blieben bei ihrer Meinung.",
+        "Am Freitag fuhr Leila zu Opa, weil sie wissen wollte, was er sich wirklich wünschte. Sie fand ihn im Garten, wo er gerade die Tomaten goss. Er lächelte und sagte, dass er sich nichts Teures wünsche, sondern nur Zeit mit seinen Enkeln.",
+        "Leila war überrascht und fühlte sich ein wenig beschämt, weil sie sich wegen eines Geschenks gestritten hatte, während Opa so gelassen blieb. Sie erzählte ihm von den Ideen, und er lachte, als er berichtete, dass er früher jeden Sommer mit seinem Vater nach Alexandria gefahren war.",
+        "Am Abend rief Leila Samir an und schlug vor, gemeinsam etwas zu organisieren. Sie könnten ein Fotobuch mit alten Bildern machen und einen Ausflug an den Fluss planen, wo Opa als Kind gespielt hatte. Samir war zuerst skeptisch, stimmte dann aber zu.",
+        "Am Samstag war der Garten voller Gäste. Die Enkel hatten eine Diashow vorbereitet, und Opa musste immer wieder lachen, als er seine eigene Kindheit auf der großen Leinwand sah. Er bedankte sich mehrmals und sagte, dies sei das schönste Geschenk, das er je bekommen habe.",
+        "Später saßen Leila und Samir zusammen auf der Terrasse. Sie merkten, dass sie sich wegen einer Kleinigkeit fast entzweit hätten. „Hätten wir früher miteinander geredet, wäre der Streit nie so groß geworden“, sagte Samir nachdenklich."
+      ],
+      "glossary": [
+        {
+          "de": "beschämt",
+          "ar": "خجلان"
+        },
+        {
+          "de": "vermitteln",
+          "ar": "يتوسط"
+        },
+        {
+          "de": "die Diashow",
+          "ar": "عرض الصور"
+        },
+        {
+          "de": "die Leinwand",
+          "ar": "الشاشة الكبيرة"
+        },
+        {
+          "de": "skeptisch",
+          "ar": "متشكك"
+        },
+        {
+          "de": "sich entzweien",
+          "ar": "يختلف / ينقطع الكلام"
+        },
+        {
+          "de": "der Ausflug",
+          "ar": "الرحلة النهارية"
+        },
+        {
+          "de": "die Heimat",
+          "ar": "الوطن"
+        },
+        {
+          "de": "gießen",
+          "ar": "يسقي"
+        },
+        {
+          "de": "der Enkel",
+          "ar": "الحفيد"
+        },
+        {
+          "de": "die Terrasse",
+          "ar": "التراس"
+        },
+        {
+          "de": "nachdenklich",
+          "ar": "متأمل"
+        },
+        {
+          "de": "bestrafen",
+          "ar": "يعاقب"
+        },
+        {
+          "de": "gelassen",
+          "ar": "هادئ"
+        },
+        {
+          "de": "das Fotobuch",
+          "ar": "ألبوم صور"
+        },
+        {
+          "de": "zustimmen",
+          "ar": "يوافق"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was wollte Leila Opa schenken?",
+          "options": [
+            "Ein Buch.",
+            "Eine Reise nach Ägypten.",
+            "Einen neuen Garten."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum war Samir gegen das Buch?",
+          "options": [
+            "Es war zu teuer.",
+            "Er fand es langweilig.",
+            "Opa konnte nicht lesen."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was wünscht sich Opa wirklich?",
+          "options": [
+            "Teure Geschenke.",
+            "Eine Reise allein.",
+            "Zeit mit seinen Enkeln."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum fühlte sich Leila beschämt?",
+          "options": [
+            "Weil sie sich wegen eines Geschenks gestritten hatte.",
+            "Weil sie das Geschenk vergessen hatte.",
+            "Weil Opa sie gerügt hatte."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was planten Leila und Samir gemeinsam?",
+          "options": [
+            "Eine Reise nach Alexandria.",
+            "Ein Fotobuch und einen Ausflug.",
+            "Ein Fest im Restaurant."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was merkten die Geschwister am Ende?",
+          "options": [
+            "Dass sie früher hätten reden sollen.",
+            "Dass sie einander vermissen.",
+            "Dass Opa sie nicht mag."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b1_verlorener_schluessel",
+      "level": "B1",
+      "title": "Der verlorene Schlüssel",
+      "paragraphs": [
+        "Herr Keller hatte am Morgen seinen Schlüssel verloren, und das war ihm noch nie passiert. Er suchte in allen Taschen seiner Jacke, doch der Schlüssel blieb verschwunden. Schließlich musste er bei seiner Nachbarin klingeln, weil er ohne Schlüssel nicht in seine Wohnung gelangen konnte.",
+        "Frau Yilmaz öffnete die Tür und hörte ihm aufmerksam zu. Sie erinnerte sich, dass sie am Vortag im Treppenhaus einen kleinen Schlüsselbund gefunden und auf die Fensterbank gelegt hatte. Sie holte ihn sofort, und Herr Keller war erleichtert.",
+        "Allerdings gehörte der Schlüsselbund nicht ihm. An einem kleinen Schild stand der Name „Jonas“, und Herr Keller überlegte, wem er gehören könnte. Frau Yilmaz vermutete, dass er dem Jungen aus dem dritten Stock gehörte, der oft allein nach Hause kam.",
+        "Als Herr Keller an der Wohnungstür des Jungen klingelte, öffnete niemand. Er hinterließ einen Zettel, auf dem er schrieb, dass er den Schlüssel gefunden habe und man sich bei ihm melden könne. Er fragte sich, ob der Junge den Zettel überhaupt lesen würde.",
+        "Am Nachmittag klopfte es an seiner Tür. Vor ihm stand Jonas, der sehr verlegen wirkte. Er erklärte, dass er den Schlüssel auf dem Weg zur Schule verloren habe und dass er sich große Sorgen mache, weil seine Eltern ihn sonst bestrafen würden.",
+        "Herr Keller lächelte und sagte, dass man Fehler machen dürfe, solange man ehrlich sei. Er gab Jonas den Schlüssel zurück und bot ihm an, beim nächsten Mal bei ihm anzurufen, falls er wieder etwas verliere. Jonas bedankte sich und lief erleichtert die Treppe hinunter.",
+        "Am Abend erzählte Herr Keller seiner Frau die Geschichte. Sie lachten gemeinsam darüber, wie aus einem kleinen Verlust eine ganze Nachbarschaftsgeschichte geworden war. Er dachte, dass er den Jungen nun besser kennenlernen würde, denn im Haus liefen die Menschen oft nur aneinander vorbei."
+      ],
+      "glossary": [
+        {
+          "de": "der Schlüsselbund",
+          "ar": "مجموعة المفاتيح"
+        },
+        {
+          "de": "das Treppenhaus",
+          "ar": "سلم العمارة"
+        },
+        {
+          "de": "die Fensterbank",
+          "ar": "حافة الشباك"
+        },
+        {
+          "de": "erleichtert",
+          "ar": "مرتاح"
+        },
+        {
+          "de": "das Schild",
+          "ar": "اللوحة الصغيرة"
+        },
+        {
+          "de": "verlegen",
+          "ar": "محرج"
+        },
+        {
+          "de": "vermuten",
+          "ar": "يخمّن"
+        },
+        {
+          "de": "der Zettel",
+          "ar": "الورقة الصغيرة"
+        },
+        {
+          "de": "bestrafen",
+          "ar": "يعاقب"
+        },
+        {
+          "de": "ehrlich",
+          "ar": "صادق"
+        },
+        {
+          "de": "die Nachbarschaft",
+          "ar": "الجيرة"
+        },
+        {
+          "de": "aneinander vorbeilaufen",
+          "ar": "يمشوا من جنب بعض من غير ما يتكلموا"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo fand Frau Yilmaz den Schlüsselbund?",
+          "options": [
+            "Im Treppenhaus.",
+            "Im Keller.",
+            "Auf der Straße."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wem gehörte der Schlüsselbund?",
+          "options": [
+            "Herrn Keller.",
+            "Frau Yilmaz.",
+            "Jonas."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was passierte, als Herr Keller bei Jonas klingelte?",
+          "options": [
+            "Jonas öffnete sofort.",
+            "Niemand öffnete.",
+            "Die Eltern kamen zur Tür."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum war Jonas besorgt?",
+          "options": [
+            "Er hatte Hunger.",
+            "Seine Eltern hätten ihn bestraft.",
+            "Er musste ins Krankenhaus."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagte Herr Keller zu Jonas?",
+          "options": [
+            "Man dürfe Fehler machen, solange man ehrlich sei.",
+            "Er solle den Schlüssel nie wieder anfassen.",
+            "Er müsse die Polizei rufen."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was dachte Herr Keller am Ende?",
+          "options": [
+            "Dass er umziehen möchte.",
+            "Dass er den Jungen besser kennenlernen könnte.",
+            "Dass Nachbarn gefährlich sind."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2_die_entscheidung",
+      "level": "B2",
+      "title": "Die Entscheidung",
+      "paragraphs": [
+        "Julia saß seit Stunden vor dem Laptop und las das Angebot, das sie am Vormittag erhalten hatte. Eine große Ingenieurfirma aus München wollte sie als Projektleiterin einstellen, und das Gehalt lag deutlich über dem, was sie in Leipzig verdiente. Trotzdem zögerte sie, denn eine Entscheidung dieser Tragweite ließ sich nicht von einem Tag auf den anderen treffen.",
+        "Ihr Freund Tobias, der seit vier Jahren in Leipzig als Lehrer arbeitete, hatte am Abend zuvor nur knapp reagiert. Er sei zwar stolz auf sie, habe aber Sorge, dass er in München nur mit großer Mühe eine neue Stelle finden würde. Julia verstand seine Bedenken, doch sie spürte, dass die Chance einmalig war.",
+        "Am Wochenende besuchte sie ihre Mutter in Halle, die sofort wissen wollte, ob Julia sich schon entschieden habe. Die Mutter hatte nach der Wende ihren Beruf neu aufbauen müssen und riet ihr, den Schritt zu wagen. Wenn sie in ihrer Jugend ein ähnliches Angebot bekommen hätte, wäre sie vielleicht schon früher in den Westen gegangen, meinte sie lachend.",
+        "Julia spürte jedoch, dass der Konflikt tiefer lag, als es zunächst schien. Die Familie bedeutete ihr viel, und sie wusste nicht, ob sie aus der Ferne genug für ihre Nichte und die Eltern da sein könnte. Außerdem hatte sie sich in Leipzig ein Netzwerk aufgebaut, das ihr bei wichtigen Entscheidungen half.",
+        "Am Montag sprach sie mit ihrer Chefin, Frau Dr. Winter, die ihr offen erklärte, dass die Firma in Leipzig künftig weniger Projekte anbieten könne. Dadurch wurde Julia klar, dass die Frage nicht nur persönlich, sondern auch beruflich geklärt werden musste. Frau Dr. Winter bot ihr an, einen Teil ihrer Arbeit remote zu erledigen, falls sie sich für einen Verbleib entschiede.",
+        "Julia bedankte sich für das Angebot, betonte aber, dass ein Kompromiss allein nicht reichen würde. Sie wollte eine Aufgabe, die sie langfristig fordert, und die gab es in Leipzig im Moment nicht. Als sie die Unterlagen aus München noch einmal durchsah, bemerkte sie, dass das Projekt im Bereich Energiespeicherung angesiedelt war, einem Thema, das sie seit dem Studium faszinierte.",
+        "In der Nacht konnte sie kaum schlafen. Sie überlegte, wie ihr Leben aussähe, wenn sie das Angebot abgelehnt hätte, und stellte fest, dass sie sich wahrscheinlich immer gefragt hätte, ob sie etwas verpasst habe. Dieser Gedanke ließ sie nicht mehr los, bis sie schließlich zum Telefon griff.",
+        "Am nächsten Morgen rief sie Tobias an und schlug vor, gemeinsam nach München zu fahren, um sich die Stadt anzusehen, bevor sie endgültig entscheide. Tobias war zunächst überrascht, dann erleichtert. Er sagte, es sei wichtig, dass sie beide offen über ihre Pläne sprächen, statt Entscheidungen übereinander zu treffen.",
+        "Julia wusste noch nicht, wie sie sich entscheiden würde, doch sie fühlte sich zum ersten Mal seit Tagen ruhiger. Sie hatte erkannt, dass es nicht darum ging, die perfekte Wahl zu treffen, sondern eine Entscheidung zu finden, mit der sie leben könne, und dafür die Menschen um sich herum einzubeziehen."
+      ],
+      "glossary": [
+        {
+          "de": "die Tragweite",
+          "ar": "الأثر / الأهمية"
+        },
+        {
+          "de": "das Angebot",
+          "ar": "العرض"
+        },
+        {
+          "de": "zögern",
+          "ar": "يتردد"
+        },
+        {
+          "de": "die Bedenken",
+          "ar": "التحفظات"
+        },
+        {
+          "de": "einmalig",
+          "ar": "فريد"
+        },
+        {
+          "de": "die Wende",
+          "ar": "التحول بعد 1989"
+        },
+        {
+          "de": "das Netzwerk",
+          "ar": "شبكة العلاقات"
+        },
+        {
+          "de": "der Verbleib",
+          "ar": "البقاء"
+        },
+        {
+          "de": "remote",
+          "ar": "عن بُعد"
+        },
+        {
+          "de": "der Kompromiss",
+          "ar": "حل وسط"
+        },
+        {
+          "de": "langfristig",
+          "ar": "على المدى الطويل"
+        },
+        {
+          "de": "die Energiespeicherung",
+          "ar": "تخزين الطاقة"
+        },
+        {
+          "de": "faszinieren",
+          "ar": "يبهر"
+        },
+        {
+          "de": "nicht loslassen",
+          "ar": "ما يسيبش"
+        },
+        {
+          "de": "gestehen",
+          "ar": "يعترف"
+        },
+        {
+          "de": "den Schritt wagen",
+          "ar": "يجازف بالخطوة"
+        },
+        {
+          "de": "einbeziehen",
+          "ar": "يشرك"
+        },
+        {
+          "de": "verpassen",
+          "ar": "يفوّت"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum zögerte Julia zunächst?",
+          "options": [
+            "Eine so wichtige Entscheidung braucht Zeit.",
+            "Das Gehalt war zu niedrig.",
+            "Sie wollte nicht nach München."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was befürchtete Tobias?",
+          "options": [
+            "Dass er in München keine Stelle als Lehrer findet.",
+            "Dass Julia ihn verlässt.",
+            "Dass die Miete in München zu hoch ist."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hätte Julias Mutter früher getan, wenn sie ein Angebot bekommen hätte?",
+          "options": [
+            "Sie wäre früher in den Westen gegangen.",
+            "Sie hätte früher geheiratet.",
+            "Sie wäre Lehrerin geworden."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was machte die Entscheidung für Julia schwer?",
+          "options": [
+            "Sie wollte die Familie nicht aus der Ferne vernachlässigen.",
+            "Die Firma in München war unseriös.",
+            "Sie kannte niemanden in Leipzig."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bot Frau Dr. Winter an?",
+          "options": [
+            "Eine Gehaltserhöhung.",
+            "Teilweise Remote-Arbeit, falls Julia bleibt.",
+            "Eine Versetzung nach München."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum war das Projekt in München für Julia besonders reizvoll?",
+          "options": [
+            "Es ging um ein Thema, das sie seit dem Studium fasziniert.",
+            "Es war das größte Projekt Deutschlands.",
+            "Es lag direkt am Meer."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was schlug Julia Tobias vor?",
+          "options": [
+            "Gemeinsam nach München zu fahren, um die Stadt anzusehen.",
+            "Sich in Leipzig zu trennen.",
+            "Die Entscheidung allein zu treffen."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_dorf_am_see",
+      "level": "B2",
+      "title": "Das Dorf am See",
+      "paragraphs": [
+        "Das Dorf Seewalden lag am Ende einer schmalen Straße, und seine Bewohner waren stolz darauf, dass hier nicht alles schnell verändert wurde. Als jedoch die Gemeinde beschloss, einen Teil des Dorfplatzes für eine Solaranlage zu nutzen, sorgte das für Aufregung. Manche Einwohner fürchteten um die Ruhe, andere sahen darin eine Chance, dass das Dorf endlich unabhängiger würde.",
+        "Der Bürgermeister, Herr Lindner, war vor zwei Jahren ins Amt gekommen und hatte versprochen, die Energiefrage ernst zu nehmen. Er verwies auf die steigenden Strompreise und darauf, dass die Nachbargemeinden bereits Windräder errichtet hatten. Trotzdem wurde sein Vorschlag im Gemeinderat zunächst kontrovers diskutiert.",
+        "Bei einer Versammlung im Gemeindehaus meldete sich die Landwirtin Brigitte Vogel zu Wort. Sie erklärte, dass sie zwar für erneuerbare Energien sei, aber nicht wolle, dass wertvolle Ackerflächen verloren gingen. Ihr Einwand wurde von vielen Anwesenden unterstützt, sodass der Gemeinderat den Antrag zurückstellte.",
+        "Obwohl die Diskussion hitzig war, gelang es einer Gruppe junger Familien, eine neue Idee zu entwickeln. Sie schlug vor, eine Genossenschaft zu gründen, deren Mitglieder gemeinsam eine Anlage auf dem Dach der alten Schule errichten sollten. Die Pläne wurden sorgfältig geprüft, bevor man sie den Bewohnern vorstellte.",
+        "Im Frühjahr wurde die Genossenschaft offiziell gegründet. Die Mitgliedsbeiträge wurden gesammelt, und ein Fachbetrieb aus der Region erhielt den Auftrag, die Solarpanele zu installieren. Die Arbeiten dauerten mehrere Wochen, und viele Dorfbewohner halfen mit, weil sie wussten, dass ihr Engagement dem Projekt zugutekommen würde.",
+        "Als die Anlage schließlich in Betrieb genommen wurde, war die Freude groß. Der erzeugte Strom wurde teils in die Schule eingespeist, teils an die Mitglieder verkauft. Frau Vogel, die anfangs skeptisch gewesen war, gestand schmunzelnd ein, dass sie inzwischen die Vorteile sehe, zumal ihre Ackerflächen vom Bau nicht betroffen waren.",
+        "Dennoch gab es auch Kritik. Einige Bewohner bemängelten, dass die Entscheidung zu schnell getroffen worden sei und dass sie nicht rechtzeitig informiert worden seien. Der Bürgermeister räumte ein, dass man beim nächsten Projekt mehr Zeit für Gespräche einplanen müsse, damit alle Meinungen gehört würden.",
+        "Im Herbst kam eine Delegation aus einer Nachbarstadt, die sich das Projekt ansehen wollte. Die Gäste waren beeindruckt davon, wie gut die Gemeinschaft zusammengearbeitet hatte. Herr Lindner antwortete auf ihre Frage nach dem Erfolgsrezept, dass man vor allem Vertrauen aufbauen müsse, bevor man irgendetwas plane.",
+        "Am Ende des Jahres hatte sich das Leben in Seewalden spürbar verändert. Die Menschen sprachen häufiger miteinander, und die Schule konnte dank der günstigen Energie zusätzliche Mittel für Lernmaterial verwenden. Ob das Modell auch anderswo funktionieren würde, blieb offen, doch im Dorf war man sich einig, dass sich der Mut gelohnt hatte."
+      ],
+      "glossary": [
+        {
+          "de": "die Gemeinde",
+          "ar": "البلدية / القرية"
+        },
+        {
+          "de": "der Gemeinderat",
+          "ar": "المجلس البلدي"
+        },
+        {
+          "de": "kontrovers",
+          "ar": "مثير للجدل"
+        },
+        {
+          "de": "der Einwand",
+          "ar": "الاعتراض"
+        },
+        {
+          "de": "die Ackerfläche",
+          "ar": "الأرض الزراعية"
+        },
+        {
+          "de": "hitzig",
+          "ar": "حامي الخلاف"
+        },
+        {
+          "de": "die Genossenschaft",
+          "ar": "التعاونية"
+        },
+        {
+          "de": "der Mitgliedsbeitrag",
+          "ar": "الاشتراك"
+        },
+        {
+          "de": "der Fachbetrieb",
+          "ar": "شركة متخصصة"
+        },
+        {
+          "de": "einspeisen",
+          "ar": "يضخ في الشبكة"
+        },
+        {
+          "de": "schmunzelnd",
+          "ar": "مبتسم بخفة"
+        },
+        {
+          "de": "einräumen",
+          "ar": "يعترف"
+        },
+        {
+          "de": "die Delegation",
+          "ar": "الوفد"
+        },
+        {
+          "de": "das Vertrauen",
+          "ar": "الثقة"
+        },
+        {
+          "de": "unabhängig",
+          "ar": "مستقل"
+        },
+        {
+          "de": "das Engagement",
+          "ar": "المشاركة التطوعية"
+        },
+        {
+          "de": "beeindruckt",
+          "ar": "منبهر"
+        },
+        {
+          "de": "der Dorfplatz",
+          "ar": "الساحة"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum war die Solaranlage im Dorf umstritten?",
+          "options": [
+            "Manche Einwohner fürchteten um die Ruhe.",
+            "Sie war zu teuer für die Gemeinde.",
+            "Sie sollte auf einem Acker gebaut werden."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war Brigitte Vogels Einwand?",
+          "options": [
+            "Wertvolle Ackerflächen sollten nicht verloren gehen.",
+            "Sie wollte keine Solarpanele.",
+            "Sie hatte kein Geld für die Mitgliedsbeiträge."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo sollte die Anlage laut der Genossenschaft errichtet werden?",
+          "options": [
+            "Auf dem Dorfplatz.",
+            "Auf einem Feld am See.",
+            "Auf dem Dach der alten Schule."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was passierte mit dem erzeugten Strom?",
+          "options": [
+            "Er wurde teils an die Schule und teils an die Mitglieder abgegeben.",
+            "Er wurde komplett ins Ausland verkauft.",
+            "Er wurde gespeichert, aber nie genutzt."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kritisierten einige Bewohner?",
+          "options": [
+            "Die Entscheidung sei zu schnell getroffen und nicht rechtzeitig kommuniziert worden.",
+            "Die Anlage sei zu klein.",
+            "Die Mitgliedsbeiträge seien zu niedrig."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was antwortete Herr Lindner auf die Frage nach dem Erfolgsrezept?",
+          "options": [
+            "Man brauche keine Genossenschaft.",
+            "Man müsse vor allem Vertrauen aufbauen.",
+            "Man solle sofort Windräder bauen."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Veränderung wird am Ende beschrieben?",
+          "options": [
+            "Die Menschen sprechen häufiger miteinander.",
+            "Die Einwohner ziehen aus dem Dorf weg.",
+            "Die Schule wird geschlossen."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "b2_brief_im_keller",
+      "level": "B2",
+      "title": "Der Brief im Keller",
+      "paragraphs": [
+        "Als Sami nach dem Tod seines Großvaters den Keller des alten Hauses ausräumte, fand er unter einem Stapel vergilbter Zeitungen eine Holzkiste. Darin lag ein Bündel Briefe, die teils auf Arabisch, teils auf Deutsch geschrieben waren und deren Datum mehr als vierzig Jahre zurücklag. Sami spürte sofort, dass er etwas entdeckt hatte, das seine Familie lange verschwiegen hatte.",
+        "Der Großvater, Yusuf, war in den siebziger Jahren als junger Mann nach Deutschland gekommen, um in einer Fabrik zu arbeiten. Er hatte nie viel über diese Zeit erzählt, sondern nur gesagt, dass er damals keine Wahl gehabt habe. Sami hatte immer vermutet, dass dahinter eine schwierige Geschichte steckte, die man nicht näher beschreiben wollte.",
+        "Der erste Brief war an eine Frau namens Nadia gerichtet, die in Kairo lebte. Yusuf schrieb darin, dass er sie vermisse und dass er bald zurückkehren werde, sobald er genug Geld verdient hätte. Sami war überrascht, denn er hatte gedacht, die Briefe seien an seine Großmutter gerichtet.",
+        "Je weiter er las, desto mehr verstand er, dass die Briefe eine lange Geschichte von Trennung und Hoffnung erzählten. Yusuf schilderte, wie einsam er sich in den ersten Jahren gefühlt habe, wie er in einem kalten Zimmer gewohnt und nur selten Post aus der Heimat erhalten habe. Obwohl die Lage schwierig gewesen sei, habe er nie aufgegeben.",
+        "Besonders bewegt war Sami von einem Brief, in dem Yusuf schrieb, dass er mit seiner Frau nach Deutschland kommen wolle, damit ihre Kinder eine bessere Zukunft hätten. Ein Satz stand ihm noch lange vor Augen: „Wenn ich gewusst hätte, wie lang der Weg wird, wäre ich vielleicht nie aufgebrochen.“ Sami fragte sich, ob der Großvater damit bereut hatte oder ob er einfach nur müde gewesen war.",
+        "Sami fragte seine Mutter Amal, die im Nebenzimmer Kaffee kochte. Sie erzählte ihm, dass ihr Vater nach der Ankunft in Deutschland zunächst in einem Wohnheim gelebt habe und dass er seine Frau erst nach mehreren Jahren nachholen konnte. Amal gestand, dass sie die Briefe kannte, aber nie hatte lesen wollen, weil sie schmerzhafte Erinnerungen weckten.",
+        "Am Abend saßen Sami und Amal zusammen am Küchentisch und lasen einige Briefe gemeinsam. Amal übersetzte die arabischen Passagen, und immer wieder mussten beide lächeln oder schweigen. Sami merkte, dass er seinen Großvater nun besser verstand, obwohl dieser nie offen über seine Gefühle gesprochen hatte.",
+        "Am nächsten Morgen beschloss Sami, Nadia ausfindig zu machen. Er recherchierte im Internet und fand über einen Kontakt in Kairo eine alte Adresse. Nach einigen Tagen erhielt er eine Antwort von einer Verwandten, die bestätigte, dass Nadia vor zwanzig Jahren gestorben war, dass sie Yusuf aber nie vergessen habe.",
+        "Sami legte das Telefon zur Seite und dachte an die Kiste im Keller. Er wusste nun, dass seine Familie eine Geschichte hatte, die weit über den Alltag hinausging. Er beschloss, die Briefe nicht im Keller zu lassen, sondern sie zu sammeln, zu übersetzen und seinen Kindern eines Tages zu erzählen, damit sie wussten, woher sie kamen."
+      ],
+      "glossary": [
+        {
+          "de": "vergilbt",
+          "ar": "مصفر"
+        },
+        {
+          "de": "die Holzkiste",
+          "ar": "الصندوق الخشبي"
+        },
+        {
+          "de": "verschweigen",
+          "ar": "يخفي"
+        },
+        {
+          "de": "die Fabrik",
+          "ar": "المصنع"
+        },
+        {
+          "de": "die Wahl",
+          "ar": "الاختيار"
+        },
+        {
+          "de": "sich einsam fühlen",
+          "ar": "يحس بالوحدة"
+        },
+        {
+          "de": "das Wohnheim",
+          "ar": "السكن الجماعي"
+        },
+        {
+          "de": "nachholen",
+          "ar": "يلحق / يجيب بعد"
+        },
+        {
+          "de": "übersetzen",
+          "ar": "يترجم"
+        },
+        {
+          "de": "schmerzhaft",
+          "ar": "مؤلم"
+        },
+        {
+          "de": "die Erinnerung",
+          "ar": "الذكرى"
+        },
+        {
+          "de": "recherchieren",
+          "ar": "يبحث"
+        },
+        {
+          "de": "bereuen",
+          "ar": "يندم"
+        },
+        {
+          "de": "aufbrechen",
+          "ar": "يسافر / يمشي"
+        },
+        {
+          "de": "ausfindig machen",
+          "ar": "يلاقي"
+        },
+        {
+          "de": "das Familienerbe",
+          "ar": "التراث العائلي"
+        },
+        {
+          "de": "vermissen",
+          "ar": "يشتاق"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo fand Sami die Briefe?",
+          "options": [
+            "Unter Zeitungen in einer Holzkiste im Keller.",
+            "In einer Schublade im Schlafzimmer.",
+            "In einem Buch auf dem Dachboden."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hatte der Großvater über seine Zeit in Deutschland erzählt?",
+          "options": [
+            "Dass er damals keine Wahl gehabt habe.",
+            "Dass er ein berühmter Arbeiter gewesen sei.",
+            "Dass er sich an nichts mehr erinnere."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum war Sami überrascht, als er den Namen Nadia las?",
+          "options": [
+            "Er hatte gedacht, die Briefe seien an seine Großmutter gerichtet.",
+            "Nadia war eine bekannte Schauspielerin.",
+            "Der Name war in der Familie verboten."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was schilderte Yusuf über seine ersten Jahre?",
+          "options": [
+            "Dass er einsam war und in einem kalten Zimmer lebte.",
+            "Dass er in einer Villa wohnte.",
+            "Dass er schnell reich wurde."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was deutet der Satz „Wenn ich gewusst hätte, wie lang der Weg wird …“ an?",
+          "options": [
+            "Yusuf bereut möglicherweise seine Entscheidung.",
+            "Yusuf war sehr glücklich über seine Entscheidung.",
+            "Yusuf wollte sofort zurückkehren."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hatte Amal die Briefe nie lesen wollen?",
+          "options": [
+            "Sie weckten schmerzhafte Erinnerungen.",
+            "Sie hatte keine Zeit dafür.",
+            "Sie konnte kein Arabisch."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was herausfand Sami über Nadia?",
+          "options": [
+            "Dass sie vor zwanzig Jahren gestorben war, aber Yusuf nie vergessen hatte.",
+            "Dass sie noch in Berlin lebt.",
+            "Dass sie Yusuf nie gekannt hatte."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

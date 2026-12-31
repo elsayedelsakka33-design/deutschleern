@@ -1,0 +1,560 @@
+{
+  "id": "b2_arbeit_wandel",
+  "level": "B2",
+  "title": "Arbeit im Wandel",
+  "source": "original",
+  "lessons": [
+    "Homeoffice und Flexibilität",
+    "Fachkräfte und Weiterbildung",
+    "Arbeitsrecht und Gehalt"
+  ],
+  "words": [
+    {
+      "id": "b2_homeoffice",
+      "article": "das",
+      "de": "Homeoffice",
+      "ar": "العمل من البيت",
+      "example": "Das Homeoffice spart den Weg zur Arbeit."
+    },
+    {
+      "id": "b2_fachkraeftemangel",
+      "article": "der",
+      "de": "Fachkräftemangel",
+      "ar": "نقص الكفاءات",
+      "example": "Der Fachkräftemangel betrifft viele Branchen."
+    },
+    {
+      "id": "b2_teamleitung",
+      "article": "die",
+      "de": "Teamleitung",
+      "ar": "قيادة الفريق",
+      "example": "Die Teamleitung wechselt im Sommer."
+    },
+    {
+      "id": "b2_arbeitsklima",
+      "article": "das",
+      "de": "Arbeitsklima",
+      "ar": "أجواء العمل",
+      "example": "Das Arbeitsklima im Büro ist gut."
+    },
+    {
+      "id": "b2_betriebsrat",
+      "article": "der",
+      "de": "Betriebsrat",
+      "ar": "مجلس العمال",
+      "example": "Der Betriebsrat vertritt die Mitarbeiter."
+    },
+    {
+      "id": "b2_gewerkschaft",
+      "article": "die",
+      "de": "Gewerkschaft",
+      "ar": "النقابة العمالية",
+      "example": "Die Gewerkschaft verhandelt über die Löhne."
+    },
+    {
+      "id": "b2_tarifvertrag",
+      "article": "der",
+      "de": "Tarifvertrag",
+      "ar": "الاتفاقية الجماعية",
+      "example": "Der Tarifvertrag regelt die Arbeitszeit."
+    },
+    {
+      "id": "b2_mindestlohn",
+      "article": "der",
+      "de": "Mindestlohn",
+      "ar": "الحد الأدنى للأجر",
+      "example": "Der Mindestlohn steigt nächstes Jahr."
+    },
+    {
+      "id": "b2_schichtarbeit",
+      "article": "die",
+      "de": "Schichtarbeit",
+      "ar": "العمل بالورديات",
+      "example": "Die Schichtarbeit ist sehr anstrengend."
+    },
+    {
+      "id": "b2_nachtschicht",
+      "article": "die",
+      "de": "Nachtschicht",
+      "ar": "وردية الليل",
+      "example": "Er arbeitet diese Woche in der Nachtschicht."
+    },
+    {
+      "id": "b2_ueberlastung",
+      "article": "die",
+      "de": "Überlastung",
+      "ar": "الإرهاق من كثرة الشغل",
+      "example": "Die Überlastung führt oft zu Krankheit."
+    },
+    {
+      "id": "b2_arbeitsbelastung",
+      "article": "die",
+      "de": "Arbeitsbelastung",
+      "ar": "حجم الضغط في الشغل",
+      "example": "Die Arbeitsbelastung ist in diesem Monat hoch."
+    },
+    {
+      "id": "b2_work_life_balance",
+      "article": "die",
+      "de": "Work-Life-Balance",
+      "ar": "التوازن بين العمل والحياة",
+      "example": "Eine gute Work-Life-Balance ist wichtig."
+    },
+    {
+      "id": "b2_kuendigungsschutz",
+      "article": "der",
+      "de": "Kündigungsschutz",
+      "ar": "الحماية من الفصل",
+      "example": "Der Kündigungsschutz gilt nach sechs Monaten."
+    },
+    {
+      "id": "b2_arbeitsrecht",
+      "article": "das",
+      "de": "Arbeitsrecht",
+      "ar": "قانون العمل",
+      "example": "Das Arbeitsrecht schützt die Beschäftigten."
+    },
+    {
+      "id": "b2_befristung",
+      "article": "die",
+      "de": "Befristung",
+      "ar": "التعاقد لمدة محددة",
+      "example": "Die Befristung des Vertrags endet im Mai."
+    },
+    {
+      "id": "b2_teilzeitkraft",
+      "article": "die",
+      "de": "Teilzeitkraft",
+      "ar": "موظف بدوام جزئي",
+      "example": "Die Teilzeitkraft arbeitet zwanzig Stunden."
+    },
+    {
+      "id": "b2_aushilfe",
+      "article": "die",
+      "de": "Aushilfe",
+      "ar": "العامل المؤقت",
+      "example": "Im Sommer brauchen wir eine Aushilfe."
+    },
+    {
+      "id": "b2_minijob",
+      "article": "der",
+      "de": "Minijob",
+      "ar": "الوظيفة الصغيرة بأجر محدود",
+      "example": "Viele Studenten haben einen Minijob."
+    },
+    {
+      "id": "b2_freiberufler",
+      "article": "der",
+      "de": "Freiberufler",
+      "ar": "العامل الحر",
+      "example": "Der Freiberufler arbeitet auf Projektbasis."
+    },
+    {
+      "id": "b2_selbststaendige",
+      "article": "die",
+      "de": "Selbstständige",
+      "ar": "صاحبة العمل الحر",
+      "example": "Die Selbstständige hat ein eigenes Büro."
+    },
+    {
+      "id": "b2_unternehmensgruendung",
+      "article": "die",
+      "de": "Unternehmensgründung",
+      "ar": "تأسيس الشركة",
+      "example": "Die Unternehmensgründung war schwierig."
+    },
+    {
+      "id": "b2_start_up",
+      "article": "das",
+      "de": "Start-up",
+      "ar": "الشركة الناشئة",
+      "example": "Das Start-up sucht neue Programmierer."
+    },
+    {
+      "id": "b2_konzern",
+      "article": "der",
+      "de": "Konzern",
+      "ar": "الشركة الكبرى",
+      "example": "Der Konzern hat Filialen in vielen Ländern."
+    },
+    {
+      "id": "b2_mittelstand",
+      "article": "der",
+      "de": "Mittelstand",
+      "ar": "الشركات المتوسطة",
+      "example": "Der Mittelstand ist das Rückgrat der Wirtschaft."
+    },
+    {
+      "id": "b2_auftraggeber",
+      "article": "der",
+      "de": "Auftraggeber",
+      "ar": "صاحب الطلب / العميل",
+      "example": "Der Auftraggeber war mit dem Ergebnis zufrieden."
+    },
+    {
+      "id": "b2_projektleiter",
+      "article": "der",
+      "de": "Projektleiter",
+      "ar": "مدير المشروع",
+      "example": "Der Projektleiter plant den nächsten Schritt."
+    },
+    {
+      "id": "b2_arbeitszeitkonto",
+      "article": "der",
+      "de": "Arbeitszeitkonto",
+      "ar": "حساب ساعات العمل",
+      "example": "Das Arbeitszeitkonto zeigt die Überstunden."
+    },
+    {
+      "id": "b2_gleitzeit",
+      "article": "die",
+      "de": "Gleitzeit",
+      "ar": "الدوام المرن",
+      "example": "Mit Gleitzeit kann ich früher beginnen."
+    },
+    {
+      "id": "b2_sabbatical",
+      "article": "das",
+      "de": "Sabbatical",
+      "ar": "الإجازة الطويلة من العمل",
+      "example": "Sie nimmt ein Sabbatical für ein Jahr."
+    },
+    {
+      "id": "b2_ruhestand",
+      "article": "der",
+      "de": "Ruhestand",
+      "ar": "التقاعد",
+      "example": "Im Ruhestand reist er viel."
+    },
+    {
+      "id": "b2_ausbildungsvertrag",
+      "article": "der",
+      "de": "Ausbildungsvertrag",
+      "ar": "عقد التدريب المهني",
+      "example": "Der Ausbildungsvertrag wurde unterschrieben."
+    },
+    {
+      "id": "b2_berufsabschluss",
+      "article": "der",
+      "de": "Berufsabschluss",
+      "ar": "المؤهل المهني",
+      "example": "Ohne Berufsabschluss ist es schwer."
+    },
+    {
+      "id": "b2_umschulung",
+      "article": "die",
+      "de": "Umschulung",
+      "ar": "إعادة التدريب المهني",
+      "example": "Die Umschulung dauert zwei Jahre."
+    },
+    {
+      "id": "b2_strukturwandel",
+      "article": "der",
+      "de": "Strukturwandel",
+      "ar": "التغير الهيكلي",
+      "example": "Der Strukturwandel verändert ganze Regionen."
+    },
+    {
+      "id": "b2_auslagerung",
+      "article": "die",
+      "de": "Auslagerung",
+      "ar": "النقل إلى خارج الشركة",
+      "example": "Die Auslagerung spart Kosten."
+    },
+    {
+      "id": "b2_entlohnung",
+      "article": "die",
+      "de": "Entlohnung",
+      "ar": "الأجر والمكافأة",
+      "example": "Die Entlohnung ist fair."
+    },
+    {
+      "id": "b2_delegieren",
+      "de": "delegieren",
+      "ar": "يفوّض المهام",
+      "example": "Die Chefin delegiert viele Aufgaben."
+    },
+    {
+      "id": "b2_sich_bewaehren",
+      "de": "sich bewähren",
+      "ar": "يثبت جدارته",
+      "example": "Er hat sich in der Probezeit bewährt."
+    },
+    {
+      "id": "b2_sich_durchsetzen",
+      "de": "sich durchsetzen",
+      "ar": "يفرض نفسه / يكسب",
+      "example": "Sie setzt sich im Team durch."
+    },
+    {
+      "id": "b2_sich_spezialisieren",
+      "de": "sich spezialisieren",
+      "ar": "يتخصص",
+      "example": "Er hat sich auf Software spezialisiert."
+    },
+    {
+      "id": "b2_einarbeiten",
+      "de": "einarbeiten",
+      "ar": "يدرّب على العمل",
+      "example": "Die neue Kollegin wird eingearbeitet."
+    },
+    {
+      "id": "b2_umschulen",
+      "de": "umschulen",
+      "ar": "يعيد تدريب مهنياً",
+      "example": "Man kann sich im Alter umschulen lassen."
+    },
+    {
+      "id": "b2_ausbauen",
+      "de": "ausbauen",
+      "ar": "يوسّع",
+      "example": "Die Firma will ihre Produktion ausbauen."
+    },
+    {
+      "id": "b2_karrierechance",
+      "article": "die",
+      "de": "Karrierechance",
+      "ar": "فرصة للتقدم المهني",
+      "example": "Die Karrierechance war groß."
+    },
+    {
+      "id": "b2_befoerderung",
+      "article": "die",
+      "de": "Beförderung",
+      "ar": "الترقية",
+      "example": "Die Beförderung kam überraschend."
+    },
+    {
+      "id": "b2_abfindung",
+      "article": "die",
+      "de": "Abfindung",
+      "ar": "التعويض عند إنهاء العمل",
+      "example": "Die Abfindung war hoch."
+    },
+    {
+      "id": "b2_stellenangebot",
+      "article": "das",
+      "de": "Stellenangebot",
+      "ar": "عرض الوظيفة",
+      "example": "Das Stellenangebot klingt gut."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passiv-Ersatzformen (man، sich lassen، Zustandspassiv)",
+      "explain_ar": "بدل الـ Passiv العادي، بنستخدم كذا بديل: man + فعل بالمعنى السلبي، وsich lassen + Infinitiv بمعنى \"يمكن يتعمل\"، وsein + Partizip II بيوصف الحالة اللي وصلت لها الحاجة بعد ما اتعملت.",
+      "examples": [
+        {
+          "de": "Man arbeitet heute oft flexibel.",
+          "ar": "النهاردة الناس كتير بيشتغلوا بمرونة."
+        },
+        {
+          "de": "Die Arbeitszeit lässt sich leicht planen.",
+          "ar": "ساعات الشغل ممكن تتخطط بسهولة."
+        },
+        {
+          "de": "Der Vertrag ist schon unterschrieben.",
+          "ar": "العقد اتوقع خلاص."
+        }
+      ],
+      "table": [
+        [
+          "الصيغة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "man + Verb",
+          "حد بيعمل / الناس بتعمل",
+          "Man bespricht das im Team."
+        ],
+        [
+          "sich lassen + Infinitiv",
+          "يمكن يتعمل",
+          "Das lässt sich ändern."
+        ],
+        [
+          "sein + Partizip II",
+          "الحالة بعد الانتهاء",
+          "Die Akte ist geprüft."
+        ]
+      ],
+      "tip_ar": "sich lassen بيتعمل بنفس شكل الـ Präsens، وبيكون معناه \"ممكن\" مش \"اتعمل\"."
+    },
+    {
+      "title": "Erweitertes Partizip als Attribut (der im Büro arbeitende Kollege)",
+      "explain_ar": "ممكن نحط الـ Partizip قبل الاسم ومعاه كلمات تانية زي صفة طويلة: der im Büro arbeitende Kollege. Partizip I (بالـ d) بيعبر عن حدث بيحصل وقت الكلام، وPartizip II بيعبر عن حدث خلص.",
+      "examples": [
+        {
+          "de": "Die im Büro arbeitende Kollegin ist sehr nett.",
+          "ar": "الزميلة اللي بتشتغل في المكتب دي لطيفة جدًا."
+        },
+        {
+          "de": "Der gestern eingestellte Mitarbeiter kommt heute.",
+          "ar": "الموظف اللي اتوظف امبارح جاي النهاردة."
+        }
+      ],
+      "table": [
+        [
+          "النوع",
+          "الشكل",
+          "المعنى"
+        ],
+        [
+          "Partizip I",
+          "arbeitende",
+          "بيحصل الآن"
+        ],
+        [
+          "Partizip II",
+          "eingestellte",
+          "حدث خلص"
+        ]
+      ],
+      "tip_ar": "لو الكلام طويل قبل الاسم، الأسهل إنك تفهمه من الآخر: ابدأ بالاسم وبعدين اقرا الكلمات اللي قبله."
+    }
+  ],
+  "reading": {
+    "title": "Homeoffice: Freiheit mit neuen Fragen",
+    "text": "Seit der Pandemie gehört das Homeoffice für viele Beschäftigte zum Alltag. Befragungen zeigen, dass ein Großteil der Angestellten die gewonnene Flexibilität schätzt, zumal sich lange Pendelzeiten nun vermeiden lassen. Dennoch gehen die Unternehmen sehr unterschiedlich damit um. Während Softwarefirmen Hybridmodelle längst etabliert haben, kehren viele Industriebetriebe schrittweise zur Präsenzpflicht zurück. Arbeitsrechtler weisen darauf hin, dass die Arbeitszeit auch zu Hause erfasst werden muss, damit sich Überstunden nicht unbemerkt anhäufen. Gewerkschaften fordern außerdem einen Anspruch auf einen Heimarbeitsplatz, sofern keine betrieblichen Gründe dagegen sprechen. Ob diese Forderung umgesetzt wird, bleibt abzuwarten. Fest steht allerdings, dass gute Führung und klare Absprachen im Team über den Erfolg des Modells entscheiden. Eine Umfrage unter Personalchefs ergab außerdem, dass viele Firmen zwar Homeoffice erlauben, aber nur an bestimmten Wochentagen. Mitarbeiter sehen darin einen Kompromiss, der Konzentration und Zusammenarbeit verbinden soll. Wer neu im Betrieb ist, arbeitet allerdings meist lieber vor Ort, weil das Einarbeiten dort leichter fällt.",
+    "questions": [
+      {
+        "q": "Was zeigen die Befragungen?",
+        "options": [
+          "Viele Angestellte schätzen die gewonnene Flexibilität.",
+          "Die meisten Angestellten möchten lieber wieder ins Büro zurück.",
+          "Das Homeoffice hat die Arbeitszeit insgesamt verkürzt."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie verhalten sich die Firmen laut Text?",
+        "options": [
+          "Alle Firmen haben das Homeoffice inzwischen abgeschafft.",
+          "Die Unternehmen reagieren unterschiedlich: Software-Firmen bleiben beim Hybridmodell, die Industrie kehrt zurück.",
+          "Industriebetriebe haben das Homeoffice schon immer bevorzugt."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was verlangen die Arbeitsrechtler?",
+        "options": [
+          "Homeoffice-Stunden sollen nicht als Arbeitszeit zählen.",
+          "Firmen sollen das Homeoffice vollständig verbieten.",
+          "Die Arbeitszeit soll auch im Homeoffice dokumentiert werden."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was fordern die Gewerkschaften?",
+        "options": [
+          "Einen Anspruch auf Homeoffice, wenn keine betrieblichen Gründe dagegen sprechen.",
+          "Ein generelles Verbot des Homeoffice.",
+          "Höhere Löhne für alle, die von zu Hause arbeiten."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was entscheidet laut Text über den Erfolg des Modells?",
+        "options": [
+          "Die Größe der Wohnung der Beschäftigten.",
+          "Gute Führung und klare Absprachen im Team.",
+          "Die Länge des Weges zur Arbeit."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Die Arbeit ___ heute erledigt.",
+      "options": [
+        "wird",
+        "werden",
+        "worden"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Stelle ___ im Internet ausgeschrieben.",
+      "options": [
+        "worden",
+        "wurde",
+        "werden"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Bewerbung lässt sich online ___.",
+      "options": [
+        "abgeschickt",
+        "abzuschicken",
+        "abschicken"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die im Büro ___ Mitarbeiterin ist neu.",
+      "options": [
+        "arbeitende",
+        "gearbeitete",
+        "arbeitet"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Vertrag ist bereits ___.",
+      "options": [
+        "unterschreiben",
+        "unterschrieben",
+        "unterschrieb"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wegen der Krise ___ viele Stellen gestrichen.",
+      "options": [
+        "werden",
+        "worden",
+        "wurden"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Firma sucht Mitarbeiter, ___ Flexibilität mitbringen.",
+      "options": [
+        "die",
+        "denen",
+        "deren"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Viele Firmen bieten Homeoffice an, ___ die Mitarbeiter flexibler sind.",
+      "options": [
+        "obwohl",
+        "sodass",
+        "trotzdem"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ die Arbeit getan ist, geht er nach Hause.",
+      "options": [
+        "Obwohl",
+        "Damit",
+        "Nachdem"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie hat sich entschieden, ___ Weiterbildung zu machen.",
+      "options": [
+        "einen",
+        "eine",
+        "einer"
+      ],
+      "answer": 1
+    }
+  ]
+}

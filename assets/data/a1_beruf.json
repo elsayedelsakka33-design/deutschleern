@@ -1,0 +1,429 @@
+{
+  "id": "a1_beruf",
+  "level": "A1",
+  "title": "Beruf und Arbeit",
+  "source": "original",
+  "lessons": [
+    "Was machst du beruflich?",
+    "Wo arbeitest du?",
+    "Was lernst du?"
+  ],
+  "words": [
+    {
+      "id": "a1_beruf_n",
+      "article": "der",
+      "de": "Beruf",
+      "ar": "المهنة",
+      "example": "Mein Beruf ist interessant."
+    },
+    {
+      "id": "a1_lehrer",
+      "article": "der",
+      "de": "Lehrer",
+      "ar": "المدرس",
+      "example": "Er ist Lehrer."
+    },
+    {
+      "id": "a1_arzt",
+      "article": "der",
+      "de": "Arzt",
+      "ar": "الطبيب",
+      "example": "Der Arzt ist sehr nett."
+    },
+    {
+      "id": "a1_arbeit",
+      "article": "die",
+      "de": "Arbeit",
+      "ar": "العمل",
+      "example": "Die Arbeit ist lang."
+    },
+    {
+      "id": "a1_buero",
+      "article": "das",
+      "de": "Büro",
+      "ar": "المكتب",
+      "example": "Ich arbeite im Büro."
+    },
+    {
+      "id": "a1_schule",
+      "article": "die",
+      "de": "Schule",
+      "ar": "المدرسة",
+      "example": "Die Schule ist groß."
+    },
+    {
+      "id": "a1_lernen",
+      "de": "lernen",
+      "ar": "يتعلم",
+      "example": "Ich lerne Deutsch."
+    },
+    {
+      "id": "a1_machen",
+      "de": "machen",
+      "ar": "يفعل",
+      "example": "Was machst du heute?"
+    },
+    {
+      "id": "a1_arbeiten_2",
+      "de": "arbeiten",
+      "ar": "يعمل",
+      "example": "Wir arbeiten zusammen."
+    },
+    {
+      "id": "a1_ingenieur",
+      "article": "der",
+      "de": "Ingenieur",
+      "ar": "المهندس",
+      "example": "Mein Vater ist Ingenieur."
+    },
+    {
+      "id": "a1_polizist",
+      "article": "der",
+      "de": "Polizist",
+      "ar": "الشرطي / الظابط",
+      "example": "Der Polizist ist hier."
+    },
+    {
+      "id": "a1_koch",
+      "article": "der",
+      "de": "Koch",
+      "ar": "الطباخ",
+      "example": "Der Koch arbeitet im Restaurant."
+    },
+    {
+      "id": "a1_verkaufer",
+      "article": "der",
+      "de": "Verkäufer",
+      "ar": "البائع",
+      "example": "Der Verkäufer ist freundlich."
+    },
+    {
+      "id": "a1_krankenschwester",
+      "article": "die",
+      "de": "Krankenschwester",
+      "ar": "الممرضة",
+      "example": "Meine Schwester ist Krankenschwester."
+    },
+    {
+      "id": "a1_backer",
+      "article": "der",
+      "de": "Bäcker",
+      "ar": "الخباز",
+      "example": "Der Bäcker backt Brot."
+    },
+    {
+      "id": "a1_student",
+      "article": "der",
+      "de": "Student",
+      "ar": "الطالب",
+      "example": "Ich bin Student."
+    },
+    {
+      "id": "a1_firma",
+      "article": "die",
+      "de": "Firma",
+      "ar": "الشركة",
+      "example": "Die Firma ist groß."
+    },
+    {
+      "id": "a1_job",
+      "article": "der",
+      "de": "Job",
+      "ar": "الشغل",
+      "example": "Mein Job ist gut."
+    },
+    {
+      "id": "a1_chef",
+      "article": "der",
+      "de": "Chef",
+      "ar": "المدير",
+      "example": "Mein Chef ist nett."
+    },
+    {
+      "id": "a1_kollege",
+      "article": "der",
+      "de": "Kollege",
+      "ar": "الزميل",
+      "example": "Mein Kollege kommt aus Berlin."
+    },
+    {
+      "id": "a1_kollegin",
+      "article": "die",
+      "de": "Kollegin",
+      "ar": "الزميلة",
+      "example": "Meine Kollegin spricht Deutsch."
+    },
+    {
+      "id": "a1_gehalt",
+      "article": "das",
+      "de": "Gehalt",
+      "ar": "المرتب",
+      "example": "Das Gehalt ist hoch."
+    },
+    {
+      "id": "a1_termin",
+      "article": "der",
+      "de": "Termin",
+      "ar": "الميعاد",
+      "example": "Ich habe einen Termin um zehn."
+    },
+    {
+      "id": "a1_feierabend",
+      "article": "der",
+      "de": "Feierabend",
+      "ar": "نهاية الشغل",
+      "example": "Am Abend habe ich Feierabend."
+    },
+    {
+      "id": "a1_wochenende",
+      "article": "das",
+      "de": "Wochenende",
+      "ar": "نهاية الأسبوع",
+      "example": "Am Wochenende schlafe ich lang."
+    },
+    {
+      "id": "a1_pause",
+      "article": "die",
+      "de": "Pause",
+      "ar": "الاستراحة",
+      "example": "Die Pause ist um zwölf."
+    },
+    {
+      "id": "a1_sekretarin",
+      "article": "die",
+      "de": "Sekretärin",
+      "ar": "السكرتيرة",
+      "example": "Die Sekretärin ist im Büro."
+    },
+    {
+      "id": "a1_fabrik",
+      "article": "die",
+      "de": "Fabrik",
+      "ar": "المصنع",
+      "example": "Mein Onkel arbeitet in einer Fabrik."
+    },
+    {
+      "id": "a1_hotel",
+      "article": "das",
+      "de": "Hotel",
+      "ar": "الفندق",
+      "example": "Das Hotel ist neu."
+    },
+    {
+      "id": "a1_verdienen",
+      "de": "verdienen",
+      "ar": "يكسب",
+      "example": "Er verdient gut."
+    },
+    {
+      "id": "a1_freundlich",
+      "de": "freundlich",
+      "ar": "ودود / لطيف",
+      "example": "Die Kollegen sind freundlich."
+    },
+    {
+      "id": "a1_arbeitszeit",
+      "article": "die",
+      "de": "Arbeitszeit",
+      "ar": "ساعات الشغل",
+      "example": "Die Arbeitszeit ist acht Stunden."
+    },
+    {
+      "id": "a1_arbeitslos",
+      "de": "arbeitslos",
+      "ar": "عاطل",
+      "example": "Er ist arbeitslos."
+    },
+    {
+      "id": "a1_arztin",
+      "article": "die",
+      "de": "Ärztin",
+      "ar": "الدكتورة",
+      "example": "Die Ärztin ist sehr nett."
+    },
+    {
+      "id": "a1_lehrerin",
+      "article": "die",
+      "de": "Lehrerin",
+      "ar": "المدرّسة",
+      "example": "Meine Lehrerin ist freundlich."
+    },
+    {
+      "id": "a1_fahrer",
+      "article": "der",
+      "de": "Fahrer",
+      "ar": "السواق",
+      "example": "Der Fahrer kommt um acht."
+    },
+    {
+      "id": "a1_bank",
+      "article": "die",
+      "de": "Bank",
+      "ar": "البنك",
+      "example": "Die Bank ist dort."
+    },
+    {
+      "id": "a1_rentner",
+      "article": "der",
+      "de": "Rentner",
+      "ar": "المتقاعد",
+      "example": "Mein Vater ist Rentner."
+    },
+    {
+      "id": "a1_rente",
+      "article": "die",
+      "de": "Rente",
+      "ar": "المعاش",
+      "example": "Die Rente ist gut."
+    },
+    {
+      "id": "a1_kunde",
+      "article": "der",
+      "de": "Kunde",
+      "ar": "العميل",
+      "example": "Der Kunde kommt heute."
+    },
+    {
+      "id": "a1_kundin",
+      "article": "die",
+      "de": "Kundin",
+      "ar": "العميلة",
+      "example": "Die Kundin bezahlt bar."
+    },
+    {
+      "id": "a1_bar",
+      "de": "bar",
+      "ar": "كاش",
+      "example": "Ich zahle bar."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Beruf ohne Artikel",
+      "note_ar": "لما تقول مهنة شخص، بعد ist أو bin مش بنحط artikel: Er ist Lehrer.",
+      "examples": [
+        "Ich bin Arzt.",
+        "Sie ist Lehrerin."
+      ]
+    },
+    {
+      "title": "Verben lernen und machen",
+      "note_ar": "مع ich بياخد -e، ومع du بياخد -st. Lernen وmachen بيتصرفوا زي أي فعل عادي.",
+      "table": [
+        [
+          "",
+          "lernen",
+          "machen"
+        ],
+        [
+          "ich",
+          "lerne",
+          "mache"
+        ],
+        [
+          "du",
+          "lernst",
+          "machst"
+        ]
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Karims Arbeit",
+    "text": "Ich heiße Karim. Ich bin Lehrer. Ich arbeite in einer Schule. Die Arbeit ist interessant. Abends lerne ich Deutsch.",
+    "questions": [
+      {
+        "q": "Was ist Karim von Beruf?",
+        "options": [
+          "Arzt",
+          "Lehrer",
+          "Arbeiter"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was lernt Karim am Abend?",
+        "options": [
+          "Englisch",
+          "Musik",
+          "Deutsch"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Er ist ___.",
+      "options": [
+        "Lehrer",
+        "Lehrern",
+        "Lehrers"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ Deutsch.",
+      "options": [
+        "lernst",
+        "lerne",
+        "lernt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich arbeite ___ Büro.",
+      "options": [
+        "in",
+        "auf",
+        "im"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein Vater ist ___.",
+      "options": [
+        "Ingenieur",
+        "Ingenieurin",
+        "Ingenieure"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der ___ arbeitet im Restaurant.",
+      "options": [
+        "Kochen",
+        "Koch",
+        "Köchin"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Mein ___ ist sehr nett.",
+      "options": [
+        "Chefs",
+        "Chefe",
+        "Chef"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich arbeite im ___.",
+      "options": [
+        "Büro",
+        "Büros",
+        "bitte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ___ ist am Abend.",
+      "options": [
+        "Frühstück",
+        "Feierabend",
+        "Termin"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "a1_einkaufen",
+  "level": "A1",
+  "title": "Einkaufen",
+  "source": "original",
+  "lessons": [
+    "Im Supermarkt",
+    "Preise",
+    "Ich kaufe ein"
+  ],
+  "words": [
+    {
+      "id": "a1_kaufen",
+      "de": "kaufen",
+      "ar": "يشتري",
+      "example": "Ich kaufe Obst."
+    },
+    {
+      "id": "a1_brot",
+      "article": "das",
+      "de": "Brot",
+      "ar": "الخبز",
+      "example": "Das Brot ist frisch."
+    },
+    {
+      "id": "a1_milch",
+      "article": "die",
+      "de": "Milch",
+      "ar": "الحليب",
+      "example": "Die Milch ist kalt."
+    },
+    {
+      "id": "a1_apfel",
+      "article": "der",
+      "de": "Apfel",
+      "ar": "التفاحة",
+      "example": "Der Apfel ist rot."
+    },
+    {
+      "id": "a1_supermarkt",
+      "article": "der",
+      "de": "Supermarkt",
+      "ar": "السوبر ماركت",
+      "example": "Ich gehe in den Supermarkt."
+    },
+    {
+      "id": "a1_billig",
+      "de": "billig",
+      "ar": "رخيص",
+      "example": "Der Apfel ist billig."
+    },
+    {
+      "id": "a1_teuer",
+      "de": "teuer",
+      "ar": "غالي",
+      "example": "Das Fleisch ist teuer."
+    },
+    {
+      "id": "a1_viel",
+      "de": "viel",
+      "ar": "كثير",
+      "example": "Ich trinke viel Wasser."
+    },
+    {
+      "id": "a1_gut",
+      "de": "gut",
+      "ar": "جيد",
+      "example": "Das ist gut."
+    },
+    {
+      "id": "a1_gehen",
+      "de": "gehen",
+      "ar": "يذهب",
+      "example": "Wir gehen nach Hause."
+    },
+    {
+      "id": "a1_geld",
+      "article": "das",
+      "de": "Geld",
+      "ar": "الفلوس",
+      "example": "Ich habe kein Geld."
+    },
+    {
+      "id": "a1_kosten",
+      "de": "kosten",
+      "ar": "يكلّف / سعره",
+      "example": "Das Brot kostet zwei Euro."
+    },
+    {
+      "id": "a1_preis",
+      "article": "der",
+      "de": "Preis",
+      "ar": "السعر",
+      "example": "Der Preis ist niedrig."
+    },
+    {
+      "id": "a1_bezahlen",
+      "de": "bezahlen",
+      "ar": "يدفع",
+      "example": "Ich bezahle an der Kasse."
+    },
+    {
+      "id": "a1_kasse",
+      "article": "die",
+      "de": "Kasse",
+      "ar": "الكاشير",
+      "example": "Die Kasse ist dort."
+    },
+    {
+      "id": "a1_tasche",
+      "article": "die",
+      "de": "Tasche",
+      "ar": "الشنطة",
+      "example": "Meine Tasche ist schwer."
+    },
+    {
+      "id": "a1_kase",
+      "article": "der",
+      "de": "Käse",
+      "ar": "الجبنة",
+      "example": "Ich kaufe Käse."
+    },
+    {
+      "id": "a1_ei",
+      "article": "das",
+      "de": "Ei",
+      "ar": "البيضة",
+      "example": "Ein Ei kostet nicht viel."
+    },
+    {
+      "id": "a1_reis",
+      "article": "der",
+      "de": "Reis",
+      "ar": "الرز",
+      "example": "Ich koche Reis."
+    },
+    {
+      "id": "a1_zucker",
+      "article": "der",
+      "de": "Zucker",
+      "ar": "السكر",
+      "example": "Ich trinke Tee mit Zucker."
+    },
+    {
+      "id": "a1_fleisch",
+      "article": "das",
+      "de": "Fleisch",
+      "ar": "اللحمة",
+      "example": "Das Fleisch ist frisch."
+    },
+    {
+      "id": "a1_frisch",
+      "de": "frisch",
+      "ar": "طازج",
+      "example": "Das Gemüse ist frisch."
+    },
+    {
+      "id": "a1_gemuse",
+      "article": "das",
+      "de": "Gemüse",
+      "ar": "الخضار",
+      "example": "Gemüse ist gesund."
+    },
+    {
+      "id": "a1_obst",
+      "article": "das",
+      "de": "Obst",
+      "ar": "الفاكهة",
+      "example": "Ich esse gern Obst."
+    },
+    {
+      "id": "a1_banane",
+      "article": "die",
+      "de": "Banane",
+      "ar": "الموزة",
+      "example": "Die Banane ist gelb."
+    },
+    {
+      "id": "a1_tomate",
+      "article": "die",
+      "de": "Tomate",
+      "ar": "الطماطم",
+      "example": "Die Tomate ist rot."
+    },
+    {
+      "id": "a1_kartoffel",
+      "article": "die",
+      "de": "Kartoffel",
+      "ar": "البطاطس",
+      "example": "Kartoffeln sind billig."
+    },
+    {
+      "id": "a1_backerei",
+      "article": "die",
+      "de": "Bäckerei",
+      "ar": "المخبز",
+      "example": "Die Bäckerei ist neben dem Markt."
+    },
+    {
+      "id": "a1_markt",
+      "article": "der",
+      "de": "Markt",
+      "ar": "السوق",
+      "example": "Der Markt ist groß."
+    },
+    {
+      "id": "a1_tute",
+      "article": "die",
+      "de": "Tüte",
+      "ar": "الكيس",
+      "example": "Ich brauche eine Tüte."
+    },
+    {
+      "id": "a1_brauchen",
+      "de": "brauchen",
+      "ar": "يحتاج",
+      "example": "Ich brauche Milch."
+    },
+    {
+      "id": "a1_wieviel",
+      "de": "Wie viel",
+      "ar": "قد إيه",
+      "example": "Wie viel kostet das?"
+    },
+    {
+      "id": "a1_gunstig",
+      "de": "günstig",
+      "ar": "رخيص",
+      "example": "Das Obst ist günstig."
+    },
+    {
+      "id": "a1_packung",
+      "de": "Packung",
+      "ar": "علبة / كرتونة",
+      "example": "Eine Packung Milch, bitte.",
+      "article": "die"
+    },
+    {
+      "id": "a1_flasche",
+      "article": "die",
+      "de": "Flasche",
+      "ar": "الزجاجة",
+      "example": "Eine Flasche Wasser, bitte."
+    },
+    {
+      "id": "a1_brotchen",
+      "article": "das",
+      "de": "Brötchen",
+      "ar": "العيش الصغير",
+      "example": "Ein Brötchen, bitte."
+    },
+    {
+      "id": "a1_joghurt",
+      "article": "der",
+      "de": "Joghurt",
+      "ar": "الزبادي",
+      "example": "Der Joghurt ist frisch."
+    },
+    {
+      "id": "a1_butter",
+      "article": "die",
+      "de": "Butter",
+      "ar": "الزبدة",
+      "example": "Ich brauche Butter."
+    },
+    {
+      "id": "a1_zwiebel",
+      "article": "die",
+      "de": "Zwiebel",
+      "ar": "البصل",
+      "example": "Die Zwiebel ist klein."
+    },
+    {
+      "id": "a1_gurke",
+      "article": "die",
+      "de": "Gurke",
+      "ar": "الخيار",
+      "example": "Die Gurke ist grün."
+    },
+    {
+      "id": "a1_karotte",
+      "article": "die",
+      "de": "Karotte",
+      "ar": "الجزر",
+      "example": "Die Karotte ist orange."
+    },
+    {
+      "id": "a1_wurst",
+      "article": "die",
+      "de": "Wurst",
+      "ar": "اللانشون / السجق",
+      "example": "Die Wurst ist gut."
+    },
+    {
+      "id": "a1_schokolade",
+      "article": "die",
+      "de": "Schokolade",
+      "ar": "الشيكولاتة",
+      "example": "Die Schokolade ist süß."
+    },
+    {
+      "id": "a1_einkauf",
+      "article": "der",
+      "de": "Einkauf",
+      "ar": "المشتريات",
+      "example": "Der Einkauf ist teuer."
+    },
+    {
+      "id": "a1_wenig",
+      "de": "wenig",
+      "ar": "قليل",
+      "example": "Ich habe wenig Geld."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Adjektiv nach sein",
+      "note_ar": "الصفة بتتقال من غير تغيير بعد ist أو sind: Der Apfel ist billig.",
+      "examples": [
+        "Das Brot ist frisch.",
+        "Die Milch ist teuer."
+      ]
+    },
+    {
+      "title": "Artikel bei Lebensmitteln",
+      "note_ar": "الأكل والمشروبات غالبًا بتبدأ بـ das أو die أو der، زي أي كلمة تانية، فاحفظها بالـ artikel.",
+      "examples": [
+        "das Brot",
+        "die Milch",
+        "der Apfel"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Im Supermarkt",
+    "text": "Ich gehe in den Supermarkt. Ich kaufe Brot, Milch und zwei Äpfel. Das Brot ist billig, aber die Milch ist teuer. Das ist gut für mich.",
+    "questions": [
+      {
+        "q": "Was ist teuer?",
+        "options": [
+          "das Brot",
+          "die Milch",
+          "der Apfel"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie viele Äpfel kauft die Person?",
+        "options": [
+          "eins",
+          "drei",
+          "zwei"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Der Apfel ist rot. Der Apfel ___ rot.",
+      "options": [
+        "ist",
+        "bin",
+        "habe"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ Brot im Supermarkt.",
+      "options": [
+        "kaufst",
+        "kaufe",
+        "kauft"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Gegenteil von «teuer» ist:",
+      "options": [
+        "viel",
+        "gut",
+        "billig"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich brauche ___ Brot.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Brot ___ zwei Euro.",
+      "options": [
+        "kosten",
+        "kostet",
+        "kostest"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich bezahle an der ___.",
+      "options": [
+        "Tasche",
+        "Milch",
+        "Kasse"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Gegenteil von «teuer» ist ___.",
+      "options": [
+        "billig",
+        "frisch",
+        "süß"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Was kauft man im Supermarkt? Einen ___.",
+      "options": [
+        "Schrank",
+        "Apfel",
+        "Stuhl"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "id": "b1_technik_zukunft",
+  "level": "B1",
+  "title": "Technik und Zukunft",
+  "source": "original",
+  "lessons": [
+    "Digitale Welt",
+    "Geräte und Funktionen",
+    "Die Zukunft planen"
+  ],
+  "words": [
+    {
+      "id": "b1_digitalisierung",
+      "article": "die",
+      "de": "Digitalisierung",
+      "ar": "الرقمنة",
+      "example": "Die Digitalisierung verändert den Alltag."
+    },
+    {
+      "id": "b1_digital",
+      "de": "digital",
+      "ar": "رقمي",
+      "example": "Die Dokumente sind digital."
+    },
+    {
+      "id": "b1_kuenstliche_intelligenz",
+      "article": "die",
+      "de": "Künstliche Intelligenz",
+      "ar": "الذكاء الاصطناعي",
+      "example": "Künstliche Intelligenz hilft bei der Arbeit."
+    },
+    {
+      "id": "b1_algorithmus",
+      "article": "der",
+      "de": "Algorithmus",
+      "ar": "الخوارزمية",
+      "example": "Der Algorithmus sortiert die Daten."
+    },
+    {
+      "id": "b1_netzwerk",
+      "article": "das",
+      "de": "Netzwerk",
+      "ar": "الشبكة",
+      "example": "Das Netzwerk ist schnell."
+    },
+    {
+      "id": "b1_datenschutz",
+      "article": "der",
+      "de": "Datenschutz",
+      "ar": "حماية البيانات",
+      "example": "Datenschutz ist sehr wichtig."
+    },
+    {
+      "id": "b1_daten",
+      "article": "die",
+      "de": "Daten",
+      "ar": "البيانات",
+      "example": "Die Daten sind sicher gespeichert."
+    },
+    {
+      "id": "b1_datenbank",
+      "article": "die",
+      "de": "Datenbank",
+      "ar": "قاعدة البيانات",
+      "example": "Die Datenbank ist groß."
+    },
+    {
+      "id": "b1_sensor",
+      "article": "der",
+      "de": "Sensor",
+      "ar": "المستشعر",
+      "example": "Der Sensor misst die Temperatur."
+    },
+    {
+      "id": "b1_geraet",
+      "article": "das",
+      "de": "Gerät",
+      "ar": "الجهاز",
+      "example": "Das Gerät funktioniert gut."
+    },
+    {
+      "id": "b1_maschine",
+      "article": "die",
+      "de": "Maschine",
+      "ar": "الماكينة",
+      "example": "Die Maschine arbeitet schnell."
+    },
+    {
+      "id": "b1_automatisierung",
+      "article": "die",
+      "de": "Automatisierung",
+      "ar": "الأتمتة",
+      "example": "Die Automatisierung spart Zeit."
+    },
+    {
+      "id": "b1_automatisch",
+      "de": "automatisch",
+      "ar": "تلقائي",
+      "example": "Die Tür öffnet sich automatisch."
+    },
+    {
+      "id": "b1_drohne",
+      "article": "die",
+      "de": "Drohne",
+      "ar": "الدرون",
+      "example": "Die Drohne fliegt über das Feld."
+    },
+    {
+      "id": "b1_solarpanel",
+      "article": "das",
+      "de": "Solarpanel",
+      "ar": "لوح الطاقة الشمسية",
+      "example": "Das Solarpanel liefert Strom."
+    },
+    {
+      "id": "b1_erfindung",
+      "article": "die",
+      "de": "Erfindung",
+      "ar": "الاختراع",
+      "example": "Die Erfindung war revolutionär."
+    },
+    {
+      "id": "b1_erfinden",
+      "de": "erfinden",
+      "ar": "يخترع",
+      "example": "Er hat ein neues Gerät erfunden."
+    },
+    {
+      "id": "b1_erfinder",
+      "article": "der",
+      "de": "Erfinder",
+      "ar": "المخترع",
+      "example": "Der Erfinder hat ein Patent."
+    },
+    {
+      "id": "b1_innovation",
+      "article": "die",
+      "de": "Innovation",
+      "ar": "الابتكار",
+      "example": "Innovation ist der Motor der Zukunft."
+    },
+    {
+      "id": "b1_innovativ",
+      "de": "innovativ",
+      "ar": "مبتكر",
+      "example": "Das Start-up ist sehr innovativ."
+    },
+    {
+      "id": "b1_entwicklung",
+      "article": "die",
+      "de": "Entwicklung",
+      "ar": "التطوير",
+      "example": "Die Entwicklung ist schnell."
+    },
+    {
+      "id": "b1_entwickeln",
+      "de": "entwickeln",
+      "ar": "يطوّر",
+      "example": "Wir entwickeln eine neue App."
+    },
+    {
+      "id": "b1_prototyp",
+      "article": "der",
+      "de": "Prototyp",
+      "ar": "النموذج الأولي",
+      "example": "Der Prototyp wird getestet."
+    },
+    {
+      "id": "b1_patent",
+      "article": "das",
+      "de": "Patent",
+      "ar": "براءة الاختراع",
+      "example": "Das Patent schützt die Idee."
+    },
+    {
+      "id": "b1_labor",
+      "article": "das",
+      "de": "Labor",
+      "ar": "المعمل",
+      "example": "Im Labor arbeiten viele Forscher."
+    },
+    {
+      "id": "b1_experiment",
+      "article": "das",
+      "de": "Experiment",
+      "ar": "التجربة",
+      "example": "Das Experiment war erfolgreich."
+    },
+    {
+      "id": "b1_versuch",
+      "article": "der",
+      "de": "Versuch",
+      "ar": "المحاولة",
+      "example": "Der erste Versuch scheiterte."
+    },
+    {
+      "id": "b1_zukunftsvision",
+      "article": "die",
+      "de": "Zukunftsvision",
+      "ar": "رؤية المستقبل",
+      "example": "Seine Zukunftsvision ist mutig."
+    },
+    {
+      "id": "b1_nuetzlich",
+      "de": "nützlich",
+      "ar": "مفيد",
+      "example": "Das Werkzeug ist sehr nützlich."
+    },
+    {
+      "id": "b1_sinnlos",
+      "de": "sinnlos",
+      "ar": "بلا فايدة",
+      "example": "Das Projekt ist nicht sinnlos."
+    },
+    {
+      "id": "b1_wiederaufladbar",
+      "de": "wiederaufladbar",
+      "ar": "قابل لإعادة الشحن",
+      "example": "Die Batterie ist wiederaufladbar."
+    },
+    {
+      "id": "b1_lautlos",
+      "de": "lautlos",
+      "ar": "من غير صوت",
+      "example": "Der Motor läuft lautlos."
+    },
+    {
+      "id": "b1_fehlerfrei",
+      "de": "fehlerfrei",
+      "ar": "من غير أخطاء",
+      "example": "Das Programm arbeitet fehlerfrei."
+    },
+    {
+      "id": "b1_funktion",
+      "article": "die",
+      "de": "Funktion",
+      "ar": "الوظيفة",
+      "example": "Diese Funktion ist neu."
+    },
+    {
+      "id": "b1_bedienen",
+      "de": "bedienen",
+      "ar": "يشغّل / يتعامل مع",
+      "example": "Das Gerät ist leicht zu bedienen."
+    },
+    {
+      "id": "b1_bedienung",
+      "article": "die",
+      "de": "Bedienung",
+      "ar": "التشغيل",
+      "example": "Die Bedienung ist einfach."
+    },
+    {
+      "id": "b1_sprachassistent",
+      "article": "der",
+      "de": "Sprachassistent",
+      "ar": "المساعد الصوتي",
+      "example": "Der Sprachassistent antwortet sofort."
+    },
+    {
+      "id": "b1_smart_home",
+      "article": "das",
+      "de": "Smart-Home",
+      "ar": "البيت الذكي",
+      "example": "Ein Smart-Home spart Energie."
+    },
+    {
+      "id": "b1_haushaltsgeraet",
+      "article": "das",
+      "de": "Haushaltsgerät",
+      "ar": "جهاز منزلي",
+      "example": "Die Waschmaschine ist ein Haushaltsgerät."
+    },
+    {
+      "id": "b1_cloud",
+      "article": "die",
+      "de": "Cloud",
+      "ar": "السحابة الرقمية",
+      "example": "Die Fotos sind in der Cloud."
+    },
+    {
+      "id": "b1_gefahr",
+      "article": "die",
+      "de": "Gefahr",
+      "ar": "الخطر",
+      "example": "Es besteht keine Gefahr."
+    },
+    {
+      "id": "b1_risiko",
+      "article": "das",
+      "de": "Risiko",
+      "ar": "المخاطرة",
+      "example": "Das Risiko ist klein."
+    },
+    {
+      "id": "b1_hightech",
+      "article": "die",
+      "de": "Hightech",
+      "ar": "التكنولوجيا المتقدمة",
+      "example": "Die Firma nutzt Hightech."
+    },
+    {
+      "id": "b1_lernfaehig",
+      "de": "lernfähig",
+      "ar": "قادر على التعلم",
+      "example": "Die Maschine ist lernfähig."
+    },
+    {
+      "id": "b1_produktivitaet",
+      "article": "die",
+      "de": "Produktivität",
+      "ar": "الإنتاجية",
+      "example": "Die Produktivität ist gestiegen."
+    },
+    {
+      "id": "b1_gadget",
+      "article": "das",
+      "de": "Gadget",
+      "ar": "الأداة الإلكترونية",
+      "example": "Das Gadget ist sehr praktisch."
+    },
+    {
+      "id": "b1_touchscreen",
+      "article": "der",
+      "de": "Touchscreen",
+      "ar": "الشاشة اللمسية",
+      "example": "Der Touchscreen reagiert schnell."
+    },
+    {
+      "id": "b1_mikrochip",
+      "article": "der",
+      "de": "Mikrochip",
+      "ar": "الشريحة الإلكترونية",
+      "example": "Der Mikrochip ist sehr klein."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Konjunktiv II für Wünsche (ich wünschte، ich hätte)",
+      "explain_ar": "لما نتمنى حاجة مش حقيقية في الحاضر، بنستخدم Konjunktiv II: Ich wünschte, ich könnte fliegen. الأفعال المساعدة وsein وhaben بتتقال hätte وwäre وkönnte، والباقي بـ würde + Infinitiv.",
+      "table": [
+        [
+          "الفعل",
+          "Konjunktiv II",
+          "مثال"
+        ],
+        [
+          "können",
+          "könnte",
+          "Ich wünschte, ich könnte fliegen."
+        ],
+        [
+          "haben",
+          "hätte",
+          "Ich wünschte, ich hätte mehr Zeit."
+        ],
+        [
+          "sein",
+          "wäre",
+          "Ich wünschte, es wäre Sommer."
+        ],
+        [
+          "wohnen",
+          "würde wohnen",
+          "Ich würde gern in der Zukunft wohnen."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wir wünschten, wir hätten mehr Geld für Technik.",
+          "ar": "كنا نتمنى يكون عندنا فلوس أكتر للتكنولوجيا."
+        }
+      ],
+      "tip_ar": "بعد ich wünschte الفعل بيكون في Konjunktiv II وبيروح لآخر الجملة."
+    },
+    {
+      "title": "Adjektive mit -bar و -los و -voll",
+      "explain_ar": "نهايات بتعمل صفات جديدة: -bar = يمكن (wiederaufladbar: قابل لإعادة الشحن)، -los = من غير (fehlerlos: من غير أخطاء)، -voll = مليان (nützlich مش -voll بس: hilfreich).",
+      "table": [
+        [
+          "النهاية",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "-bar",
+          "ممكن / قابل لـ",
+          "wiederaufladbar"
+        ],
+        [
+          "-los",
+          "من غير",
+          "fehlerlos، sinnlos"
+        ],
+        [
+          "-voll",
+          "مليان / مليء بـ",
+          "hoffnungsvoll، sinnvoll"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Der Akku ist wiederaufladbar.",
+          "ar": "البطارية بتتشحن تاني."
+        }
+      ],
+      "tip_ar": "الصفة اللي بتنتهي بـ -los معناها من غير حاجة، و-bar معناها ممكن تعمل حاجة."
+    }
+  ],
+  "reading": {
+    "title": "Mein Traum von morgen",
+    "text": "Ich wünschte, die Stadt wäre sauberer. Ich würde gern mit einem Auto fahren, das keinen Lärm macht. Die Technik ist in den letzten Jahren sehr schnell gewachsen. In zehn Jahren wird es sicher viele Roboter geben, die im Haushalt helfen.",
+    "questions": [
+      {
+        "q": "Was wünscht sich die Person?",
+        "options": [
+          "eine sauberere Stadt",
+          "ein neues Handy",
+          "mehr Urlaub"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Welches Auto möchte die Person?",
+        "options": [
+          "ein lautes Auto",
+          "ein Auto ohne Lärm",
+          "ein großes Auto"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was wird es in zehn Jahren geben?",
+        "options": [
+          "Flugzeuge für alle",
+          "neue Schulen",
+          "Roboter im Haushalt"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich wünschte, ich ___ fliegen.",
+      "options": [
+        "könnte",
+        "kann",
+        "könnt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich wünschte, wir ___ mehr Zeit.",
+      "options": [
+        "hätte",
+        "hätten",
+        "haben"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Gerät ist sehr ___.",
+      "options": [
+        "Nützlichkeit",
+        "nützlichen",
+        "nützlich"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Dieses Programm ist ___.",
+      "options": [
+        "sinnlos",
+        "Sinnlosigkeit",
+        "sinnlose"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Batterie ist ___.",
+      "options": [
+        "wiederaufladen",
+        "wiederaufladbar",
+        "Wiederaufladung"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Technik ist ___ hilfreich.",
+      "options": [
+        "sehrer",
+        "sehrlich",
+        "sehr"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich würde gern in der Zukunft ___.",
+      "options": [
+        "wohnen",
+        "wohne",
+        "wohnst"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wenn ich mehr Geld hätte, ___ ich ein Elektroauto kaufen.",
+      "options": [
+        "wurde",
+        "würde",
+        "werde"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Forschung ___ große Fortschritte gemacht.",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Zukunft ___ digital sein.",
+      "options": [
+        "würde",
+        "wird",
+        "wurde"
+      ],
+      "answer": 1
+    }
+  ]
+}

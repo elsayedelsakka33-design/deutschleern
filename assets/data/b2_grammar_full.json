@@ -1,0 +1,283 @@
+{
+  "level": "B2",
+  "note_ar": "دي كل قواعد B2 في مكان واحد، مرتبة حسب الموضوع. ده المستوى اللي بيعتمد عليه امتحان Goethe B2، فالتركيز على الكتابة الرسمية والربط بين الجمل وفهم النصوص الطويلة. كل قاعدة ليها شرح بالعربي وأمثلة ونصيحة.",
+  "sections": [
+    {
+      "title": "الأزمنة والتخمين (Zeitformen)",
+      "topics": [
+        {
+          "title": "Plusquamperfekt مع nachdem وbevor",
+          "explain_ar": "لما نتكلم عن حدث حصل قبل حدث تاني في الماضي، بنستخدم Plusquamperfekt في الجملة اللي فيها الحدث الأقدم. nachdem بتعني \"بعد ما\"، وbevor بتعني \"قبل ما\"، ومعاهم الفعل الأقدم بيكون في الـ Plusquamperfekt والأحدث في Präteritum أو Perfekt.",
+          "examples": [
+            {"de": "Nachdem er die Prüfung bestanden hatte, feierte er.", "ar": "بعد ما نجح في الامتحان، احتفل."},
+            {"de": "Bevor sie kam, hatte er schon gegessen.", "ar": "قبل ما تيجي، كان أكل خلاص."}
+          ],
+          "tip_ar": "مع nachdem مش لازم نكتب الـ Plusquamperfekt دايمًا، بس في الكتابة الرسمية بيكون أوضح وأدق."
+        },
+        {
+          "title": "Konjunktiv II der Vergangenheit (الشرط غير الواقعي في الماضي)",
+          "explain_ar": "لما نتكلم عن شيء ماحصلش في الماضي وكان ممكن يحصل لو الظروف اختلفت، بنستخدم wenn + hätte أو wäre + Partizip II، والنتيجة بـ würde أو hätte/wäre + Partizip II.",
+          "examples": [
+            {"de": "Wenn er früher gekommen wäre, hätte er den Zug erreicht.", "ar": "لو كان جه بدري، كان هيلحق القطر."},
+            {"de": "Hätte ich mehr Zeit gehabt, wäre ich geblieben.", "ar": "لو كان عندي وقت أكتر، كنت هفضل."}
+          ],
+          "table": [
+            ["الجملة", "الشكل", "مثال"],
+            ["Bedingung (wenn)", "hätte / wäre + Partizip II", "Wenn er gewusst hätte, …"],
+            ["Ergebnis", "würde / hätte / wäre + Partizip II", "…, wäre er gekommen."]
+          ],
+          "tip_ar": "لو الجملة بتبدأ بـ hätte أو wäre، بنحذف wenn ونقلب الترتيب: Hätte er gewusst, wäre er gekommen."
+        },
+        {
+          "title": "Vermutungen mit Futur I und Futur II",
+          "explain_ar": "لما نخمن عن حاجة دلوقتي بنستخدم werden + Infinitiv (Futur I): Er wird wohl krank sein. ولما نخمن عن حاجة حصلت في الماضي بنستخدم werden + Partizip II + haben/sein (Futur II): Er wird den Bus verpasst haben.",
+          "examples": [
+            {"de": "Sie wird wohl im Büro sein.", "ar": "غالبًا هي في المكتب دلوقتي."},
+            {"de": "Er wird die Nachricht schon gelesen haben.", "ar": "غالبًا هو قرا الرسالة خلاص."}
+          ],
+          "tip_ar": "wohl أو wahrscheinlich بتقوّي الإحساس بالتخمين، وبيكون معاهم Futur."
+        }
+      ]
+    },
+    {
+      "title": "الفعل المبني للمجهول (Passiv)",
+      "topics": [
+        {
+          "title": "Vorgangspassiv und Zustandspassiv (الحدث والحالة)",
+          "explain_ar": "Vorgangspassiv بيتكون من werden + Partizip II وبيعبر عن الحدث نفسه وهو بيحصل: Die Tür wird geschlossen. أما Zustandspassiv بيتكون من sein + Partizip II وبيعبر عن الحالة بعد ما الحدث خلص: Die Tür ist geschlossen.",
+          "examples": [
+            {"de": "Das Fenster wird jeden Abend geschlossen.", "ar": "الشباك بيتقفل كل ليلة."},
+            {"de": "Das Fenster ist geschlossen.", "ar": "الشباك متقفل (في حالته دي)."}
+          ],
+          "table": [
+            ["النوع", "الصيغة", "المعنى"],
+            ["Vorgangspassiv", "werden + Partizip II", "الحدث بيحصل"],
+            ["Zustandspassiv", "sein + Partizip II", "الحالة بعد الحدث"]
+          ],
+          "tip_ar": "لو بتسأل \"بيتعمل؟\" استخدم werden، ولو بتسأل \"في أي حالة؟\" استخدم sein."
+        },
+        {
+          "title": "Passiv im Nebensatz und mit Modalverb",
+          "explain_ar": "في الجملة الفرعية، الـ werden أو worden بيكون في الآخر بعد الـ Partizip II، وفي الـ Perfekt بيكون sein + Partizip II + worden. ومع الـ Modalverb بيكون الـ Passiv Infinitiv: werden + Partizip II + Modal.",
+          "examples": [
+            {"de": "Er weiß, dass die Akte geprüft werden muss.", "ar": "هو عارف إن الملف لازم يتراجع."},
+            {"de": "Ich glaube, dass der Antrag bearbeitet worden ist.", "ar": "أنا فاكر إن الطلب اتعالج."}
+          ],
+          "tip_ar": "في الجملة الفرعية الفعل المساعد يتحط في الآخر، وده بيكون أكثر فعلين في الجملة."
+        }
+      ]
+    },
+    {
+      "title": "المضارع غير الواقعي والكلام المنقول (Konjunktiv)",
+      "topics": [
+        {
+          "title": "Konjunktiv I in der indirekten Rede (الكلام المنقول بالتفصيل)",
+          "explain_ar": "في الأخبار والكتابة الرسمية بننقل كلام حد بـ Konjunktiv I. صيغة المفرد الغائب هي الأساس: er sei، er habe، er werde، er komme. ولو الصيغة بتساوي الـ Indikativ، بنستخدم Konjunktiv II بدلها. وفي الماضي: er habe + Partizip II.",
+          "examples": [
+            {"de": "Der Minister sagt, die Reform sei notwendig.", "ar": "الوزير بيقول إن الإصلاح ضروري."},
+            {"de": "Sie erklärte, sie habe den Entwurf gelesen.", "ar": "هي وضحت إنها قرأت المشروع."}
+          ],
+          "table": [
+            ["الفعل", "Indikativ", "Konjunktiv I"],
+            ["sein", "er ist", "er sei"],
+            ["haben", "er hat", "er habe"],
+            ["werden", "er wird", "er werde"],
+            ["kommen", "er kommt", "er komme"]
+          ],
+          "tip_ar": "لو الـ Konjunktiv I بيساوي الـ Indikativ زي sie kommen، استخدم Konjunktiv II: sie kämen."
+        },
+        {
+          "title": "Höfliche Bitten und Vorschläge (Könnten Sie، Würden Sie)",
+          "explain_ar": "عشان تطلب حاجة بأدب أو تقدم اقتراح، بنستخدم Konjunktiv II: Könnten Sie …؟ / Würden Sie …؟ / Ich würde vorschlagen, … / Man sollte …. ده شائع في المكاتب والرسائل الرسمية.",
+          "examples": [
+            {"de": "Könnten Sie mir bitte den Termin bestätigen?", "ar": "ممكن تأكدوا الموعد من فضلكم؟"},
+            {"de": "Ich würde vorschlagen, das Projekt zu verschieben.", "ar": "أنا أقترح نأجل المشروع."}
+          ],
+          "tip_ar": "كل ما الكلام أرسمى، زوّد Konjunktiv II. ده بيفرق كتير في امتحان Goethe."
+        },
+        {
+          "title": "Wunsch- und Vergleichssätze (hätte ich doch، als ob)",
+          "explain_ar": "عشان تعبر عن أمنية أو ندم بنستخدم hätte ich doch … أو wenn nur …. ولو عايز تقارن حاجة مش واقعية بنستخدم als ob أو als wenn + Konjunktiv II.",
+          "examples": [
+            {"de": "Hätte ich doch früher angefangen!", "ar": "ياريتني بدأت بدري!"},
+            {"de": "Er tut so, als ob er alles wüsste.", "ar": "هو بيتصرف كأنه عارف كل حاجة."}
+          ],
+          "tip_ar": "als ob دايمًا بيكون معاها Konjunktiv II، حتى لو الكلام عن الحاضر."
+        }
+      ]
+    },
+    {
+      "title": "الجمل الفرعية والروابط (Nebensätze und Konnektoren)",
+      "topics": [
+        {
+          "title": "Konzessivsätze (obgleich، wenngleich، auch wenn)",
+          "explain_ar": "عشان تقول \"رغم إن\"، بنستخدم obgleich أو wenngleich أو auch wenn، وكلهم بيكون الفعل في آخر الجملة الفرعية. في الجملة الرئيسية ممكن نستخدم dennoch أو trotzdem.",
+          "examples": [
+            {"de": "Obgleich es regnet, gehen wir spazieren.", "ar": "رغم إن الجو ممطر، إحنا رايحين نتمشى."},
+            {"de": "Auch wenn die Kosten hoch sind, lohnt sich das Projekt.", "ar": "حتى لو التكاليف عالية، المشروع بيستاهل."}
+          ],
+          "tip_ar": "auch wenn بتستخدم في الكلام اليومي كتير، وobgleich في الكتابة الرسمية أكثر."
+        },
+        {
+          "title": "Konsekutivsätze (so dass، sodass، derart … dass)",
+          "explain_ar": "عشان تعبر عن نتيجة: \"فـ النتيجة إن\" أو \"لدرجة إن\". sodass بتتكتب كلمة واحدة وبعدها جملة فيها الفعل في الآخر. so … dass وderart … dass بيتستخدموا قبل صفة أو ظرف.",
+          "examples": [
+            {"de": "Der Stress war so groß, dass er nicht schlafen konnte.", "ar": "الضغط كان كبير لدرجة إنه ماقدرش ينام."},
+            {"de": "Die Arbeit ist anstrengend, sodass sie oft müde ist.", "ar": "الشغل متعب، فهي بقت تعبانة كتير."}
+          ],
+          "tip_ar": "الفاصلة قبل dass دايمًا، والفعل بيكون في الآخر."
+        },
+        {
+          "title": "Modalsätze (indem، dadurch dass، ohne dass)",
+          "explain_ar": "عشان تبين الطريقة اللي بيحصل بيها الحدث: indem بتعني \"عن طريق إن\"، dadurch dass بتعني \"من خلال إن\"، وohne dass بتعني \"من غير إن\". الفعل في الآخر.",
+          "examples": [
+            {"de": "Man verbessert den Text, indem man ihn mehrmals liest.", "ar": "بتحسّن النص عن طريق إنك تقراه كذا مرة."},
+            {"de": "Er hat den Konflikt gelöst, ohne dass jemand verletzt wurde.", "ar": "هو حل الخلاف من غير ما حد يتأذى."}
+          ],
+          "tip_ar": "لو الفاعل نفسه في الجملتين، ممكن نستخدم ohne … zu بدل ohne dass."
+        },
+        {
+          "title": "Konditionalsätze (sofern، vorausgesetzt dass، falls، im Falle dass)",
+          "explain_ar": "عشان تقول \"بشرط إن\" بنستخدم sofern أو vorausgesetzt, dass، وعشان تقول \"لو حصل\" بنستخدم falls أو im Falle, dass. الفعل في الآخر.",
+          "examples": [
+            {"de": "Sie dürfen teilnehmen, sofern Sie angemeldet sind.", "ar": "ممكن تشاركوا بشرط إنكم مسجلين."},
+            {"de": "Falls Sie Fragen haben, melden Sie sich bitte.", "ar": "لو عندكم أي أسئلة، من فضلكم كلمونا."}
+          ],
+          "tip_ar": "sofern وfalls بيتقالوا لوحدهم، أما vorausgesetzt وim Falle لازم يكون معاهم dass."
+        },
+        {
+          "title": "Finalsätze (damit، um … zu)",
+          "explain_ar": "عشان نعبر عن الغرض: damit + جملة فيها الفعل في الآخر، وممكن يكون فاعلها مختلف. أما um … zu + Infinitiv فبتستخدم لما الفاعل واحد.",
+          "examples": [
+            {"de": "Ich lerne jeden Tag, damit ich die Prüfung bestehe.", "ar": "أنا بذاكر كل يوم عشان أنجح في الامتحان."},
+            {"de": "Er spart Geld, um eine Reise zu machen.", "ar": "هو بيوفر فلوس عشان يعمل رحلة."}
+          ],
+          "tip_ar": "لو الفاعل واحد استخدم um … zu، ولو مختلف استخدم damit."
+        },
+        {
+          "title": "Temporale Konnektoren (sobald، solange، bis، seitdem، während)",
+          "explain_ar": "sobald بتعني \"أول ما\"، solange بتعني \"طول ما\"، bis بتعني \"لحد ما\"، seitdem بتعني \"من وقت ما\"، وwährend بتعني \"في حين إن\". الفعل في الآخر دايمًا.",
+          "examples": [
+            {"de": "Sobald der Bericht fertig ist, schicke ich ihn dir.", "ar": "أول ما التقرير يخلص، هبعتهولك."},
+            {"de": "Solange es regnet, bleiben wir drinnen.", "ar": "طول ما الجو ممطر، هنفضل جوه."}
+          ],
+          "tip_ar": "bis بتتقال لوحدها، والفعل بيكون في آخر الجملة الفرعية زي باقي الروابط."
+        }
+      ]
+    },
+    {
+      "title": "الفعل والجملة (Infinitiv und Satzbau)",
+      "topics": [
+        {
+          "title": "Infinitivkonstruktionen (ohne … zu، statt … zu، Infinitiv Perfekt)",
+          "explain_ar": "ohne … zu معناها \"من غير\"، وstatt … zu معناها \"بدل ما\". ولو عايز تتكلم عن حدث قبل الفعل الرئيسي بنستخدم Infinitiv Perfekt: scheinen + zu + Partizip II + haben/sein.",
+          "examples": [
+            {"de": "Er ging, ohne sich zu verabschieden.", "ar": "هو مشي من غير ما يودع."},
+            {"de": "Sie scheint die Prüfung bestanden zu haben.", "ar": "يبان إنها نجحت في الامتحان."}
+          ],
+          "tip_ar": "statt … zu وohne … zu بيكونوا للفاعل نفسه، ولو الفاعلين مختلفين استخدم dass."
+        },
+        {
+          "title": "Verbklammer im Nebensatz (فعلين في آخر الجملة)",
+          "explain_ar": "في الجملة الفرعية لو فيه Modalverb أو Perfekt مع Modalverb، الفعل المصرّف بيكون في آخر الجملة، والفعل التاني قبله. ده اسمه Verbklammer.",
+          "examples": [
+            {"de": "Ich weiß, dass er morgen kommen muss.", "ar": "أنا عارف إنه لازم يجي بكرة."},
+            {"de": "Er erzählt, weil er den Film gesehen hat.", "ar": "هو بيحكي عشان شاف الفيلم."}
+          ],
+          "tip_ar": "أي جملة فرعية لازم تقفل بالفعل المصرّف، والـ Infinitiv اللي قبله."
+        },
+        {
+          "title": "Inversion nach Konnektoren und Adverbien",
+          "explain_ar": "لما نبدأ الجملة بكلمة زي deshalb، trotzdem، außerdem، nur so، selten، erst، بيكون الفعل في الموضع التاني والفاعل بعده. ده بيدي تأكيد وأسلوب رسمي.",
+          "examples": [
+            {"de": "Er hatte keine Zeit. Deshalb hat er nicht angerufen.", "ar": "ماكانش عنده وقت. عشان كده ماكلمش."},
+            {"de": "Nur so kann man die Regel wirklich verstehen.", "ar": "بالطريقة دي بس ممكن تفهم القاعدة فعلاً."}
+          ],
+          "tip_ar": "الترتيب المعكوس: رابط + فعل + فاعل، زي: Erst dann verstand er die Regel."
+        }
+      ]
+    },
+    {
+      "title": "الأسماء والصفات والتعبير (Nomen، Pronomen، Adjektive)",
+      "topics": [
+        {
+          "title": "Nominalisierung (تحويل الفعل لاسم)",
+          "explain_ar": "في الكتابة الرسمية بنحول الفعل لاسم: entscheiden → die Entscheidung، verbrauchen → der Verbrauch. النهايات الشائعة: -ung، -heit، -keit، -tion، -ment. الاسم بيتكتب بحرف كبير وبـ Artikel.",
+          "examples": [
+            {"de": "Die Entscheidung der Regierung war wichtig.", "ar": "قرار الحكومة كان مهم."},
+            {"de": "Die Sicherheit der Anlage wird geprüft.", "ar": "أمان المحطة بيتفحص."}
+          ],
+          "table": [
+            ["الفعل", "الاسم", "النهاية"],
+            ["entscheiden", "die Entscheidung", "-ung"],
+            ["sicher sein", "die Sicherheit", "-heit"],
+            ["möglich sein", "die Möglichkeit", "-keit"]
+          ],
+          "tip_ar": "الأسماء دي بتخلي الجملة أقصر وأرسمى، وده مهم جدًا في الكتابة لامتحان Goethe B2."
+        },
+        {
+          "title": "Genitivpräpositionen erweitert (aufgrund، infolge، anhand، hinsichtlich، trotz)",
+          "explain_ar": "حروف الجر دي بتاخد Genitiv في الكتابة الرسمية: aufgrund (بسبب)، infolge (نتيجة لـ)، anhand (حسب / عن طريق)، hinsichtlich (فيما يخص)، trotz (رغم)، während (خلال).",
+          "examples": [
+            {"de": "Aufgrund des Fehlers wurde das Projekt verschoben.", "ar": "بسبب الغلطة، المشروع اتأجل."},
+            {"de": "Anhand der Daten lässt sich das erklären.", "ar": "من خلال البيانات ممكن يتشرح ده."}
+          ],
+          "tip_ar": "في الكلام اليومي بنقول wegen أو trotz مع Dativ، أما في الكتابة الرسمية لازم Genitiv."
+        },
+        {
+          "title": "Relativsätze mit Präposition، was وwo",
+          "explain_ar": "لما الفعل في الجملة الفرعية محتاج حرف جر، بنحط حرف الجر قبل الـ Relativpronomen: das Thema, über das wir sprechen. ولو الكلام عن فكرة أو شيء غير محدد بنستخدم was، ولو الشيء مش شخص بنستخدم wo(r) + حرف الجر.",
+          "examples": [
+            {"de": "Das ist das Projekt, über das alle sprechen.", "ar": "ده المشروع اللي الكل بيتكلم عنه."},
+            {"de": "Das ist etwas, was niemand erwartet hat.", "ar": "ده حاجة محدش كان متوقعها."},
+            {"de": "Das ist der Grund, weshalb wir forschen.", "ar": "ده السبب إحنا بنبحث عشانه."}
+          ],
+          "tip_ar": "لو الاسم شخص، استخدم Präposition + der/die/den مش wo."
+        },
+        {
+          "title": "Adjektivdeklination nach Pronomen (dieser، jeder، mancher، welcher)",
+          "explain_ar": "الـ Pronomen زي dieser وjeder وmancher وwelcher بياخدوا نهايات زي الـ Artikel، والصفة بعدها بتاخد -e أو -en حسب الحالة: dieser gute Mann، jede gute Frau، mancher gute Tag.",
+          "examples": [
+            {"de": "Dieser freundliche Nachbar hilft uns oft.", "ar": "الجار اللطيف ده بيساعدنا كتير."},
+            {"de": "Jede neue Erfahrung bereichert uns.", "ar": "كل تجربة جديدة بتثري حياتنا."}
+          ],
+          "table": [
+            ["الحالة", "maskulin", "feminin", "neutrum"],
+            ["Nominativ", "dieser gute Mann", "diese gute Frau", "dieses gute Kind"],
+            ["Akkusativ", "diesen guten Mann", "diese gute Frau", "dieses gute Kind"],
+            ["Dativ", "diesem guten Mann", "dieser guten Frau", "diesem guten Kind"]
+          ],
+          "tip_ar": "النهايات بعد dieser/jeder زي النهايات بعد der/die/das بالظبط."
+        },
+        {
+          "title": "Wortbildung (Präfixe und Suffixe)",
+          "explain_ar": "بنعمل كلمات جديدة بإضافة بادئة أو لاحقة. un- وmiss- بيعكسوا المعنى أو يدوا معنى سلبي، ur- بتعني \"أصلي\"، ولاحقة -bar بتعني \"قابل لـ\"، -los بتعني \"من غير\"، -haft بتعني \"شبيه بـ\"، و-heit وkeit وung بتحول الصفة أو الفعل لاسم.",
+          "examples": [
+            {"de": "Die Entscheidung war unverständlich.", "ar": "القرار كان مش مفهوم."},
+            {"de": "Er hat die Frage missverstanden.", "ar": "هو فهم السؤال غلط."},
+            {"de": "Der Film hat eine ungewöhnliche Handlung.", "ar": "الفيلم فيه حبكة مش عادية."}
+          ],
+          "table": [
+            ["اللاحقة / البادئة", "المعنى", "مثال"],
+            ["un-", "عكس / سلبي", "unverständlich"],
+            ["miss-", "خطأ في", "missverstehen"],
+            ["-bar", "قابل لـ", "machbar"],
+            ["-los", "من غير", "kostenlos"],
+            ["-heit / -keit", "اسم من صفة", "Sicherheit"]
+          ],
+          "tip_ar": "لما تشوف كلمة جديدة، بص الأول على البادئة واللاحقة، غالبًا هتفهم المعنى."
+        },
+        {
+          "title": "Modalpartikeln (ja، doch، eben، halt، wohl، denn)",
+          "explain_ar": "الـ Modalpartikeln كلمات صغيرة مالهاش معنى لوحدها، بس بتضيف إحساس للكلام: ja (معروف)، doch (بس / صح)، eben (يعني / خلاص)، halt (يعني كده)، wohl (غالبًا)، denn (في الأسئلة بتدي إحساس بالاستغراب). بتيجي في وسط الجملة.",
+          "examples": [
+            {"de": "Das ist ja interessant!", "ar": "ده فعلاً مثير للاهتمام، عارف."},
+            {"de": "Komm doch mit!", "ar": "طب تعالى معايا بس!"},
+            {"de": "Er ist wohl müde.", "ar": "هو غالبًا تعبان."}
+          ],
+          "tip_ar": "الـ Partikeln بتتقال كتير في الحوار، ولازم تفهمها عشان تفهم الـ Hören."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "id": "b2_psyche_stress",
+  "level": "B2",
+  "title": "Stress und Psyche",
+  "source": "original",
+  "lessons": [
+    "Stress erkennen",
+    "Hilfe suchen",
+    "Gesund bleiben"
+  ],
+  "words": [
+    {
+      "id": "b2_psyche",
+      "article": "die",
+      "de": "Psyche",
+      "ar": "النفس / الجهاز النفسي",
+      "example": "Die Psyche braucht Ruhe."
+    },
+    {
+      "id": "b2_wohlbefinden",
+      "article": "das",
+      "de": "Wohlbefinden",
+      "ar": "الشعور بالراحة",
+      "example": "Das Wohlbefinden hängt von vielen Faktoren ab."
+    },
+    {
+      "id": "b2_erschoepfung",
+      "article": "die",
+      "de": "Erschöpfung",
+      "ar": "الإنهاك",
+      "example": "Die Erschöpfung kam nach der Prüfung."
+    },
+    {
+      "id": "b2_burn_out",
+      "article": "das",
+      "de": "Burn-out",
+      "ar": "الإرهاق الوظيفي الشديد",
+      "example": "Burn-out ist eine ernste Krankheit."
+    },
+    {
+      "id": "b2_depression",
+      "article": "die",
+      "de": "Depression",
+      "ar": "الاكتئاب",
+      "example": "Die Depression braucht professionelle Hilfe."
+    },
+    {
+      "id": "b2_angst",
+      "article": "die",
+      "de": "Angst",
+      "ar": "الخوف / القلق",
+      "example": "Die Angst vor dem Vortrag war groß."
+    },
+    {
+      "id": "b2_panik",
+      "article": "die",
+      "de": "Panik",
+      "ar": "الذعر",
+      "example": "Panik hilft nicht bei Problemen."
+    },
+    {
+      "id": "b2_anspannung",
+      "article": "die",
+      "de": "Anspannung",
+      "ar": "التوتر",
+      "example": "Seine Anspannung war deutlich sichtbar."
+    },
+    {
+      "id": "b2_gelassenheit",
+      "article": "die",
+      "de": "Gelassenheit",
+      "ar": "الهدوء النفسي",
+      "example": "Gelassenheit hilft bei Konflikten."
+    },
+    {
+      "id": "b2_achtsamkeit",
+      "article": "die",
+      "de": "Achtsamkeit",
+      "ar": "اليقظة الذهنية",
+      "example": "Achtsamkeit kann Stress reduzieren."
+    },
+    {
+      "id": "b2_schlaflosigkeit",
+      "article": "die",
+      "de": "Schlaflosigkeit",
+      "ar": "الأرق",
+      "example": "Schlaflosigkeit ist ein häufiges Problem."
+    },
+    {
+      "id": "b2_konzentrationsschwaeche",
+      "article": "die",
+      "de": "Konzentrationsschwäche",
+      "ar": "ضعف التركيز",
+      "example": "Konzentrationsschwäche kommt oft bei Stress vor."
+    },
+    {
+      "id": "b2_selbstfuersorge",
+      "article": "die",
+      "de": "Selbstfürsorge",
+      "ar": "العناية بالنفس",
+      "example": "Selbstfürsorge ist sehr wichtig."
+    },
+    {
+      "id": "b2_therapie",
+      "article": "die",
+      "de": "Therapie",
+      "ar": "العلاج النفسي",
+      "example": "Die Therapie hat ihr sehr geholfen."
+    },
+    {
+      "id": "b2_therapeut",
+      "article": "der",
+      "de": "Therapeut",
+      "ar": "المعالج النفسي",
+      "example": "Der Therapeut hört aufmerksam zu."
+    },
+    {
+      "id": "b2_beratungsstelle",
+      "article": "die",
+      "de": "Beratungsstelle",
+      "ar": "مركز الاستشارة",
+      "example": "Die Beratungsstelle bietet kostenlose Hilfe."
+    },
+    {
+      "id": "b2_selbstvertrauen",
+      "article": "das",
+      "de": "Selbstvertrauen",
+      "ar": "الثقة بالنفس",
+      "example": "Selbstvertrauen wächst mit der Zeit."
+    },
+    {
+      "id": "b2_selbstbewusstsein",
+      "article": "das",
+      "de": "Selbstbewusstsein",
+      "ar": "الوعي بالذات",
+      "example": "Sein Selbstbewusstsein hat sich verbessert."
+    },
+    {
+      "id": "b2_belastung",
+      "article": "die",
+      "de": "Belastung",
+      "ar": "الضغط / العبء",
+      "example": "Die psychische Belastung ist groß."
+    },
+    {
+      "id": "b2_bewaeltigung",
+      "article": "die",
+      "de": "Bewältigung",
+      "ar": "التعامل مع / التغلب",
+      "example": "Die Bewältigung des Problems dauert lange."
+    },
+    {
+      "id": "b2_resilienz",
+      "article": "die",
+      "de": "Resilienz",
+      "ar": "المرونة النفسية",
+      "example": "Resilienz hilft, Rückschläge zu verkraften."
+    },
+    {
+      "id": "b2_ruhephase",
+      "article": "die",
+      "de": "Ruhephase",
+      "ar": "فترة الراحة",
+      "example": "Eine Ruhephase am Tag ist nötig."
+    },
+    {
+      "id": "b2_ausgleich",
+      "article": "der",
+      "de": "Ausgleich",
+      "ar": "التوازن / التعويض",
+      "example": "Sport ist ein guter Ausgleich zum Büro."
+    },
+    {
+      "id": "b2_sucht",
+      "article": "die",
+      "de": "Sucht",
+      "ar": "الإدمان",
+      "example": "Die Sucht zerstört viele Leben."
+    },
+    {
+      "id": "b2_rueckzug",
+      "article": "der",
+      "de": "Rückzug",
+      "ar": "الانعزال",
+      "example": "Der Rückzug war ihr einziger Ausweg."
+    },
+    {
+      "id": "b2_scham",
+      "article": "die",
+      "de": "Scham",
+      "ar": "الخجل",
+      "example": "Scham hält viele von Hilfe ab."
+    },
+    {
+      "id": "b2_stigmatisierung",
+      "article": "die",
+      "de": "Stigmatisierung",
+      "ar": "الوصم",
+      "example": "Stigmatisierung erschwert die Behandlung."
+    },
+    {
+      "id": "b2_selbsthilfegruppe",
+      "article": "die",
+      "de": "Selbsthilfegruppe",
+      "ar": "مجموعة الدعم الذاتي",
+      "example": "Die Selbsthilfegruppe trifft sich jeden Dienstag."
+    },
+    {
+      "id": "b2_atemuebung",
+      "article": "die",
+      "de": "Atemübung",
+      "ar": "تمرين التنفس",
+      "example": "Atemübungen helfen gegen Nervosität."
+    },
+    {
+      "id": "b2_verspannung",
+      "article": "die",
+      "de": "Verspannung",
+      "ar": "التشنج العضلي",
+      "example": "Die Verspannung im Rücken ist stark."
+    },
+    {
+      "id": "b2_herzfrequenz",
+      "article": "die",
+      "de": "Herzfrequenz",
+      "ar": "معدل ضربات القلب",
+      "example": "Die Herzfrequenz stieg vor dem Gespräch."
+    },
+    {
+      "id": "b2_nervositaet",
+      "article": "die",
+      "de": "Nervosität",
+      "ar": "العصبية",
+      "example": "Seine Nervosität war vor der Prüfung groß."
+    },
+    {
+      "id": "b2_bewaeltigen",
+      "de": "bewältigen",
+      "ar": "يتغلب على / يتحمل",
+      "example": "Sie bewältigt den Alltag mit Hilfe."
+    },
+    {
+      "id": "b2_ueberfordern",
+      "de": "überfordern",
+      "ar": "يرهق / يكلّف فوق طاقته",
+      "example": "Die Arbeit überfordert ihn."
+    },
+    {
+      "id": "b2_ablenken",
+      "de": "ablenken",
+      "ar": "يشتت / يلهي",
+      "example": "Musik lenkt mich vom Stress ab."
+    },
+    {
+      "id": "b2_sich_zurueckziehen",
+      "de": "sich zurückziehen",
+      "ar": "ينعزل",
+      "example": "Nach dem Streit zog er sich zurück."
+    },
+    {
+      "id": "b2_sich_schaemen",
+      "de": "sich schämen",
+      "ar": "يخجل",
+      "example": "Er schämt sich für den Fehler."
+    },
+    {
+      "id": "b2_sich_oeffnen",
+      "de": "sich öffnen",
+      "ar": "ينفتح / يحكي عن نفسه",
+      "example": "Sie öffnet sich langsam ihren Freunden."
+    },
+    {
+      "id": "b2_gereiztheit",
+      "article": "die",
+      "de": "Gereiztheit",
+      "ar": "الانفعال والضجر",
+      "example": "Seine Gereiztheit war deutlich spürbar."
+    },
+    {
+      "id": "b2_trauma",
+      "article": "das",
+      "de": "Trauma",
+      "ar": "الصدمة النفسية",
+      "example": "Das Trauma braucht viel Zeit zur Heilung."
+    },
+    {
+      "id": "b2_trauer",
+      "article": "die",
+      "de": "Trauer",
+      "ar": "الحزن",
+      "example": "Die Trauer nach dem Verlust war groß."
+    },
+    {
+      "id": "b2_einsicht",
+      "article": "die",
+      "de": "Einsicht",
+      "ar": "الإدراك",
+      "example": "Die Einsicht kam langsam."
+    },
+    {
+      "id": "b2_gruebelei",
+      "article": "die",
+      "de": "Grübelei",
+      "ar": "التفكير المفرط",
+      "example": "Die Grübelei nimmt ihm den Schlaf."
+    },
+    {
+      "id": "b2_reizbarkeit",
+      "article": "die",
+      "de": "Reizbarkeit",
+      "ar": "سرعة الغضب",
+      "example": "Reizbarkeit ist oft ein Zeichen von Stress."
+    },
+    {
+      "id": "b2_gefuehlsleben",
+      "article": "das",
+      "de": "Gefühlsleben",
+      "ar": "الحياة العاطفية",
+      "example": "Ihr Gefühlsleben ist sehr intensiv."
+    },
+    {
+      "id": "b2_erschuetterung",
+      "article": "die",
+      "de": "Erschütterung",
+      "ar": "الهزة النفسية",
+      "example": "Die Erschütterung nach dem Unfall war tief."
+    },
+    {
+      "id": "b2_ermutigung",
+      "article": "die",
+      "de": "Ermutigung",
+      "ar": "التشجيع",
+      "example": "Die Ermutigung der Freunde half sehr."
+    },
+    {
+      "id": "b2_sich_sorgen",
+      "de": "sich sorgen",
+      "ar": "يقلق",
+      "example": "Eltern sorgen sich um ihre Kinder."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Konsekutivsätze (so dass، derart … dass)",
+      "explain_ar": "بنستخدم so … dass أو sodass عشان نعبر عن نتيجة: \"لدرجة إن\" أو \"فـ النتيجة إن\". لو فيه so قبل صفة أو ظرف، بنكتب so … dass. أما sodass فبتتكتب كلمة واحدة وبتتبعها جملة فيها الفعل في الآخر.",
+      "examples": [
+        {
+          "de": "Der Stress war so groß, dass er nicht schlafen konnte.",
+          "ar": "الضغط كان كبير لدرجة إنه ماقدرش ينام."
+        },
+        {
+          "de": "Die Arbeit ist anstrengend, sodass sie oft müde ist.",
+          "ar": "الشغل متعب، فبقت هي تعبانة كتير."
+        },
+        {
+          "de": "Er war derart erschöpft, dass er einschlief.",
+          "ar": "كان مرهق لدرجة إنه نام."
+        }
+      ],
+      "table": [
+        [
+          "الرابط",
+          "الاستعمال",
+          "مثال"
+        ],
+        [
+          "so … dass",
+          "قبل صفة أو ظرف",
+          "so groß, dass …"
+        ],
+        [
+          "sodass",
+          "جملة نتيجة بدون so قبلها",
+          "…, sodass …"
+        ],
+        [
+          "derart … dass",
+          "أقوى وأرسمى",
+          "derart müde, dass …"
+        ]
+      ],
+      "tip_ar": "الفاصلة قبل dass إلزامية، والفعل بيكون في آخر الجملة الفرعية."
+    },
+    {
+      "title": "Modalsätze (indem، dadurch dass، ohne dass)",
+      "explain_ar": "indem بتعبر عن \"عن طريق إن\" وهي بتوضح الطريقة اللي بيحصل بيها الحاجة. dadurch dass معناها \"بسبب إن/من خلال إن\"، وohne dass معناها \"من غير إن\". الفعل في الآخر دايمًا.",
+      "examples": [
+        {
+          "de": "Sie entspannt sich, indem sie Yoga macht.",
+          "ar": "هي بترتاح عن طريق إنها بتعمل يوجا."
+        },
+        {
+          "de": "Er verbesserte seine Lage, dadurch dass er Hilfe suchte.",
+          "ar": "هو حسّن حالته من خلال إنه دور على مساعدة."
+        },
+        {
+          "de": "Man kann lernen, ohne dass man sich überfordert.",
+          "ar": "ممكن تتعلم من غير ما تحس إنك مرهق."
+        }
+      ],
+      "table": [
+        [
+          "الرابط",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "indem",
+          "عن طريق إن",
+          "indem man atmet"
+        ],
+        [
+          "dadurch, dass",
+          "من خلال إن / بسبب إن",
+          "dadurch, dass er redet"
+        ],
+        [
+          "ohne dass",
+          "من غير إن",
+          "ohne dass man es merkt"
+        ]
+      ],
+      "tip_ar": "لو الفاعل في الجملتين نفسه، ممكن نستخدم ohne … zu بدل ohne dass."
+    }
+  ],
+  "reading": {
+    "title": "Wenn der Druck zu groß wird",
+    "text": "Viele Menschen spüren Stress erst dann, wenn der Körper sich meldet. Schlafstörungen, Verspannungen oder ständige Nervosität sind häufig die ersten Warnsignale. Experten betonen, dass ein gewisses Maß an Anspannung durchaus nützlich sein kann, etwa vor einer Prüfung. Problematisch wird es, wenn die Belastung über lange Zeit anhält und Betroffene kaum noch Ruhephasen finden. Eine Psychotherapeutin rät deshalb, feste Pausen in den Alltag einzuplanen und bewusst Grenzen zu setzen. Atemübungen oder regelmäßige Bewegung können helfen, die Spannung abzubauen. Ein wichtiger Schritt sei außerdem, sich nicht für psychische Probleme zu schämen. Wer sich frühzeitig Unterstützung holt, vermeidet oft einen längeren Ausfall im Beruf. Gespräche mit Freunden oder Beratungsstellen können dabei den ersten Schritt erleichtern. Besonders wichtig sei zudem ein regelmäßiger Schlafrhythmus, weil der Körper sich in der Nacht erholt. Wer abends lange auf den Bildschirm schaut, findet oft schlechter in den Schlaf. Die Therapeutin empfiehlt deshalb, das Handy eine Stunde vor dem Zubettgehen beiseitezulegen und stattdessen ein Buch zu lesen.",
+    "questions": [
+      {
+        "q": "Was sind laut Text erste Warnsignale von Stress?",
+        "options": [
+          "Schlafprobleme, Verspannungen und Nervosität.",
+          "Gewichtszunahme und Müdigkeit am Morgen.",
+          "Fehlende Motivation im Urlaub."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wann ist Anspannung nützlich?",
+        "options": [
+          "Wenn man im Urlaub ist.",
+          "Zum Beispiel kurz vor einer Prüfung.",
+          "Wenn man lange schläft."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was rät die Psychotherapeutin?",
+        "options": [
+          "Die Arbeit möglichst ohne Pausen zu erledigen.",
+          "Auf jede Form von Bewegung zu verzichten.",
+          "Feste Pausen einzuplanen und Grenzen zu setzen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum soll man sich früh Unterstützung holen?",
+        "options": [
+          "Dann kommt es seltener zu einem langen Ausfall im Beruf.",
+          "Weil Beratungsstellen nur kurz helfen können.",
+          "Weil man sonst keine Krankenversicherung bekommt."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was sagt der Text über Scham?",
+        "options": [
+          "Scham ist ein guter Grund, Hilfe abzulehnen.",
+          "Man soll sich nicht für psychische Probleme schämen.",
+          "Scham hilft, Stress schneller zu erkennen."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Der Stress war ___ groß, dass er nicht schlafen konnte.",
+      "options": [
+        "so",
+        "sodass",
+        "derart"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Arbeit ist anstrengend, ___ sie oft müde ist.",
+      "options": [
+        "indem",
+        "sodass",
+        "ohne"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sie entspannt sich, ___ sie Yoga macht.",
+      "options": [
+        "dadurch",
+        "sodass",
+        "indem"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Man kann lernen, ___ man sich überfordert.",
+      "options": [
+        "ohne dass",
+        "indem",
+        "sodass"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Krise hat ihn ___.",
+      "options": [
+        "überforderte",
+        "überfordert",
+        "überforderten"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er ___ sich vor dem Gespräch.",
+      "options": [
+        "fürchten",
+        "fürchtete",
+        "fürchtet"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Musik lenkt mich vom Stress ___.",
+      "options": [
+        "ab",
+        "an",
+        "auf"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die ___ bei Überlastung ist groß.",
+      "options": [
+        "belasten",
+        "Belastung",
+        "belastet"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Psychische Krankheiten sind oft mit ___ verbunden.",
+      "options": [
+        "Vorurteil",
+        "vorurteilen",
+        "Vorurteilen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie ___ sich langsam von der Krankheit.",
+      "options": [
+        "erholen",
+        "erholt",
+        "erholte"
+      ],
+      "answer": 1
+    }
+  ]
+}

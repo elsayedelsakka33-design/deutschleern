@@ -1,0 +1,505 @@
+{
+  "id": "a2_schule_ausbildung",
+  "level": "A2",
+  "title": "Schule und Ausbildung",
+  "source": "original",
+  "lessons": [
+    "In der Schule",
+    "Prüfungen und Noten",
+    "Ausbildung und Bewerbung"
+  ],
+  "words": [
+    {
+      "id": "a2_ausbildung",
+      "article": "die",
+      "de": "Ausbildung",
+      "ar": "التدريب المهني / التعليم المهني",
+      "example": "Meine Ausbildung dauert drei Jahre."
+    },
+    {
+      "id": "a2_abschluss",
+      "article": "der",
+      "de": "Abschluss",
+      "ar": "الشهادة / التخرج",
+      "example": "Ich habe einen guten Abschluss."
+    },
+    {
+      "id": "a2_pruefung",
+      "article": "die",
+      "de": "Prüfung",
+      "ar": "الامتحان",
+      "example": "Die Prüfung war schwer."
+    },
+    {
+      "id": "a2_bestehen",
+      "de": "bestehen",
+      "ar": "ينجح في",
+      "example": "Ich habe die Prüfung bestanden."
+    },
+    {
+      "id": "a2_durchfallen",
+      "de": "durchfallen",
+      "ar": "يرسب",
+      "example": "Er ist in Mathe durchgefallen."
+    },
+    {
+      "id": "a2_note",
+      "article": "die",
+      "de": "Note",
+      "ar": "الدرجة / التقدير",
+      "example": "Meine Note in Deutsch ist gut."
+    },
+    {
+      "id": "a2_unterricht",
+      "article": "der",
+      "de": "Unterricht",
+      "ar": "الحصة / الدرس",
+      "example": "Der Unterricht beginnt um acht."
+    },
+    {
+      "id": "a2_hausaufgabe",
+      "article": "die",
+      "de": "Hausaufgabe",
+      "ar": "الواجب المنزلي",
+      "example": "Die Hausaufgaben sind heute schwer."
+    },
+    {
+      "id": "a2_kurs",
+      "article": "der",
+      "de": "Kurs",
+      "ar": "الكورس / الدورة",
+      "example": "Ich besuche einen Deutschkurs."
+    },
+    {
+      "id": "a2_universitaet",
+      "article": "die",
+      "de": "Universität",
+      "ar": "الجامعة",
+      "example": "Die Universität ist sehr groß."
+    },
+    {
+      "id": "a2_studium",
+      "article": "das",
+      "de": "Studium",
+      "ar": "الدراسة الجامعية",
+      "example": "Mein Studium beginnt im Oktober."
+    },
+    {
+      "id": "a2_studieren",
+      "de": "studieren",
+      "ar": "يدرس (في الجامعة)",
+      "example": "Ich studiere Medizin."
+    },
+    {
+      "id": "a2_lehre",
+      "article": "die",
+      "de": "Lehre",
+      "ar": "التدريب العملي",
+      "example": "Er macht eine Lehre als Koch."
+    },
+    {
+      "id": "a2_zeugnis",
+      "article": "das",
+      "de": "Zeugnis",
+      "ar": "الشهادة المدرسية",
+      "example": "Das Zeugnis ist sehr gut."
+    },
+    {
+      "id": "a2_diplom",
+      "article": "das",
+      "de": "Diplom",
+      "ar": "الدبلوم",
+      "example": "Sie hat ein Diplom in Technik."
+    },
+    {
+      "id": "a2_ueben",
+      "de": "üben",
+      "ar": "يتمرن",
+      "example": "Ich übe jeden Tag Deutsch."
+    },
+    {
+      "id": "a2_wiederholen",
+      "de": "wiederholen",
+      "ar": "يراجع",
+      "example": "Ich wiederhole die Wörter am Abend."
+    },
+    {
+      "id": "a2_sich_vorbereiten",
+      "de": "sich vorbereiten auf",
+      "ar": "يستعد لـ",
+      "example": "Ich bereite mich auf die Prüfung vor."
+    },
+    {
+      "id": "a2_klasse",
+      "article": "die",
+      "de": "Klasse",
+      "ar": "الفصل الدراسي",
+      "example": "Die Klasse hat zwanzig Schüler."
+    },
+    {
+      "id": "a2_schueler",
+      "article": "der",
+      "de": "Schüler",
+      "ar": "التلميذ",
+      "example": "Der Schüler liest ein Buch."
+    },
+    {
+      "id": "a2_kommilitone",
+      "article": "der",
+      "de": "Kommilitone",
+      "ar": "زميل الدراسة (الجامعة)",
+      "example": "Mein Kommilitone hilft mir."
+    },
+    {
+      "id": "a2_stundenplan",
+      "article": "der",
+      "de": "Stundenplan",
+      "ar": "الجدول الدراسي",
+      "example": "Der Stundenplan ist voll."
+    },
+    {
+      "id": "a2_woerterbuch",
+      "article": "das",
+      "de": "Wörterbuch",
+      "ar": "القاموس",
+      "example": "Ich brauche ein Wörterbuch."
+    },
+    {
+      "id": "a2_bewerbung",
+      "article": "die",
+      "de": "Bewerbung",
+      "ar": "طلب التوظيف",
+      "example": "Ich schreibe eine Bewerbung."
+    },
+    {
+      "id": "a2_sich_bewerben",
+      "de": "sich bewerben um",
+      "ar": "يتقدم لـ (وظيفة)",
+      "example": "Ich bewerbe mich um einen Job."
+    },
+    {
+      "id": "a2_lebenslauf",
+      "article": "der",
+      "de": "Lebenslauf",
+      "ar": "السيرة الذاتية",
+      "example": "Der Lebenslauf ist auf Deutsch."
+    },
+    {
+      "id": "a2_schwierig",
+      "de": "schwierig",
+      "ar": "صعب",
+      "example": "Die Grammatik ist schwierig."
+    },
+    {
+      "id": "a2_leicht",
+      "de": "leicht",
+      "ar": "سهل",
+      "example": "Der Test war leicht."
+    },
+    {
+      "id": "a2_wissen",
+      "de": "wissen",
+      "ar": "يعرف (معلومة)",
+      "example": "Ich weiß die Antwort."
+    },
+    {
+      "id": "a2_frage",
+      "article": "die",
+      "de": "Frage",
+      "ar": "السؤال",
+      "example": "Ich habe eine Frage."
+    },
+    {
+      "id": "a2_antwort",
+      "article": "die",
+      "de": "Antwort",
+      "ar": "الإجابة",
+      "example": "Die Antwort ist richtig."
+    },
+    {
+      "id": "a2_richtig",
+      "de": "richtig",
+      "ar": "صح",
+      "example": "Das ist richtig."
+    },
+    {
+      "id": "a2_falsch",
+      "de": "falsch",
+      "ar": "غلط",
+      "example": "Das ist falsch."
+    },
+    {
+      "id": "a2_fehler",
+      "article": "der",
+      "de": "Fehler",
+      "ar": "الغلطة",
+      "example": "Ich mache viele Fehler."
+    },
+    {
+      "id": "a2_korrigieren",
+      "de": "korrigieren",
+      "ar": "يصحّح",
+      "example": "Der Lehrer korrigiert die Texte."
+    },
+    {
+      "id": "a2_text",
+      "article": "der",
+      "de": "Text",
+      "ar": "النص",
+      "example": "Der Text ist lang."
+    },
+    {
+      "id": "a2_schreiben",
+      "de": "schreiben",
+      "ar": "يكتب",
+      "example": "Ich schreibe einen Text."
+    },
+    {
+      "id": "a2_prasentation",
+      "article": "die",
+      "de": "Präsentation",
+      "ar": "العرض التقديمي",
+      "example": "Die Präsentation dauert zehn Minuten."
+    },
+    {
+      "id": "a2_projekt",
+      "article": "das",
+      "de": "Projekt",
+      "ar": "المشروع",
+      "example": "Wir arbeiten an einem Projekt."
+    },
+    {
+      "id": "a2_teilnehmenan",
+      "de": "teilnehmen an",
+      "ar": "يشترك في",
+      "example": "Ich nehme am Kurs teil."
+    },
+    {
+      "id": "a2_gruppe",
+      "article": "die",
+      "de": "Gruppe",
+      "ar": "المجموعة",
+      "example": "Wir arbeiten in einer Gruppe."
+    },
+    {
+      "id": "a2_erklaren",
+      "de": "erklären",
+      "ar": "يشرح",
+      "example": "Der Lehrer erklärt die Regel."
+    },
+    {
+      "id": "a2_regel",
+      "article": "die",
+      "de": "Regel",
+      "ar": "القاعدة",
+      "example": "Die Regel ist einfach."
+    },
+    {
+      "id": "a2_vergleichen",
+      "de": "vergleichen",
+      "ar": "يقارن",
+      "example": "Wir vergleichen die Wörter."
+    },
+    {
+      "id": "a2_hoffen",
+      "de": "hoffen",
+      "ar": "يتمنى / يأمل",
+      "example": "Ich hoffe, dass ich bestehe."
+    },
+    {
+      "id": "a2_einfach",
+      "de": "einfach",
+      "ar": "سهل / بسيط",
+      "example": "Der Test ist einfach."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Perfekt: Partizip II مع الأفعال المنفصلة وغير المنفصلة",
+      "explain_ar": "الأفعال المنفصلة بياخدوا ge- بين البادئة والفعل: angerufen. أما الأفعال اللي البادئة فيها مش بتنفصل، زي be- وver-، فمفيش ge-: bestanden.",
+      "table": [
+        [
+          "Infinitiv",
+          "Partizip II",
+          "النوع"
+        ],
+        [
+          "anrufen",
+          "angerufen",
+          "منفصل"
+        ],
+        [
+          "aufstehen",
+          "aufgestanden",
+          "منفصل"
+        ],
+        [
+          "bestehen",
+          "bestanden",
+          "غير منفصل"
+        ],
+        [
+          "verstehen",
+          "verstanden",
+          "غير منفصل"
+        ],
+        [
+          "besuchen",
+          "besucht",
+          "غير منفصل"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich habe dich gestern angerufen.",
+          "ar": "أنا كلمتك امبارح."
+        },
+        {
+          "de": "Ich habe die Prüfung bestanden.",
+          "ar": "أنا نجحت في الامتحان."
+        }
+      ],
+      "tip_ar": "لو البادئة بتتفصل في المضارع، بتاخد ge- في الماضي. لو مش بتتفصل، ملهاش ge-."
+    },
+    {
+      "title": "Infinitiv mit zu (بعد الكلمات والتعبيرات)",
+      "explain_ar": "بعد تعبيرات زي es ist wichtig وLust haben وversuchen بنستخدم zu قبل الفعل في آخر الجملة. ولو فيه جملتين بنحط فاصلة قبل zu.",
+      "examples": [
+        {
+          "de": "Es ist wichtig, jeden Tag zu üben.",
+          "ar": "من المهم إننا نتمرن كل يوم."
+        },
+        {
+          "de": "Ich habe keine Lust, Hausaufgaben zu machen.",
+          "ar": "مش نفسي أعمل الواجب."
+        }
+      ],
+      "tip_ar": "zu بتتحط قبل الفعل في المصدر، وبعد فاصلة لو فيه جملتين."
+    }
+  ],
+  "reading": {
+    "title": "Meine Ausbildung",
+    "text": "Ich bin 22 Jahre alt und mache eine Ausbildung als Koch. Die Ausbildung dauert drei Jahre. Im Betrieb arbeite ich vier Tage pro Woche, und einen Tag gehe ich in die Berufsschule. Die Prüfung war schwer, aber ich habe sie bestanden. Jetzt suche ich eine Stelle.",
+    "questions": [
+      {
+        "q": "Wie lange dauert die Ausbildung?",
+        "options": [
+          "zwei Jahre",
+          "drei Jahre",
+          "vier Jahre"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie viele Tage arbeitet die Person im Betrieb?",
+        "options": [
+          "vier Tage",
+          "einen Tag",
+          "fünf Tage"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was macht die Person jetzt?",
+        "options": [
+          "Sie geht in die Schule.",
+          "Sie macht eine Prüfung.",
+          "Sie sucht eine Stelle."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich habe die Prüfung ___.",
+      "options": [
+        "bestanden",
+        "bestehen",
+        "bestehst"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ist in Mathe ___.",
+      "options": [
+        "durchfallen",
+        "durchgefallen",
+        "durchgefällt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe dich gestern ___.",
+      "options": [
+        "anrufen",
+        "anrufte",
+        "angerufen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Es ist wichtig, jeden Tag ___.",
+      "options": [
+        "üben zu",
+        "zu üben",
+        "zum üben"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe keine Lust, Hausaufgaben ___.",
+      "options": [
+        "machen",
+        "machen zu",
+        "zu machen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich bereite mich auf die Prüfung ___.",
+      "options": [
+        "vor",
+        "an",
+        "ab"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Grammatik ist ___.",
+      "options": [
+        "schwieriger",
+        "schwierig",
+        "schwierige"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ eine Bewerbung.",
+      "options": [
+        "schreibt",
+        "schreiben",
+        "schreibe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein Studium ___ im Oktober.",
+      "options": [
+        "beginne",
+        "beginnt",
+        "beginnen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich bewerbe mich ___ einen Job.",
+      "options": [
+        "um",
+        "auf",
+        "für"
+      ],
+      "answer": 0
+    }
+  ]
+}

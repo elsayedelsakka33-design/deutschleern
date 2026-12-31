@@ -1,0 +1,383 @@
+{
+  "id": "a1_familie",
+  "level": "A1",
+  "title": "Familie und Alltag",
+  "source": "original",
+  "lessons": [
+    "Meine Familie",
+    "Essen und Trinken",
+    "Was ich habe"
+  ],
+  "words": [
+    {
+      "id": "a1_familie_n",
+      "article": "die",
+      "de": "Familie",
+      "ar": "العائلة",
+      "example": "Meine Familie ist groß."
+    },
+    {
+      "id": "a1_vater",
+      "article": "der",
+      "de": "Vater",
+      "ar": "الأب",
+      "example": "Mein Vater arbeitet in Kairo."
+    },
+    {
+      "id": "a1_mutter",
+      "article": "die",
+      "de": "Mutter",
+      "ar": "الأم",
+      "example": "Meine Mutter kocht gern."
+    },
+    {
+      "id": "a1_bruder",
+      "article": "der",
+      "de": "Bruder",
+      "ar": "الأخ",
+      "example": "Ich habe einen Bruder."
+    },
+    {
+      "id": "a1_schwester",
+      "article": "die",
+      "de": "Schwester",
+      "ar": "الأخت",
+      "example": "Meine Schwester ist klein."
+    },
+    {
+      "id": "a1_haben",
+      "de": "haben",
+      "ar": "يملك",
+      "example": "Ich habe einen Hund."
+    },
+    {
+      "id": "a1_sein",
+      "de": "sein",
+      "ar": "يكون",
+      "example": "Er ist müde."
+    },
+    {
+      "id": "a1_arbeiten",
+      "de": "arbeiten",
+      "ar": "يعمل",
+      "example": "Ich arbeite heute."
+    },
+    {
+      "id": "a1_essen",
+      "de": "essen",
+      "ar": "يأكل",
+      "example": "Wir essen zusammen."
+    },
+    {
+      "id": "a1_trinken",
+      "de": "trinken",
+      "ar": "يشرب",
+      "example": "Ich trinke Tee am Morgen."
+    },
+    {
+      "id": "a1_wasser",
+      "article": "das",
+      "de": "Wasser",
+      "ar": "الماء",
+      "example": "Das Wasser ist kalt."
+    },
+    {
+      "id": "a1_und",
+      "de": "und",
+      "ar": "و",
+      "example": "Mein Vater und meine Mutter sind nett."
+    },
+    {
+      "id": "a1_mein",
+      "de": "mein",
+      "ar": "بتاعي (مذكر / محايد)",
+      "example": "Das ist mein Vater."
+    },
+    {
+      "id": "a1_meine",
+      "de": "meine",
+      "ar": "بتاعتي (مؤنث / جمع)",
+      "example": "Das sind meine Eltern."
+    },
+    {
+      "id": "a1_eltern",
+      "article": "die",
+      "de": "Eltern",
+      "ar": "الأهل / الوالدين",
+      "example": "Meine Eltern wohnen in Kairo."
+    },
+    {
+      "id": "a1_kind",
+      "article": "das",
+      "de": "Kind",
+      "ar": "الطفل",
+      "example": "Das Kind spielt."
+    },
+    {
+      "id": "a1_kinder",
+      "article": "die",
+      "de": "Kinder",
+      "ar": "الأطفال",
+      "example": "Die Kinder lernen Deutsch."
+    },
+    {
+      "id": "a1_sohn",
+      "article": "der",
+      "de": "Sohn",
+      "ar": "الابن",
+      "example": "Mein Sohn ist klein."
+    },
+    {
+      "id": "a1_tochter",
+      "article": "die",
+      "de": "Tochter",
+      "ar": "البنت",
+      "example": "Meine Tochter ist zehn Jahre alt."
+    },
+    {
+      "id": "a1_grossmutter",
+      "article": "die",
+      "de": "Großmutter",
+      "ar": "الجدة",
+      "example": "Meine Großmutter ist alt."
+    },
+    {
+      "id": "a1_grossvater",
+      "article": "der",
+      "de": "Großvater",
+      "ar": "الجد",
+      "example": "Mein Großvater wohnt hier."
+    },
+    {
+      "id": "a1_onkel",
+      "article": "der",
+      "de": "Onkel",
+      "ar": "العم / الخال",
+      "example": "Mein Onkel ist nett."
+    },
+    {
+      "id": "a1_tante",
+      "article": "die",
+      "de": "Tante",
+      "ar": "العمة / الخالة",
+      "example": "Meine Tante kocht gut."
+    },
+    {
+      "id": "a1_cousin",
+      "article": "der",
+      "de": "Cousin",
+      "ar": "ابن العم / ابن الخال",
+      "example": "Mein Cousin ist groß."
+    },
+    {
+      "id": "a1_baby",
+      "article": "das",
+      "de": "Baby",
+      "ar": "الرضيع",
+      "example": "Das Baby schläft."
+    },
+    {
+      "id": "a1_hund",
+      "article": "der",
+      "de": "Hund",
+      "ar": "الكلب",
+      "example": "Der Hund ist klein."
+    },
+    {
+      "id": "a1_katze",
+      "article": "die",
+      "de": "Katze",
+      "ar": "القطة",
+      "example": "Die Katze ist schwarz."
+    },
+    {
+      "id": "a1_verheiratet",
+      "de": "verheiratet",
+      "ar": "متجوز / متجوزة",
+      "example": "Mein Bruder ist verheiratet."
+    },
+    {
+      "id": "a1_ledig",
+      "de": "ledig",
+      "ar": "أعزب / عزباء",
+      "example": "Meine Schwester ist ledig."
+    },
+    {
+      "id": "a1_geschwister",
+      "article": "die",
+      "de": "Geschwister",
+      "ar": "الإخوة",
+      "example": "Ich habe zwei Geschwister."
+    },
+    {
+      "id": "a1_enkel",
+      "article": "der",
+      "de": "Enkel",
+      "ar": "الحفيد",
+      "example": "Mein Enkel spielt im Garten."
+    },
+    {
+      "id": "a1_enkelin",
+      "article": "die",
+      "de": "Enkelin",
+      "ar": "الحفيدة",
+      "example": "Meine Enkelin ist sechs Jahre alt."
+    },
+    {
+      "id": "a1_mann",
+      "article": "der",
+      "de": "Mann",
+      "ar": "الراجل / الزوج",
+      "example": "Mein Mann arbeitet viel."
+    },
+    {
+      "id": "a1_zwilling",
+      "article": "der",
+      "de": "Zwilling",
+      "ar": "التوأم",
+      "example": "Ich habe einen Zwilling."
+    },
+    {
+      "id": "a1_alleine",
+      "de": "alleine",
+      "ar": "لوحده / لوحدها",
+      "example": "Ich wohne alleine."
+    },
+    {
+      "id": "a1_zusammen",
+      "de": "zusammen",
+      "ar": "مع بعض",
+      "example": "Wir essen zusammen."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "haben und sein",
+      "note_ar": "دول أهم فعلين في الألماني، ولازم تحفظهم بالكامل.",
+      "table": [
+        {
+          "pronoun": "ich",
+          "haben": "habe",
+          "sein": "bin"
+        },
+        {
+          "pronoun": "du",
+          "haben": "hast",
+          "sein": "bist"
+        },
+        {
+          "pronoun": "er/sie",
+          "haben": "hat",
+          "sein": "ist"
+        }
+      ]
+    },
+    {
+      "title": "Der Artikel bei Familie",
+      "note_ar": "كل كلمة ليها artikel ثابت: der للمذكر، die للمؤنث، das للمحايد. الأفضل تحفظها مع الكلمة.",
+      "examples": [
+        "der Vater",
+        "die Mutter",
+        "das Wasser"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Omars Familie",
+    "text": "Ich heiße Omar. Meine Familie ist klein. Ich habe einen Bruder und eine Schwester. Mein Vater arbeitet in einer Bank. Meine Mutter kocht gern. Am Abend essen wir zusammen und trinken Wasser.",
+    "questions": [
+      {
+        "q": "Wie viele Geschwister hat Omar?",
+        "options": [
+          "eins",
+          "zwei",
+          "drei"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wer kocht gern?",
+        "options": [
+          "der Vater",
+          "der Bruder",
+          "die Mutter"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich ___ einen Hund.",
+      "options": [
+        "habe",
+        "bin",
+        "hat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ müde.",
+      "options": [
+        "habe",
+        "ist",
+        "bin"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Wort für «الأم» ist:",
+      "options": [
+        "der Vater",
+        "das Wasser",
+        "die Mutter"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ist ___ Vater.",
+      "options": [
+        "mein",
+        "meine",
+        "meinen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das sind ___ Eltern.",
+      "options": [
+        "mein",
+        "meine",
+        "meiner"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe zwei ___.",
+      "options": [
+        "Bruder",
+        "Brudern",
+        "Brüder"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Mutter von meinem Vater ist meine ___.",
+      "options": [
+        "Großmutter",
+        "Tante",
+        "Schwester"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Mein Bruder ist nicht verheiratet. Er ist ___.",
+      "options": [
+        "verheiratet",
+        "ledig",
+        "krank"
+      ],
+      "answer": 1
+    }
+  ]
+}

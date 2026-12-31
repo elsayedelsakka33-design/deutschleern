@@ -1,0 +1,526 @@
+{
+  "id": "b1_arbeitswelt",
+  "level": "B1",
+  "title": "Arbeit und Karriere",
+  "source": "original",
+  "lessons": [
+    "Im Unternehmen",
+    "Aufgaben und Ziele",
+    "Arbeitszeit und Vertrag"
+  ],
+  "words": [
+    {
+      "id": "b1_ergebnis",
+      "article": "das",
+      "de": "Ergebnis",
+      "ar": "النتيجة",
+      "example": "Das Ergebnis ist positiv."
+    },
+    {
+      "id": "b1_qualitaet",
+      "article": "die",
+      "de": "Qualität",
+      "ar": "الجودة",
+      "example": "Die Qualität der Arbeit ist hoch."
+    },
+    {
+      "id": "b1_produktion",
+      "article": "die",
+      "de": "Produktion",
+      "ar": "الإنتاج",
+      "example": "Die Produktion läuft gut."
+    },
+    {
+      "id": "b1_kundenbetreuung",
+      "article": "die",
+      "de": "Kundenbetreuung",
+      "ar": "خدمة العملاء",
+      "example": "Die Kundenbetreuung ist sehr wichtig."
+    },
+    {
+      "id": "b1_marketing",
+      "article": "das",
+      "de": "Marketing",
+      "ar": "التسويق",
+      "example": "Das Marketing plant eine Kampagne."
+    },
+    {
+      "id": "b1_personalabteilung",
+      "article": "die",
+      "de": "Personalabteilung",
+      "ar": "قسم الموارد البشرية",
+      "example": "Die Personalabteilung hilft bei Fragen."
+    },
+    {
+      "id": "b1_unternehmen",
+      "article": "das",
+      "de": "Unternehmen",
+      "ar": "الشركة",
+      "example": "Das Unternehmen ist sehr groß."
+    },
+    {
+      "id": "b1_branche",
+      "article": "die",
+      "de": "Branche",
+      "ar": "المجال / القطاع",
+      "example": "Er arbeitet in der Autobranche."
+    },
+    {
+      "id": "b1_konkurrenz",
+      "article": "die",
+      "de": "Konkurrenz",
+      "ar": "المنافسة",
+      "example": "Die Konkurrenz ist stark."
+    },
+    {
+      "id": "b1_wirtschaft",
+      "article": "die",
+      "de": "Wirtschaft",
+      "ar": "الاقتصاد",
+      "example": "Die Wirtschaft wächst langsam."
+    },
+    {
+      "id": "b1_gewinn",
+      "article": "der",
+      "de": "Gewinn",
+      "ar": "الربح",
+      "example": "Der Gewinn ist gestiegen."
+    },
+    {
+      "id": "b1_umsatz",
+      "article": "der",
+      "de": "Umsatz",
+      "ar": "حجم المبيعات",
+      "example": "Der Umsatz war im März hoch."
+    },
+    {
+      "id": "b1_budget",
+      "article": "das",
+      "de": "Budget",
+      "ar": "الميزانية",
+      "example": "Das Budget ist knapp."
+    },
+    {
+      "id": "b1_auftrag",
+      "article": "der",
+      "de": "Auftrag",
+      "ar": "الطلب / المهمة التجارية",
+      "example": "Wir haben einen neuen Auftrag bekommen."
+    },
+    {
+      "id": "b1_lieferung",
+      "article": "die",
+      "de": "Lieferung",
+      "ar": "التوريد",
+      "example": "Die Lieferung kommt morgen."
+    },
+    {
+      "id": "b1_liefern",
+      "de": "liefern",
+      "ar": "يوصّل / يورّد",
+      "example": "Die Firma liefert die Ware pünktlich."
+    },
+    {
+      "id": "b1_deadline",
+      "article": "die",
+      "de": "Deadline",
+      "ar": "الموعد النهائي",
+      "example": "Die Deadline ist am Freitag."
+    },
+    {
+      "id": "b1_teilzeit",
+      "article": "die",
+      "de": "Teilzeit",
+      "ar": "الدوام الجزئي",
+      "example": "Sie arbeitet in Teilzeit."
+    },
+    {
+      "id": "b1_vollzeit",
+      "article": "die",
+      "de": "Vollzeit",
+      "ar": "الدوام الكامل",
+      "example": "Er arbeitet in Vollzeit."
+    },
+    {
+      "id": "b1_urlaubsanspruch",
+      "article": "der",
+      "de": "Urlaubsanspruch",
+      "ar": "الحق في الإجازة",
+      "example": "Mein Urlaubsanspruch sind 25 Tage."
+    },
+    {
+      "id": "b1_arbeitsvertrag",
+      "article": "der",
+      "de": "Arbeitsvertrag",
+      "ar": "عقد العمل",
+      "example": "Der Arbeitsvertrag ist unterschrieben."
+    },
+    {
+      "id": "b1_mitarbeiter",
+      "article": "der",
+      "de": "Mitarbeiter",
+      "ar": "الموظف",
+      "example": "Die Mitarbeiter treffen sich am Montag."
+    },
+    {
+      "id": "b1_mitarbeiterin",
+      "article": "die",
+      "de": "Mitarbeiterin",
+      "ar": "الموظفة",
+      "example": "Die Mitarbeiterin ist sehr kompetent."
+    },
+    {
+      "id": "b1_fuehrungskraft",
+      "article": "die",
+      "de": "Führungskraft",
+      "ar": "المدير / القيادي",
+      "example": "Eine gute Führungskraft hört zu."
+    },
+    {
+      "id": "b1_konflikt",
+      "article": "der",
+      "de": "Konflikt",
+      "ar": "الخلاف",
+      "example": "Der Konflikt wurde gelöst."
+    },
+    {
+      "id": "b1_koordinieren",
+      "de": "koordinieren",
+      "ar": "ينسّق",
+      "example": "Sie koordiniert das Team."
+    },
+    {
+      "id": "b1_umsetzen",
+      "de": "umsetzen",
+      "ar": "ينفّذ",
+      "example": "Wir setzen die Idee um."
+    },
+    {
+      "id": "b1_durchfuehren",
+      "de": "durchführen",
+      "ar": "ينفّذ / يقوم بـ",
+      "example": "Wir führen eine Umfrage durch."
+    },
+    {
+      "id": "b1_engagiert",
+      "de": "engagiert",
+      "ar": "متحمس / ملتزم",
+      "example": "Er ist sehr engagiert."
+    },
+    {
+      "id": "b1_arbeitsweise",
+      "article": "die",
+      "de": "Arbeitsweise",
+      "ar": "طريقة الشغل",
+      "example": "Meine Arbeitsweise ist genau."
+    },
+    {
+      "id": "b1_zeitplan",
+      "article": "der",
+      "de": "Zeitplan",
+      "ar": "الجدول الزمني",
+      "example": "Der Zeitplan ist sehr eng."
+    },
+    {
+      "id": "b1_bericht",
+      "article": "der",
+      "de": "Bericht",
+      "ar": "التقرير",
+      "example": "Der Bericht ist fertig."
+    },
+    {
+      "id": "b1_protokoll",
+      "article": "das",
+      "de": "Protokoll",
+      "ar": "المحضر",
+      "example": "Das Protokoll schreibt die Sekretärin."
+    },
+    {
+      "id": "b1_dokumentation",
+      "article": "die",
+      "de": "Dokumentation",
+      "ar": "التوثيق",
+      "example": "Die Dokumentation ist wichtig."
+    },
+    {
+      "id": "b1_vertretung",
+      "article": "die",
+      "de": "Vertretung",
+      "ar": "النيابة",
+      "example": "Ich übernehme die Vertretung."
+    },
+    {
+      "id": "b1_stellvertreter",
+      "article": "der",
+      "de": "Stellvertreter",
+      "ar": "النائب",
+      "example": "Mein Stellvertreter ist heute da."
+    },
+    {
+      "id": "b1_umstrukturierung",
+      "article": "die",
+      "de": "Umstrukturierung",
+      "ar": "إعادة الهيكلة",
+      "example": "Die Umstrukturierung dauert lange."
+    },
+    {
+      "id": "b1_entlassung",
+      "article": "die",
+      "de": "Entlassung",
+      "ar": "الفصل من العمل",
+      "example": "Die Entlassung war unerwartet."
+    },
+    {
+      "id": "b1_arbeitslosigkeit",
+      "article": "die",
+      "de": "Arbeitslosigkeit",
+      "ar": "البطالة",
+      "example": "Die Arbeitslosigkeit ist gesunken."
+    },
+    {
+      "id": "b1_arbeitsmarkt",
+      "article": "der",
+      "de": "Arbeitsmarkt",
+      "ar": "سوق العمل",
+      "example": "Der Arbeitsmarkt ist schwierig."
+    },
+    {
+      "id": "b1_fachkraft",
+      "article": "die",
+      "de": "Fachkraft",
+      "ar": "العامل المتخصص",
+      "example": "Fachkräfte werden gesucht."
+    },
+    {
+      "id": "b1_auszubildende",
+      "article": "der",
+      "de": "Auszubildende",
+      "ar": "المتدرب (الصنايعي)",
+      "example": "Der Auszubildende lernt viel."
+    },
+    {
+      "id": "b1_handwerk",
+      "article": "das",
+      "de": "Handwerk",
+      "ar": "الحرفة",
+      "example": "Das Handwerk braucht Geschick."
+    },
+    {
+      "id": "b1_dienstleistung",
+      "article": "die",
+      "de": "Dienstleistung",
+      "ar": "الخدمة",
+      "example": "Die Dienstleistung ist schnell."
+    },
+    {
+      "id": "b1_anforderungsprofil",
+      "article": "das",
+      "de": "Anforderungsprofil",
+      "ar": "الشروط المطلوبة",
+      "example": "Das Anforderungsprofil ist klar."
+    },
+    {
+      "id": "b1_pausenraum",
+      "article": "der",
+      "de": "Pausenraum",
+      "ar": "غرفة الاستراحة",
+      "example": "Der Pausenraum ist neu."
+    },
+    {
+      "id": "b1_beratung",
+      "article": "die",
+      "de": "Beratung",
+      "ar": "الاستشارة",
+      "example": "Die Beratung war hilfreich."
+    },
+    {
+      "id": "b1_beraten",
+      "de": "beraten",
+      "ar": "ينصح / يستشير",
+      "example": "Er berät die Kunden gut."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passiv im Präteritum (wurde + Partizip II)",
+      "explain_ar": "في الماضي بنقول wurde أو wurden + Partizip II. الـ Passiv بيركز على اللي حصل، مش على اللي عمله. مع الجمع بنستخدم wurden.",
+      "table": [
+        [
+          "الزمن",
+          "الشكل",
+          "مثال"
+        ],
+        [
+          "Präsens",
+          "wird + Partizip II",
+          "Das Projekt wird geplant."
+        ],
+        [
+          "Präteritum",
+          "wurde + Partizip II",
+          "Das Projekt wurde geplant."
+        ],
+        [
+          "Perfekt",
+          "ist ... worden",
+          "Das Projekt ist geplant worden."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Die Kunden wurden pünktlich informiert.",
+          "ar": "العملاء اتبلّغوا في معادهم."
+        },
+        {
+          "de": "Im letzten Jahr wurden viele Mitarbeiter eingestellt.",
+          "ar": "السنة اللي فاتت اتعيّن موظفين كتير."
+        }
+      ],
+      "tip_ar": "مع الجمع بنقول wurden، ومع المفرد wurde."
+    },
+    {
+      "title": "obwohl و während و statt ... zu",
+      "explain_ar": "obwohl = رغم إن، والفعل بيروح لآخر الجملة الفرعية. während + Genitiv = أثناء. statt ... zu = بدل ما، وبنستخدمها مع المصدر.",
+      "examples": [
+        {
+          "de": "Obwohl er krank war, ist er zur Arbeit gegangen.",
+          "ar": "رغم إنه كان تعبان، راح الشغل."
+        },
+        {
+          "de": "Während der Pause arbeitet das Team weiter.",
+          "ar": "أثناء الاستراحة الفريق بيكمل شغل."
+        },
+        {
+          "de": "Statt anzurufen, schreibe ich eine E-Mail.",
+          "ar": "بدل ما أكلّم، بكتب إيميل."
+        }
+      ],
+      "tip_ar": "statt ... zu بتاخد المصدر، والفاعل لازم يكون واحد في الجملتين."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag im Büro",
+    "text": "Mein Arbeitstag beginnt um acht Uhr. Zuerst lese ich die E-Mails. Am Vormittag hat das Team eine Besprechung. Obwohl das Projekt schwierig ist, arbeiten wir gern zusammen. Am Nachmittag wurde ein neuer Auftrag angenommen. Ich bin mit meiner Arbeit zufrieden.",
+    "questions": [
+      {
+        "q": "Wann beginnt der Arbeitstag?",
+        "options": [
+          "um sieben Uhr",
+          "um acht Uhr",
+          "um neun Uhr"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was hat das Team am Vormittag?",
+        "options": [
+          "eine Besprechung",
+          "eine Pause",
+          "eine Prüfung"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie ist die Person mit der Arbeit?",
+        "options": [
+          "unzufrieden",
+          "müde",
+          "zufrieden"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das Projekt ___ letzte Woche abgeschlossen.",
+      "options": [
+        "wurde",
+        "wird",
+        "war"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Kunden ___ pünktlich informiert.",
+      "options": [
+        "werden",
+        "wurden",
+        "waren"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Obwohl er krank war, ___ er zur Arbeit gegangen.",
+      "options": [
+        "hat",
+        "war",
+        "ist"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Im letzten Jahr ___ viele neue Mitarbeiter eingestellt.",
+      "options": [
+        "wurden",
+        "werden",
+        "sind"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Statt ___, habe ich eine E-Mail geschrieben.",
+      "options": [
+        "anrufen",
+        "anzurufen",
+        "angerufen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Aufgabe muss ___ werden.",
+      "options": [
+        "erledigen",
+        "erledigt wird",
+        "erledigt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Abteilung ___ im dritten Stock.",
+      "options": [
+        "befindet sich",
+        "befinden sich",
+        "befinde sich"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir ___ unsere Arbeit gut organisiert.",
+      "options": [
+        "hatten",
+        "haben",
+        "wurden"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Chef ist ___ mit dem Ergebnis.",
+      "options": [
+        "zufriedene",
+        "zufriedenem",
+        "zufrieden"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich arbeite ___ Teilzeit.",
+      "options": [
+        "auf",
+        "in",
+        "bei"
+      ],
+      "answer": 1
+    }
+  ]
+}

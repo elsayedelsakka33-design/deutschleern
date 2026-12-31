@@ -1,0 +1,541 @@
+{
+  "id": "b1_gesellschaft",
+  "level": "B1",
+  "title": "Gesellschaft und Zusammenleben",
+  "source": "original",
+  "lessons": [
+    "Nachbarschaft",
+    "Respekt und Vielfalt",
+    "Entscheidungen und Streit"
+  ],
+  "words": [
+    {
+      "id": "b1_nachbarschaft",
+      "article": "die",
+      "de": "Nachbarschaft",
+      "ar": "الجيرة",
+      "example": "Die Nachbarschaft ist sehr nett."
+    },
+    {
+      "id": "b1_gemeinschaft",
+      "article": "die",
+      "de": "Gemeinschaft",
+      "ar": "المجتمع / الجماعة",
+      "example": "Die Gemeinschaft hilft sich gegenseitig."
+    },
+    {
+      "id": "b1_zusammenleben",
+      "article": "das",
+      "de": "Zusammenleben",
+      "ar": "التعايش",
+      "example": "Das Zusammenleben funktioniert gut."
+    },
+    {
+      "id": "b1_vielfalt",
+      "article": "die",
+      "de": "Vielfalt",
+      "ar": "التنوع",
+      "example": "Die Vielfalt macht die Stadt reich."
+    },
+    {
+      "id": "b1_integration",
+      "article": "die",
+      "de": "Integration",
+      "ar": "الاندماج",
+      "example": "Integration braucht Zeit."
+    },
+    {
+      "id": "b1_toleranz",
+      "article": "die",
+      "de": "Toleranz",
+      "ar": "التسامح",
+      "example": "Toleranz ist sehr wichtig."
+    },
+    {
+      "id": "b1_respekt",
+      "article": "der",
+      "de": "Respekt",
+      "ar": "الاحترام",
+      "example": "Respekt ist die Basis."
+    },
+    {
+      "id": "b1_vorurteil",
+      "article": "das",
+      "de": "Vorurteil",
+      "ar": "الحكم المسبق",
+      "example": "Vorurteile sind oft falsch."
+    },
+    {
+      "id": "b1_minderheit",
+      "article": "die",
+      "de": "Minderheit",
+      "ar": "الأقلية",
+      "example": "Die Minderheit hat eigene Feste."
+    },
+    {
+      "id": "b1_gleichberechtigung",
+      "article": "die",
+      "de": "Gleichberechtigung",
+      "ar": "المساواة",
+      "example": "Gleichberechtigung ist ein Ziel."
+    },
+    {
+      "id": "b1_familienleben",
+      "article": "das",
+      "de": "Familienleben",
+      "ar": "الحياة الأسرية",
+      "example": "Das Familienleben ist hektisch."
+    },
+    {
+      "id": "b1_jugend",
+      "article": "die",
+      "de": "Jugend",
+      "ar": "الشباب",
+      "example": "Die Jugend ist sehr aktiv."
+    },
+    {
+      "id": "b1_senioren",
+      "article": "die",
+      "de": "Senioren",
+      "ar": "كبار السن",
+      "example": "Die Senioren treffen sich am Dienstag."
+    },
+    {
+      "id": "b1_ehrenamt",
+      "article": "das",
+      "de": "Ehrenamt",
+      "ar": "العمل التطوعي",
+      "example": "Er engagiert sich im Ehrenamt."
+    },
+    {
+      "id": "b1_freiwillig",
+      "de": "freiwillig",
+      "ar": "تطوعي / بمحض الإرادة",
+      "example": "Sie arbeitet freiwillig im Heim."
+    },
+    {
+      "id": "b1_hilfsbereitschaft",
+      "article": "die",
+      "de": "Hilfsbereitschaft",
+      "ar": "الاستعداد للمساعدة",
+      "example": "Ihre Hilfsbereitschaft ist groß."
+    },
+    {
+      "id": "b1_ruecksicht",
+      "article": "die",
+      "de": "Rücksicht",
+      "ar": "المراعاة",
+      "example": "Man sollte Rücksicht nehmen."
+    },
+    {
+      "id": "b1_laermbelaestigung",
+      "article": "die",
+      "de": "Lärmbelästigung",
+      "ar": "إزعاج الضوضاء",
+      "example": "Die Lärmbelästigung ist ein Problem."
+    },
+    {
+      "id": "b1_ruhezeit",
+      "article": "die",
+      "de": "Ruhezeit",
+      "ar": "وقت الهدوء",
+      "example": "Die Ruhezeit beginnt um zehn."
+    },
+    {
+      "id": "b1_mitbestimmung",
+      "article": "die",
+      "de": "Mitbestimmung",
+      "ar": "المشاركة في القرار",
+      "example": "Mitbestimmung ist wichtig."
+    },
+    {
+      "id": "b1_demokratie",
+      "article": "die",
+      "de": "Demokratie",
+      "ar": "الديمقراطية",
+      "example": "Demokratie braucht Beteiligung."
+    },
+    {
+      "id": "b1_buerger",
+      "article": "der",
+      "de": "Bürger",
+      "ar": "المواطن",
+      "example": "Jeder Bürger hat Rechte."
+    },
+    {
+      "id": "b1_buergerin",
+      "article": "die",
+      "de": "Bürgerin",
+      "ar": "المواطنة",
+      "example": "Die Bürgerin wählt am Sonntag."
+    },
+    {
+      "id": "b1_wahl",
+      "article": "die",
+      "de": "Wahl",
+      "ar": "الانتخابات",
+      "example": "Die Wahl findet im Herbst statt."
+    },
+    {
+      "id": "b1_waehlen",
+      "de": "wählen",
+      "ar": "ينتخب",
+      "example": "Ich wähle den Kandidaten."
+    },
+    {
+      "id": "b1_recht",
+      "article": "das",
+      "de": "Recht",
+      "ar": "الحق",
+      "example": "Das Recht auf Bildung ist wichtig."
+    },
+    {
+      "id": "b1_religion",
+      "article": "die",
+      "de": "Religion",
+      "ar": "الدين",
+      "example": "Religion ist für viele wichtig."
+    },
+    {
+      "id": "b1_glaube",
+      "article": "der",
+      "de": "Glaube",
+      "ar": "الإيمان",
+      "example": "Der Glaube gibt Kraft."
+    },
+    {
+      "id": "b1_heimat",
+      "article": "die",
+      "de": "Heimat",
+      "ar": "الوطن",
+      "example": "Meine Heimat vermisse ich sehr."
+    },
+    {
+      "id": "b1_herkunft",
+      "article": "die",
+      "de": "Herkunft",
+      "ar": "الأصل",
+      "example": "Seine Herkunft ist Ägypten."
+    },
+    {
+      "id": "b1_einwanderung",
+      "article": "die",
+      "de": "Einwanderung",
+      "ar": "الهجرة (الدخول للبلد)",
+      "example": "Die Einwanderung hat zugenommen."
+    },
+    {
+      "id": "b1_bevoelkerung",
+      "article": "die",
+      "de": "Bevölkerung",
+      "ar": "السكان",
+      "example": "Die Bevölkerung wächst."
+    },
+    {
+      "id": "b1_einwohner",
+      "article": "der",
+      "de": "Einwohner",
+      "ar": "الساكن (المدينة)",
+      "example": "Die Stadt hat 100.000 Einwohner."
+    },
+    {
+      "id": "b1_mehrheit",
+      "article": "die",
+      "de": "Mehrheit",
+      "ar": "الأغلبية",
+      "example": "Die Mehrheit war dafür."
+    },
+    {
+      "id": "b1_streit",
+      "article": "der",
+      "de": "Streit",
+      "ar": "الخناقة",
+      "example": "Es gab einen Streit im Haus."
+    },
+    {
+      "id": "b1_sich_einigen",
+      "de": "sich einigen",
+      "ar": "يتفق",
+      "example": "Wir haben uns geeinigt."
+    },
+    {
+      "id": "b1_kompromiss",
+      "article": "der",
+      "de": "Kompromiss",
+      "ar": "الحل الوسط",
+      "example": "Wir haben einen Kompromiss gefunden."
+    },
+    {
+      "id": "b1_verstaendnis",
+      "article": "das",
+      "de": "Verständnis",
+      "ar": "التفهم",
+      "example": "Ich habe Verständnis für dich."
+    },
+    {
+      "id": "b1_sich_kuemmern",
+      "de": "sich kümmern",
+      "ar": "يهتم بـ / يعتني بـ",
+      "example": "Er kümmert sich um die Kinder."
+    },
+    {
+      "id": "b1_sich_beschweren",
+      "de": "sich beschweren",
+      "ar": "يشتكي",
+      "example": "Die Gäste haben sich beschwert."
+    },
+    {
+      "id": "b1_sich_erinnern",
+      "de": "sich erinnern",
+      "ar": "يتذكر",
+      "example": "Ich erinnere mich an den Tag."
+    },
+    {
+      "id": "b1_viertel",
+      "article": "das",
+      "de": "Viertel",
+      "ar": "الحي",
+      "example": "Unser Viertel ist ruhig."
+    },
+    {
+      "id": "b1_hilfe",
+      "article": "die",
+      "de": "Hilfe",
+      "ar": "المساعدة",
+      "example": "Danke für deine Hilfe."
+    },
+    {
+      "id": "b1_kultur",
+      "article": "die",
+      "de": "Kultur",
+      "ar": "الثقافة",
+      "example": "Die Kultur ist sehr reich."
+    },
+    {
+      "id": "b1_solidaritaet",
+      "article": "die",
+      "de": "Solidarität",
+      "ar": "التضامن",
+      "example": "Solidarität ist in Krisen wichtig."
+    },
+    {
+      "id": "b1_gerechtigkeit",
+      "article": "die",
+      "de": "Gerechtigkeit",
+      "ar": "العدالة",
+      "example": "Gerechtigkeit ist ein großes Thema."
+    },
+    {
+      "id": "b1_ungerechtigkeit",
+      "article": "die",
+      "de": "Ungerechtigkeit",
+      "ar": "الظلم",
+      "example": "Ungerechtigkeit macht uns wütend."
+    },
+    {
+      "id": "b1_diskriminierung",
+      "article": "die",
+      "de": "Diskriminierung",
+      "ar": "التمييز",
+      "example": "Diskriminierung ist verboten."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Indirekte Fragen (ich weiß nicht، wo ...)",
+      "explain_ar": "السؤال اللي بيتسأل بطريقة غير مباشرة بيبقى جملة فرعية، والفعل بيروح لآخرها. السؤال بـ wo / wann / wer بيكمّل بنفس الكلمة، ولو السؤال بـ ja/nein بنستخدم ob.",
+      "table": [
+        [
+          "السؤال المباشر",
+          "السؤال غير المباشر",
+          "الترجمة"
+        ],
+        [
+          "Wo wohnt er?",
+          "Ich weiß nicht, wo er wohnt.",
+          "مش عارف هو ساكن فين."
+        ],
+        [
+          "Wann kommt sie?",
+          "Kannst du mir sagen, wann sie kommt?",
+          "ممكن تقولي هي جاية إمتى؟"
+        ],
+        [
+          "Hast du Zeit?",
+          "Ich frage mich, ob du Zeit hast.",
+          "بسأل نفسي لو عندك وقت."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Weißt du, wer das gemacht hat?",
+          "ar": "تعرف مين عمل ده؟"
+        }
+      ],
+      "tip_ar": "في السؤال غير المباشر الفعل بيروح لآخر الجملة، وبتستخدم ob لو السؤال عن نعم أو لا."
+    },
+    {
+      "title": "أفعال انعكاسية مع حروف جر (sich kümmern um، sich erinnern an)",
+      "explain_ar": "بعض الأفعال الانعكاسية بتاخد حرف جر معين: sich kümmern um، sich erinnern an، sich beschweren über، sich einigen auf. الحرف لازم يتحفظ مع الفعل.",
+      "table": [
+        [
+          "الفعل",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "sich kümmern",
+          "um",
+          "Er kümmert sich um die Kinder."
+        ],
+        [
+          "sich erinnern",
+          "an",
+          "Ich erinnere mich an den Tag."
+        ],
+        [
+          "sich beschweren",
+          "über",
+          "Die Gäste haben sich über den Lärm beschwert."
+        ],
+        [
+          "sich einigen",
+          "auf",
+          "Wir haben uns auf einen Termin geeinigt."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Sie hat sich um alles gekümmert.",
+          "ar": "هي اهتمت بكل حاجة."
+        }
+      ],
+      "tip_ar": "احفظ الفعل مع حرف الجر، والجملة بتتبعها."
+    }
+  ],
+  "reading": {
+    "title": "Unser Viertel",
+    "text": "In unserem Viertel leben viele Familien aus verschiedenen Ländern. Der Nachbar kümmert sich um die Blumen im Hof. Manchmal gibt es Streit wegen des Lärms, aber wir haben einen Kompromiss gefunden. Ich weiß nicht, warum die Diskussion so lange dauerte, aber am Ende waren alle zufrieden.",
+    "questions": [
+      {
+        "q": "Woher kommen die Familien?",
+        "options": [
+          "aus verschiedenen Ländern",
+          "aus demselben Land",
+          "aus Berlin"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Worum kümmert sich der Nachbar?",
+        "options": [
+          "um die Kinder",
+          "um die Blumen",
+          "um den Lärm"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was haben sie gefunden?",
+        "options": [
+          "einen Streit",
+          "eine neue Wohnung",
+          "einen Kompromiss"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich weiß nicht, ___ er wohnt.",
+      "options": [
+        "wo",
+        "wer",
+        "wann"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Kannst du mir sagen, ___ der Zug kommt?",
+      "options": [
+        "wie",
+        "wann",
+        "wo"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich frage mich, ___ du Zeit hast.",
+      "options": [
+        "wenn",
+        "dass",
+        "ob"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er kümmert sich ___ seine Eltern.",
+      "options": [
+        "um",
+        "für",
+        "über"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich erinnere mich ___ unseren ersten Urlaub.",
+      "options": [
+        "auf",
+        "an",
+        "über"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Nachbarn haben sich ___ den Lärm beschwert.",
+      "options": [
+        "mit",
+        "für",
+        "über"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Gruppe hat sich auf einen Kompromiss ___.",
+      "options": [
+        "geeinigt",
+        "einigen",
+        "eingeigt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich habe kein Verständnis ___ seine Entscheidung.",
+      "options": [
+        "auf",
+        "für",
+        "zu"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir sollten mehr ___ aufeinander nehmen.",
+      "options": [
+        "rücksichtsvoll",
+        "Rücksichten",
+        "Rücksicht"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Gesellschaft ist durch viele Kulturen ___.",
+      "options": [
+        "bereichern",
+        "bereichert",
+        "bereichert wird"
+      ],
+      "answer": 1
+    }
+  ]
+}

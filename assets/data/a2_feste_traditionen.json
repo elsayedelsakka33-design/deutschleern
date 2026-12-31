@@ -1,0 +1,542 @@
+{
+  "id": "a2_feste_traditionen",
+  "level": "A2",
+  "title": "Feste und Traditionen",
+  "source": "original",
+  "lessons": [
+    "Feste feiern",
+    "Geschenke und Einladungen",
+    "Datum und Uhrzeit"
+  ],
+  "words": [
+    {
+      "id": "a2_fest",
+      "article": "das",
+      "de": "Fest",
+      "ar": "الحفلة / العيد",
+      "example": "Das Fest beginnt um acht Uhr."
+    },
+    {
+      "id": "a2_tradition",
+      "article": "die",
+      "de": "Tradition",
+      "ar": "التقليد",
+      "example": "Das ist eine alte Tradition."
+    },
+    {
+      "id": "a2_feiern",
+      "de": "feiern",
+      "ar": "يحتفل",
+      "example": "Wir feiern am Wochenende."
+    },
+    {
+      "id": "a2_feier",
+      "article": "die",
+      "de": "Feier",
+      "ar": "الاحتفال",
+      "example": "Die Feier war sehr schön."
+    },
+    {
+      "id": "a2_geschenk",
+      "article": "das",
+      "de": "Geschenk",
+      "ar": "الهدية",
+      "example": "Ich habe ein Geschenk gekauft."
+    },
+    {
+      "id": "a2_schenken",
+      "de": "schenken",
+      "ar": "يهدي",
+      "example": "Ich schenke ihr Blumen."
+    },
+    {
+      "id": "a2_einladung",
+      "article": "die",
+      "de": "Einladung",
+      "ar": "الدعوة",
+      "example": "Ich habe eine Einladung bekommen."
+    },
+    {
+      "id": "a2_gast",
+      "article": "der",
+      "de": "Gast",
+      "ar": "الضيف",
+      "example": "Wir haben heute viele Gäste."
+    },
+    {
+      "id": "a2_gluckwunsch",
+      "article": "der",
+      "de": "Glückwunsch",
+      "ar": "التهنئة",
+      "example": "Herzlichen Glückwunsch zur Hochzeit!"
+    },
+    {
+      "id": "a2_ueberraschung",
+      "article": "die",
+      "de": "Überraschung",
+      "ar": "المفاجأة",
+      "example": "Das Essen war eine Überraschung."
+    },
+    {
+      "id": "a2_ueberraschen",
+      "de": "überraschen",
+      "ar": "يفاجئ",
+      "example": "Sie überrascht ihren Mann."
+    },
+    {
+      "id": "a2_kerze",
+      "article": "die",
+      "de": "Kerze",
+      "ar": "الشمعة",
+      "example": "Auf dem Kuchen brennen zwanzig Kerzen."
+    },
+    {
+      "id": "a2_torte",
+      "article": "die",
+      "de": "Torte",
+      "ar": "التورتة",
+      "example": "Die Torte ist mit Schokolade."
+    },
+    {
+      "id": "a2_strauss",
+      "article": "der",
+      "de": "Strauß",
+      "ar": "باقة الورد",
+      "example": "Er bringt einen Strauß roter Rosen."
+    },
+    {
+      "id": "a2_lied",
+      "article": "das",
+      "de": "Lied",
+      "ar": "الأغنية",
+      "example": "Wir singen ein Lied."
+    },
+    {
+      "id": "a2_feiertag",
+      "article": "der",
+      "de": "Feiertag",
+      "ar": "العطلة الرسمية",
+      "example": "Der erste Mai ist ein Feiertag."
+    },
+    {
+      "id": "a2_weihnachten",
+      "article": "das",
+      "de": "Weihnachten",
+      "ar": "عيد الكريسماس",
+      "example": "Zu Weihnachten essen wir Gans."
+    },
+    {
+      "id": "a2_weihnachtsbaum",
+      "article": "der",
+      "de": "Weihnachtsbaum",
+      "ar": "شجرة الكريسماس",
+      "example": "Der Weihnachtsbaum ist sehr groß."
+    },
+    {
+      "id": "a2_neujahr",
+      "article": "das",
+      "de": "Neujahr",
+      "ar": "رأس السنة",
+      "example": "Zu Neujahr gibt es ein Feuerwerk."
+    },
+    {
+      "id": "a2_ramadan",
+      "article": "der",
+      "de": "Ramadan",
+      "ar": "رمضان",
+      "example": "Im Ramadan fasten wir tagsüber."
+    },
+    {
+      "id": "a2_zuckerfest",
+      "article": "das",
+      "de": "Zuckerfest",
+      "ar": "عيد الفطر",
+      "example": "Das Zuckerfest dauert drei Tage."
+    },
+    {
+      "id": "a2_opferfest",
+      "article": "das",
+      "de": "Opferfest",
+      "ar": "عيد الأضحى",
+      "example": "Zum Opferfest besuchen wir Verwandte."
+    },
+    {
+      "id": "a2_brauch",
+      "article": "der",
+      "de": "Brauch",
+      "ar": "العادة / التقليد",
+      "example": "Das ist ein alter Brauch in unserem Dorf."
+    },
+    {
+      "id": "a2_verwandte",
+      "article": "die",
+      "de": "Verwandten",
+      "ar": "الأقارب",
+      "example": "Ich besuche meine Verwandten."
+    },
+    {
+      "id": "a2_essen_gemeinsam",
+      "de": "gemeinsam",
+      "ar": "مع بعض",
+      "example": "Wir essen gemeinsam am Tisch."
+    },
+    {
+      "id": "a2_vorbereiten",
+      "de": "vorbereiten",
+      "ar": "يجهّز",
+      "example": "Ich bereite das Essen für die Feier vor."
+    },
+    {
+      "id": "a2_dekorieren",
+      "de": "dekorieren",
+      "ar": "يزيّن",
+      "example": "Wir dekorieren das Wohnzimmer."
+    },
+    {
+      "id": "a2_bringen",
+      "de": "mitbringen",
+      "ar": "يجيب معاه",
+      "example": "Bringst du etwas zu trinken mit?"
+    },
+    {
+      "id": "a2_datum",
+      "article": "das",
+      "de": "Datum",
+      "ar": "التاريخ",
+      "example": "Welches Datum ist heute?"
+    },
+    {
+      "id": "a2_mitternacht",
+      "article": "die",
+      "de": "Mitternacht",
+      "ar": "منتصف الليل",
+      "example": "Um Mitternacht wünschen wir uns frohes Neues Jahr."
+    },
+    {
+      "id": "a2_festlich",
+      "de": "festlich",
+      "ar": "احتفالي",
+      "example": "Wir tragen festliche Kleidung."
+    },
+    {
+      "id": "a2_feuerwerk",
+      "article": "das",
+      "de": "Feuerwerk",
+      "ar": "الألعاب النارية",
+      "example": "Am Abend gibt es ein großes Feuerwerk."
+    },
+    {
+      "id": "a2_geschenkpapier",
+      "article": "das",
+      "de": "Geschenkpapier",
+      "ar": "ورق التغليف",
+      "example": "Das Geschenkpapier ist rot."
+    },
+    {
+      "id": "a2_ballon",
+      "article": "der",
+      "de": "Ballon",
+      "ar": "البالون",
+      "example": "Die Kinder haben bunte Ballons."
+    },
+    {
+      "id": "a2_gans",
+      "article": "die",
+      "de": "Gans",
+      "ar": "الوزة",
+      "example": "Zu Weihnachten essen wir eine Gans."
+    },
+    {
+      "id": "a2_plaetzchen",
+      "article": "die",
+      "de": "Plätzchen",
+      "ar": "البسكويت المزين",
+      "example": "Wir backen Plätzchen für die Kinder."
+    },
+    {
+      "id": "a2_gastgeber",
+      "article": "der",
+      "de": "Gastgeber",
+      "ar": "المضيف",
+      "example": "Der Gastgeber begrüßt die Gäste."
+    },
+    {
+      "id": "a2_verlobung",
+      "article": "die",
+      "de": "Verlobung",
+      "ar": "الخطوبة",
+      "example": "Die Verlobung ist im Frühling."
+    },
+    {
+      "id": "a2_taufe",
+      "article": "die",
+      "de": "Taufe",
+      "ar": "المعمودية",
+      "example": "Die Taufe unseres Sohnes war schön."
+    },
+    {
+      "id": "a2_jubilaeum",
+      "article": "das",
+      "de": "Jubiläum",
+      "ar": "الذكرى السنوية",
+      "example": "Zum Jubiläum kommen alle Verwandten."
+    },
+    {
+      "id": "a2_ostern",
+      "article": "das",
+      "de": "Ostern",
+      "ar": "عيد الفصح",
+      "example": "Zu Ostern suchen die Kinder Eier."
+    },
+    {
+      "id": "a2_silvester",
+      "article": "das",
+      "de": "Silvester",
+      "ar": "ليلة رأس السنة",
+      "example": "Silvester feiern wir mit Freunden."
+    },
+    {
+      "id": "a2_girlande",
+      "article": "die",
+      "de": "Girlande",
+      "ar": "الزينة (شرايط)",
+      "example": "Wir hängen eine Girlande auf."
+    },
+    {
+      "id": "a2_rose",
+      "article": "die",
+      "de": "Rose",
+      "ar": "الوردة",
+      "example": "Er schenkt ihr eine rote Rose."
+    },
+    {
+      "id": "a2_eier",
+      "article": "die",
+      "de": "Eier",
+      "ar": "البيض الملون",
+      "example": "Die Kinder malen die Eier bunt."
+    },
+    {
+      "id": "a2_glueck",
+      "article": "das",
+      "de": "Glück",
+      "ar": "الحظ / السعادة",
+      "example": "Viel Glück bei der Prüfung!"
+    },
+    {
+      "id": "a2_fastenbrechen",
+      "article": "das",
+      "de": "Fastenbrechen",
+      "ar": "الإفطار",
+      "example": "Das Fastenbrechen ist am Abend."
+    },
+    {
+      "id": "a2_lebkuchen",
+      "article": "der",
+      "de": "Lebkuchen",
+      "ar": "الكعك بالعسل",
+      "example": "Im Winter esse ich gern Lebkuchen."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Präpositionen mit Dativ bei Festen (zu، bei، nach، von، mit)",
+      "explain_ar": "بعد الحروف دي لازم نستخدم الـ Dativ. الـ Artikel بيتغير: der/das → dem، die → der، und die (جمع) → den + ن في آخر الاسم الجمع.",
+      "table": [
+        [
+          "حرف الجر",
+          "معناه",
+          "مثال"
+        ],
+        [
+          "zu",
+          "على / في (مناسبة)",
+          "Ich komme zu deiner Party."
+        ],
+        [
+          "bei",
+          "عند / في مكان",
+          "Wir feiern bei meiner Tante."
+        ],
+        [
+          "nach",
+          "بعد",
+          "Nach dem Essen tanzen wir."
+        ],
+        [
+          "von",
+          "من (شخص)",
+          "Das Geschenk ist von meiner Mutter."
+        ],
+        [
+          "mit",
+          "مع",
+          "Ich feiere mit meiner Familie."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wir gehen zu einer Hochzeit.",
+          "ar": "إحنا رايحين لفرح."
+        },
+        {
+          "de": "Nach dem Essen singen wir ein Lied.",
+          "ar": "بعد الأكل بنغني أغنية."
+        },
+        {
+          "de": "Das Geschenk ist von meinem Bruder.",
+          "ar": "الهدية دي من أخويا."
+        }
+      ],
+      "tip_ar": "افتكر: الـ Dativ بيحول der/das لـ dem، و die لـ der، والجمع لـ den + ن."
+    },
+    {
+      "title": "Datum und Uhrzeit (am، im، um)",
+      "explain_ar": "بنقول am مع اليوم والتاريخ (am Montag، am 24. Dezember)، و im مع الشهر والفصل والسنة (im Juni، im Sommer)، و um مع الساعة (um acht Uhr). والأرقام الترتيبية بتاخد -t أو -ten (der 1. = der erste).",
+      "examples": [
+        {
+          "de": "Die Party ist am Samstag.",
+          "ar": "الحفلة يوم السبت."
+        },
+        {
+          "de": "Mein Geburtstag ist im Mai.",
+          "ar": "عيد ميلادي في مايو."
+        },
+        {
+          "de": "Das Fest beginnt um acht Uhr.",
+          "ar": "الحفلة بتبدأ الساعة ٨."
+        },
+        {
+          "de": "Am 24. Dezember feiern wir Weihnachten.",
+          "ar": "يوم ٢٤ ديسمبر بنحتفل بالكريسماس."
+        }
+      ],
+      "tip_ar": "am للأيام والتواريخ، im للشهور والفصول، um للساعة."
+    }
+  ],
+  "reading": {
+    "title": "Das Zuckerfest bei uns",
+    "text": "Das Zuckerfest ist unser wichtigstes Fest nach dem Ramadan. Am Morgen gehen wir mit der Familie in die Moschee. Danach besuchen wir die Verwandten und bringen ihnen Geschenke mit. Meine Mutter bereitet einen großen Kuchen vor. Am Abend essen wir gemeinsam mit den Nachbarn. Die Kinder bekommen Geld als Geschenk und sind sehr glücklich.",
+    "questions": [
+      {
+        "q": "Wann gehen sie in die Moschee?",
+        "options": [
+          "am Abend",
+          "am Morgen",
+          "am Nachmittag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was macht die Mutter?",
+        "options": [
+          "Sie kauft Geschenke.",
+          "Sie bereitet einen Kuchen vor.",
+          "Sie singt ein Lied."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Mit wem essen sie am Abend?",
+        "options": [
+          "mit den Nachbarn",
+          "mit den Kollegen",
+          "allein"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich komme ___ deiner Party.",
+      "options": [
+        "zu",
+        "bei",
+        "nach"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir feiern ___ meiner Tante.",
+      "options": [
+        "zu",
+        "bei",
+        "von"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Geschenk ist ___ meinem Bruder.",
+      "options": [
+        "mit",
+        "nach",
+        "von"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nach ___ Essen tanzen wir.",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Party ist ___ Samstag.",
+      "options": [
+        "im",
+        "am",
+        "um"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Mein Geburtstag ist ___ Mai.",
+      "options": [
+        "am",
+        "um",
+        "im"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Fest beginnt ___ acht Uhr.",
+      "options": [
+        "um",
+        "am",
+        "im"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ meinen Freunden ein Geschenk.",
+      "options": [
+        "schenkst",
+        "schenke",
+        "schenken"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir ___ den Kuchen gemeinsam.",
+      "options": [
+        "ißt",
+        "isst",
+        "essen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Gäste kommen ___.",
+      "options": [
+        "pünktlichen",
+        "pünktlich",
+        "pünktliche"
+      ],
+      "answer": 1
+    }
+  ]
+}

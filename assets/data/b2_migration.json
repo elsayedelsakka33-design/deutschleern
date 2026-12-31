@@ -1,0 +1,577 @@
+{
+  "id": "b2_migration",
+  "level": "B2",
+  "title": "Migration und Integration",
+  "source": "original",
+  "lessons": [
+    "Ankommen und Sprache",
+    "Arbeit und Anerkennung",
+    "Zusammenleben"
+  ],
+  "words": [
+    {
+      "id": "b2_migration",
+      "article": "die",
+      "de": "Migration",
+      "ar": "الهجرة",
+      "example": "Die Migration hat viele Gründe."
+    },
+    {
+      "id": "b2_migrant",
+      "article": "der",
+      "de": "Migrant",
+      "ar": "المهاجر",
+      "example": "Der Migrant arbeitet seit zwei Jahren hier."
+    },
+    {
+      "id": "b2_herkunftsland",
+      "article": "das",
+      "de": "Herkunftsland",
+      "ar": "بلد الأصل",
+      "example": "Das Herkunftsland liegt in Asien."
+    },
+    {
+      "id": "b2_zielland",
+      "article": "das",
+      "de": "Zielland",
+      "ar": "بلد الوصول",
+      "example": "Das Zielland bietet viele Chancen."
+    },
+    {
+      "id": "b2_fluechtling",
+      "article": "der",
+      "de": "Flüchtling",
+      "ar": "اللاجئ",
+      "example": "Der Flüchtling sucht Schutz."
+    },
+    {
+      "id": "b2_flucht",
+      "article": "die",
+      "de": "Flucht",
+      "ar": "الهروب / اللجوء",
+      "example": "Die Flucht war sehr gefährlich."
+    },
+    {
+      "id": "b2_asyl",
+      "article": "das",
+      "de": "Asyl",
+      "ar": "اللجوء",
+      "example": "Das Asyl wird geprüft."
+    },
+    {
+      "id": "b2_asylantrag",
+      "article": "der",
+      "de": "Asylantrag",
+      "ar": "طلب اللجوء",
+      "example": "Der Asylantrag wurde abgelehnt."
+    },
+    {
+      "id": "b2_sprachniveau",
+      "article": "das",
+      "de": "Sprachniveau",
+      "ar": "المستوى اللغوي",
+      "example": "Das Sprachniveau B2 ist für viele Jobs wichtig."
+    },
+    {
+      "id": "b2_rassismus",
+      "article": "der",
+      "de": "Rassismus",
+      "ar": "العنصرية",
+      "example": "Rassismus hat keinen Platz in der Gesellschaft."
+    },
+    {
+      "id": "b2_ausgrenzung",
+      "article": "die",
+      "de": "Ausgrenzung",
+      "ar": "الإقصاء",
+      "example": "Die Ausgrenzung verletzt viele Menschen."
+    },
+    {
+      "id": "b2_chancengleichheit",
+      "article": "die",
+      "de": "Chancengleichheit",
+      "ar": "تكافؤ الفرص",
+      "example": "Chancengleichheit ist ein Grundsatz."
+    },
+    {
+      "id": "b2_arbeitserlaubnis",
+      "article": "die",
+      "de": "Arbeitserlaubnis",
+      "ar": "تصريح العمل",
+      "example": "Die Arbeitserlaubnis ist nötig."
+    },
+    {
+      "id": "b2_berufsanerkennung",
+      "article": "die",
+      "de": "Berufsanerkennung",
+      "ar": "الاعتراف بالمهنة",
+      "example": "Die Berufsanerkennung ist kompliziert."
+    },
+    {
+      "id": "b2_integrationskurs",
+      "article": "das",
+      "de": "Integrationskurs",
+      "ar": "دورة الاندماج",
+      "example": "Der Integrationskurs umfasst Sprache und Landeskunde."
+    },
+    {
+      "id": "b2_landeskunde",
+      "article": "die",
+      "de": "Landeskunde",
+      "ar": "الثقافة العامة عن البلد",
+      "example": "Landeskunde gehört zum Integrationskurs."
+    },
+    {
+      "id": "b2_dolmetscher",
+      "article": "der",
+      "de": "Dolmetscher",
+      "ar": "المترجم الشفهي",
+      "example": "Der Dolmetscher hilft bei dem Gespräch."
+    },
+    {
+      "id": "b2_dolmetscherin",
+      "article": "die",
+      "de": "Dolmetscherin",
+      "ar": "المترجمة الشفهية",
+      "example": "Die Dolmetscherin übersetzte alles genau."
+    },
+    {
+      "id": "b2_uebersetzung",
+      "article": "die",
+      "de": "Übersetzung",
+      "ar": "الترجمة",
+      "example": "Die Übersetzung ist fehlerfrei."
+    },
+    {
+      "id": "b2_dialekt",
+      "article": "der",
+      "de": "Dialekt",
+      "ar": "اللهجة",
+      "example": "Der Dialekt ist im Süden sehr verbreitet."
+    },
+    {
+      "id": "b2_mehrsprachigkeit",
+      "article": "die",
+      "de": "Mehrsprachigkeit",
+      "ar": "تعدد اللغات",
+      "example": "Mehrsprachigkeit ist ein großer Vorteil."
+    },
+    {
+      "id": "b2_identitaet",
+      "article": "die",
+      "de": "Identität",
+      "ar": "الهوية",
+      "example": "Die Identität ist vielschichtig."
+    },
+    {
+      "id": "b2_zugehoerigkeit",
+      "article": "die",
+      "de": "Zugehörigkeit",
+      "ar": "الانتماء",
+      "example": "Das Gefühl der Zugehörigkeit ist wichtig."
+    },
+    {
+      "id": "b2_wurzeln",
+      "article": "die",
+      "de": "Wurzeln",
+      "ar": "الجذور",
+      "example": "Ihre Wurzeln liegen in Syrien."
+    },
+    {
+      "id": "b2_hilfsorganisation",
+      "article": "die",
+      "de": "Hilfsorganisation",
+      "ar": "منظمة الإغاثة",
+      "example": "Die Hilfsorganisation bietet Beratung an."
+    },
+    {
+      "id": "b2_begegnung",
+      "article": "die",
+      "de": "Begegnung",
+      "ar": "اللقاء",
+      "example": "Die Begegnung war sehr herzlich."
+    },
+    {
+      "id": "b2_anpassung",
+      "article": "die",
+      "de": "Anpassung",
+      "ar": "التكيّف",
+      "example": "Die Anpassung an das Leben hier dauert."
+    },
+    {
+      "id": "b2_aufenthalt",
+      "article": "der",
+      "de": "Aufenthalt",
+      "ar": "الإقامة",
+      "example": "Der Aufenthalt im Ausland war lehrreich."
+    },
+    {
+      "id": "b2_sich_einleben",
+      "de": "sich einleben",
+      "ar": "يتأقلم / يعتاد",
+      "example": "Er lebt sich langsam ein."
+    },
+    {
+      "id": "b2_auswandern",
+      "de": "auswandern",
+      "ar": "يهاجر",
+      "example": "Viele wandern aus wirtschaftlichen Gründen aus."
+    },
+    {
+      "id": "b2_einwandern",
+      "de": "einwandern",
+      "ar": "يهاجر إلى بلد",
+      "example": "Sie sind vor zehn Jahren eingewandert."
+    },
+    {
+      "id": "b2_sich_verstaendigen",
+      "de": "sich verständigen",
+      "ar": "يتفاهم",
+      "example": "Wir verständigen uns mit Händen und Füßen."
+    },
+    {
+      "id": "b2_ausgrenzen",
+      "de": "ausgrenzen",
+      "ar": "يُقصي",
+      "example": "Niemand sollte ausgegrenzt werden."
+    },
+    {
+      "id": "b2_unterstuetzen",
+      "de": "unterstützen",
+      "ar": "يدعم",
+      "example": "Die Stadt unterstützt Neuankömmlinge."
+    },
+    {
+      "id": "b2_staatsangehoerigkeit",
+      "article": "die",
+      "de": "Staatsangehörigkeit",
+      "ar": "الجنسية",
+      "example": "Die Staatsangehörigkeit wird nach Jahren beantragt."
+    },
+    {
+      "id": "b2_pass",
+      "article": "der",
+      "de": "Pass",
+      "ar": "جواز السفر",
+      "example": "Der Pass ist noch zwei Jahre gültig."
+    },
+    {
+      "id": "b2_einbuergerung",
+      "article": "die",
+      "de": "Einbürgerung",
+      "ar": "التجنيس",
+      "example": "Die Einbürgerung dauert oft mehrere Jahre."
+    },
+    {
+      "id": "b2_bescheid",
+      "article": "der",
+      "de": "Bescheid",
+      "ar": "القرار الرسمي",
+      "example": "Der Bescheid kam mit der Post."
+    },
+    {
+      "id": "b2_neuankoemmling",
+      "article": "der",
+      "de": "Neuankömmling",
+      "ar": "الوافد الجديد",
+      "example": "Der Neuankömmling bekam Hilfe."
+    },
+    {
+      "id": "b2_willkommenskultur",
+      "article": "die",
+      "de": "Willkommenskultur",
+      "ar": "ثقافة الترحيب",
+      "example": "Die Willkommenskultur wächst in der Stadt."
+    },
+    {
+      "id": "b2_ehrenamtsprojekt",
+      "article": "das",
+      "de": "Ehrenamtsprojekt",
+      "ar": "مشروع تطوعي",
+      "example": "Das Ehrenamtsprojekt hilft Kindern."
+    },
+    {
+      "id": "b2_diaspora",
+      "article": "die",
+      "de": "Diaspora",
+      "ar": "الجالية في الخارج",
+      "example": "Die Diaspora hält den Kontakt zur Heimat."
+    },
+    {
+      "id": "b2_teilnahme",
+      "article": "die",
+      "de": "Teilnahme",
+      "ar": "المشاركة",
+      "example": "Die Teilnahme am Kurs ist kostenlos."
+    },
+    {
+      "id": "b2_eingliederung",
+      "article": "die",
+      "de": "Eingliederung",
+      "ar": "الإدماج",
+      "example": "Die berufliche Eingliederung ist ein Ziel."
+    },
+    {
+      "id": "b2_betreuen",
+      "de": "betreuen",
+      "ar": "يرعى",
+      "example": "Die Helfer betreuen die Familien."
+    },
+    {
+      "id": "b2_aufnehmen",
+      "de": "aufnehmen",
+      "ar": "يستقبل / يقبل",
+      "example": "Die Stadt nimmt neue Familien auf."
+    },
+    {
+      "id": "b2_sprachtest",
+      "article": "der",
+      "de": "Sprachtest",
+      "ar": "اختبار اللغة",
+      "example": "Der Sprachtest findet im Mai statt."
+    },
+    {
+      "id": "b2_heimatsprache",
+      "article": "die",
+      "de": "Heimatsprache",
+      "ar": "اللغة الأم",
+      "example": "Die Heimatsprache bleibt wichtig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Adjektivdeklination nach Pronomen (dieser، jeder، mancher، welcher)",
+      "explain_ar": "الـ Pronomen زي dieser وjeder وmancher وwelcher بتاخد نفس نهايات الـ Artikel der/die/das تقريبًا، وبعدها الصفة بتاخد نهاية -e أو -en حسب الحالة: dieser gute Mann، jede gute Frau، mancher gute Tag.",
+      "examples": [
+        {
+          "de": "Dieser freundliche Nachbar hilft uns oft.",
+          "ar": "الجار اللطيف ده بيساعدنا كتير."
+        },
+        {
+          "de": "Jede neue Erfahrung bereichert uns.",
+          "ar": "كل تجربة جديدة بتثري حياتنا."
+        },
+        {
+          "de": "Mancher gute Vorsatz scheitert schnell.",
+          "ar": "بعض النوايا الكويسة بتفشل بسرعة."
+        }
+      ],
+      "table": [
+        [
+          "الحالة",
+          "maskulin",
+          "feminin",
+          "neutrum"
+        ],
+        [
+          "Nominativ",
+          "dieser gute Mann",
+          "diese gute Frau",
+          "dieses gute Kind"
+        ],
+        [
+          "Akkusativ",
+          "diesen guten Mann",
+          "diese gute Frau",
+          "dieses gute Kind"
+        ],
+        [
+          "Dativ",
+          "diesem guten Mann",
+          "dieser guten Frau",
+          "diesem guten Kind"
+        ]
+      ],
+      "tip_ar": "النهايات زي اللي بعد der/die/das، بس الـ Pronomen نفسه بياخد نهاية الـ Artikel زي dieser/diesem."
+    },
+    {
+      "title": "Adversative Konnektoren (hingegen، jedoch، dagegen، während)",
+      "explain_ar": "عشان نقارن بين فكرتين مختلفتين: jedoch وhingegen بمعنى \"لكن / بالعكس\"، وdagegen بمعنى \"في المقابل\"، وwährend بمعنى \"في حين إن\". بعد الرابط بيكون الفعل في الموضع التاني (Inversion).",
+      "examples": [
+        {
+          "de": "Er hat schnell Deutsch gelernt. Seine Frau hingegen spricht noch wenig.",
+          "ar": "هو اتعلم ألماني بسرعة، أما مراته فلسه بتتكلم قليل."
+        },
+        {
+          "de": "Die Stadt ist groß, jedoch ruhig.",
+          "ar": "المدينة كبيرة، لكن هادية."
+        },
+        {
+          "de": "Während viele dort arbeiten, lernen andere noch.",
+          "ar": "في حين إن كتير بيشتغلوا هناك، ناس تانية لسه بتتعلم."
+        }
+      ],
+      "table": [
+        [
+          "الرابط",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "hingegen",
+          "بالعكس / أما",
+          "Er bleibt, sie hingegen geht."
+        ],
+        [
+          "jedoch",
+          "لكن",
+          "Es ist schwer, jedoch möglich."
+        ],
+        [
+          "dagegen",
+          "في المقابل",
+          "Ich bin dafür, er dagegen."
+        ],
+        [
+          "während",
+          "في حين إن",
+          "Während er lernt, arbeitet sie."
+        ]
+      ],
+      "tip_ar": "الفرق بين während وhingegen إن während بتربط جملتين في نفس الجملة، وhingegen بتبدأ جملة جديدة."
+    }
+  ],
+  "reading": {
+    "title": "Ankommen in einer neuen Stadt",
+    "text": "Als Yusuf vor drei Jahren nach Dresden kam, hatte er zwar eine Ausbildung als Elektriker, doch seine Berufserfahrung wurde zunächst nicht anerkannt. Der Weg zur Anerkennung war langwierig: Zuerst musste er Unterlagen übersetzen lassen, dann eine Prüfung ablegen. Inzwischen arbeitet er in einem Betrieb, der ihn nach Kräften unterstützt hat. Ohne die Hilfe eines Integrationsnetzwerks hätte er den Prozess kaum bewältigt, sagt er. Die Beratungsstelle vermittelte ihm nicht nur einen Sprachkurs, sondern auch Kontakte zu anderen Eingewanderten. Dadurch fand er schneller Anschluss im Viertel. Yusuf betont, dass Vorurteile im Alltag noch immer vorkommen, doch er habe viele Menschen kennengelernt, die offen auf ihn zugegangen seien. Er wünscht sich, dass Anerkennungsverfahren künftig schneller und einfacher werden. Heute betreut Yusuf selbst einen neuen Kollegen aus Syrien und erklärt ihm, wie Behörden und Betriebe in Deutschland funktionieren. Er sagt, dass man Geduld brauche, doch dass sich der Einsatz lohne, sobald man einmal eine Arbeit gefunden habe, die zu den eigenen Fähigkeiten passe.",
+    "questions": [
+      {
+        "q": "Was war für Yusuf das Problem bei der Arbeit?",
+        "options": [
+          "Seine Berufserfahrung wurde nicht anerkannt.",
+          "Er hatte keine Ausbildung als Elektriker.",
+          "Sein Betrieb wollte ihn nicht einstellen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Welche Schritte waren für die Anerkennung nötig?",
+        "options": [
+          "Ein Antrag auf Staatsbürgerschaft und ein Gespräch beim Bürgermeister.",
+          "Übersetzungen der Unterlagen und eine Prüfung.",
+          "Ein zweijähriger Praktikumsplatz ohne Bezahlung."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Rolle spielte das Integrationsnetzwerk?",
+        "options": [
+          "Es übernahm vollständig die Kosten für seine Wohnung.",
+          "Es verhinderte den Kontakt zu anderen Eingewanderten.",
+          "Es half bei der Anerkennung und vermittelte auch Kontakte."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was sagt Yusuf über Vorurteile?",
+        "options": [
+          "Sie kommen im Alltag vor, doch viele Menschen waren offen.",
+          "Er hat im Alltag nie Vorurteile erlebt.",
+          "Vorurteile haben ihn daran gehindert, Arbeit zu finden."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was wünscht sich Yusuf?",
+        "options": [
+          "Dass Ausbildungen in Deutschland abgeschafft werden.",
+          "Dass Anerkennungsverfahren schneller und einfacher werden.",
+          "Dass er seine Heimat häufiger besuchen darf."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Dieser ___ Nachbar hilft uns oft.",
+      "options": [
+        "freundliche",
+        "freundlichen",
+        "freundlicher"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jede ___ Erfahrung bereichert uns.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er hat schnell Deutsch gelernt. Seine Frau ___ spricht wenig.",
+      "options": [
+        "trotzdem",
+        "deshalb",
+        "hingegen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Stadt ist groß, ___ ruhig.",
+      "options": [
+        "jedoch",
+        "während",
+        "dagegen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "___ viele dort arbeiten, lernen andere noch.",
+      "options": [
+        "Dagegen",
+        "Während",
+        "Jedoch"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Behörde ___ den Antrag.",
+      "options": [
+        "bearbeiten",
+        "bearbeitete",
+        "bearbeitet"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Abschluss wird ___.",
+      "options": [
+        "anerkannt",
+        "anerkennen",
+        "anerkennung"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Sprache ist eine große ___.",
+      "options": [
+        "herausfordern",
+        "Herausforderung",
+        "herausgefordert"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Man sollte niemand ___.",
+      "options": [
+        "ausgegrenzt",
+        "ausgrenzend",
+        "ausgrenzen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie ist gut in Deutschland ___.",
+      "options": [
+        "ankommen",
+        "angekommen",
+        "ankam"
+      ],
+      "answer": 1
+    }
+  ]
+}

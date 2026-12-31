@@ -1,0 +1,373 @@
+{
+  "id": "a1_vorstellung",
+  "level": "A1",
+  "title": "Vorstellung",
+  "source": "original",
+  "lessons": [
+    "Begrüßung",
+    "Ich heiße ...",
+    "Woher kommst du?"
+  ],
+  "words": [
+    {
+      "id": "a1_name",
+      "article": "der",
+      "de": "Name",
+      "ar": "الاسم",
+      "example": "Mein Name ist Anna."
+    },
+    {
+      "id": "a1_heissen",
+      "de": "heißen",
+      "ar": "يُدعى",
+      "example": "Ich heiße Anna."
+    },
+    {
+      "id": "a1_ich",
+      "de": "ich",
+      "ar": "أنا",
+      "example": "Ich bin müde."
+    },
+    {
+      "id": "a1_du",
+      "de": "du",
+      "ar": "أنت",
+      "example": "Wie heißt du?"
+    },
+    {
+      "id": "a1_hallo",
+      "de": "Hallo",
+      "ar": "مرحباً",
+      "example": "Hallo, wie geht es dir?"
+    },
+    {
+      "id": "a1_woher",
+      "de": "woher",
+      "ar": "من أين",
+      "example": "Woher kommst du?"
+    },
+    {
+      "id": "a1_kommen",
+      "de": "kommen",
+      "ar": "يأتي",
+      "example": "Ich komme aus Kairo."
+    },
+    {
+      "id": "a1_land",
+      "article": "das",
+      "de": "Land",
+      "ar": "البلد",
+      "example": "Das Land ist groß."
+    },
+    {
+      "id": "a1_stadt",
+      "article": "die",
+      "de": "Stadt",
+      "ar": "المدينة",
+      "example": "Die Stadt ist schön."
+    },
+    {
+      "id": "a1_wohnen",
+      "de": "wohnen",
+      "ar": "يسكن",
+      "example": "Ich wohne in Berlin."
+    },
+    {
+      "id": "a1_deutsch",
+      "de": "Deutsch",
+      "ar": "الألمانية",
+      "example": "Ich lerne Deutsch."
+    },
+    {
+      "id": "a1_agypten",
+      "de": "Ägypten",
+      "ar": "مصر",
+      "example": "Ich komme aus Ägypten."
+    },
+    {
+      "id": "a1_deutschland",
+      "de": "Deutschland",
+      "ar": "ألمانيا",
+      "example": "Deutschland ist ein großes Land."
+    },
+    {
+      "id": "a1_kairo",
+      "de": "Kairo",
+      "ar": "القاهرة",
+      "example": "Ich wohne in Kairo."
+    },
+    {
+      "id": "a1_berlin",
+      "de": "Berlin",
+      "ar": "برلين",
+      "example": "Berlin ist eine Stadt in Deutschland."
+    },
+    {
+      "id": "a1_sprechen",
+      "de": "sprechen",
+      "ar": "يتكلم",
+      "example": "Ich spreche ein bisschen Deutsch."
+    },
+    {
+      "id": "a1_verstehen",
+      "de": "verstehen",
+      "ar": "يفهم",
+      "example": "Ich verstehe dich."
+    },
+    {
+      "id": "a1_sprache",
+      "article": "die",
+      "de": "Sprache",
+      "ar": "اللغة",
+      "example": "Deutsch ist eine schöne Sprache."
+    },
+    {
+      "id": "a1_freund",
+      "article": "der",
+      "de": "Freund",
+      "ar": "الصاحب",
+      "example": "Er ist mein Freund."
+    },
+    {
+      "id": "a1_freundin",
+      "article": "die",
+      "de": "Freundin",
+      "ar": "الصاحبة",
+      "example": "Sie ist meine Freundin."
+    },
+    {
+      "id": "a1_herr",
+      "article": "der",
+      "de": "Herr",
+      "ar": "السيد",
+      "example": "Guten Tag, Herr Ali!"
+    },
+    {
+      "id": "a1_frau",
+      "article": "die",
+      "de": "Frau",
+      "ar": "السيدة",
+      "example": "Frau Schmidt ist nett."
+    },
+    {
+      "id": "a1_jahr",
+      "article": "das",
+      "de": "Jahr",
+      "ar": "السنة",
+      "example": "Ich bin 25 Jahre alt."
+    },
+    {
+      "id": "a1_alt",
+      "de": "alt",
+      "ar": "كبير في السن / قديم",
+      "example": "Mein Vater ist alt."
+    },
+    {
+      "id": "a1_jung",
+      "de": "jung",
+      "ar": "صغير / شاب",
+      "example": "Mein Bruder ist jung."
+    },
+    {
+      "id": "a1_nett",
+      "de": "nett",
+      "ar": "لطيف",
+      "example": "Mein Lehrer ist nett."
+    },
+    {
+      "id": "a1_gutenmorgen",
+      "de": "Guten Morgen",
+      "ar": "صباح الخير",
+      "example": "Guten Morgen, Frau Schmidt!"
+    },
+    {
+      "id": "a1_tschus",
+      "de": "Tschüs",
+      "ar": "مع السلامة / باي",
+      "example": "Tschüs, bis morgen!"
+    },
+    {
+      "id": "a1_entschuldigung",
+      "de": "Entschuldigung",
+      "ar": "معلش / آسف",
+      "example": "Entschuldigung, wo ist der Bahnhof?"
+    },
+    {
+      "id": "a1_osterreich",
+      "de": "Österreich",
+      "ar": "النمسا",
+      "example": "Österreich liegt neben Deutschland."
+    },
+    {
+      "id": "a1_schweiz",
+      "de": "Schweiz",
+      "ar": "سويسرا",
+      "example": "Die Schweiz ist schön."
+    },
+    {
+      "id": "a1_adresse",
+      "article": "die",
+      "de": "Adresse",
+      "ar": "العنوان",
+      "example": "Meine Adresse ist neu."
+    },
+    {
+      "id": "a1_nummer",
+      "article": "die",
+      "de": "Nummer",
+      "ar": "الرقم",
+      "example": "Meine Nummer ist fünf."
+    },
+    {
+      "id": "a1_telefon",
+      "article": "das",
+      "de": "Telefon",
+      "ar": "التليفون",
+      "example": "Das Telefon ist neu."
+    },
+    {
+      "id": "a1_ja",
+      "de": "ja",
+      "ar": "نعم",
+      "example": "Ja, ich komme aus Ägypten."
+    },
+    {
+      "id": "a1_nein",
+      "de": "nein",
+      "ar": "لا",
+      "example": "Nein, ich bin nicht müde."
+    },
+    {
+      "id": "a1_aufwiedersehen",
+      "de": "Auf Wiedersehen",
+      "ar": "مع السلامة",
+      "example": "Auf Wiedersehen, Herr Ali!"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verben im Präsens",
+      "note_ar": "الفعل بيتغير حسب الفاعل. مع ich بيأخد -e، ومع du بيأخد -st أو -t.",
+      "table": [
+        {
+          "pronoun": "ich",
+          "heissen": "heiße",
+          "kommen": "komme",
+          "wohnen": "wohne"
+        },
+        {
+          "pronoun": "du",
+          "heissen": "heißt",
+          "kommen": "kommst",
+          "wohnen": "wohnst"
+        }
+      ]
+    },
+    {
+      "title": "Fragewörter",
+      "note_ar": "الكلمة اللي في أول السؤال بتسأل عن حاجة معينة. Wie = إزاي، Woher = من أين.",
+      "examples": [
+        "Wie heißt du?",
+        "Woher kommst du?"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Hallo aus Berlin",
+    "text": "Hallo! Ich heiße Lina. Ich komme aus Kairo. Jetzt wohne ich in Berlin. Berlin ist eine große Stadt. Wie heißt du?",
+    "questions": [
+      {
+        "q": "Woher kommt Lina?",
+        "options": [
+          "Berlin",
+          "Kairo",
+          "München"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo wohnt Lina jetzt?",
+        "options": [
+          "Kairo",
+          "Hamburg",
+          "Berlin"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich ___ Anna.",
+      "options": [
+        "heiße",
+        "heißt",
+        "heißen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wie ___ du?",
+      "options": [
+        "heiße",
+        "heißt",
+        "heißen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Wort für «من أين» ist:",
+      "options": [
+        "wohnen",
+        "Stadt",
+        "woher"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ Deutsch.",
+      "options": [
+        "lerne",
+        "lernst",
+        "lernt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ aus Ägypten.",
+      "options": [
+        "komme",
+        "kommt",
+        "kommen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wie ___ du?",
+      "options": [
+        "heiße",
+        "heißen",
+        "heißt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Gegenteil von «jung» ist:",
+      "options": [
+        "alt",
+        "klein",
+        "gut"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "«Guten Morgen» sagt man:",
+      "options": [
+        "am Abend",
+        "am Morgen",
+        "in der Nacht"
+      ],
+      "answer": 1
+    }
+  ]
+}

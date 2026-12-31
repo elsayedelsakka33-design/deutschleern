@@ -1,0 +1,639 @@
+{
+  "id": "b2_sprache",
+  "level": "B2",
+  "title": "Sprache und Kommunikation",
+  "source": "original",
+  "lessons": [
+    "Wörter und Bedeutung",
+    "Gespräch und Körpersprache",
+    "Übersetzen und Verstehen"
+  ],
+  "words": [
+    {
+      "id": "b2_sprachpflege",
+      "article": "die",
+      "de": "Sprachpflege",
+      "ar": "العناية باللغة",
+      "example": "Die Sprachpflege ist ein wichtiges Anliegen."
+    },
+    {
+      "id": "b2_ausdruck",
+      "article": "der",
+      "de": "Ausdruck",
+      "ar": "التعبير",
+      "example": "Dieser Ausdruck ist sehr alt."
+    },
+    {
+      "id": "b2_redewendung",
+      "article": "die",
+      "de": "Redewendung",
+      "ar": "التعبير الاصطلاحي",
+      "example": "Die Redewendung „Das ist nichts für mich“ ist bekannt."
+    },
+    {
+      "id": "b2_sprichwort",
+      "article": "das",
+      "de": "Sprichwort",
+      "ar": "المثل",
+      "example": "Ein Sprichwort fasst Erfahrung zusammen."
+    },
+    {
+      "id": "b2_metapher",
+      "article": "die",
+      "de": "Metapher",
+      "ar": "الاستعارة",
+      "example": "Die Metapher macht den Text lebendig."
+    },
+    {
+      "id": "b2_bedeutung",
+      "article": "die",
+      "de": "Bedeutung",
+      "ar": "المعنى",
+      "example": "Die Bedeutung des Wortes hat sich geändert."
+    },
+    {
+      "id": "b2_begriff",
+      "article": "der",
+      "de": "Begriff",
+      "ar": "المصطلح / المفهوم",
+      "example": "Dieser Begriff ist schwer zu erklären."
+    },
+    {
+      "id": "b2_fachbegriff",
+      "article": "der",
+      "de": "Fachbegriff",
+      "ar": "المصطلح المتخصص",
+      "example": "Der Fachbegriff stammt aus der Medizin."
+    },
+    {
+      "id": "b2_fremdwort",
+      "article": "das",
+      "de": "Fremdwort",
+      "ar": "الكلمة الأجنبية",
+      "example": "Viele Fremdwörter kommen aus dem Englischen."
+    },
+    {
+      "id": "b2_lehnwort",
+      "article": "das",
+      "de": "Lehnwort",
+      "ar": "الكلمة المقترضة",
+      "example": "Das Lehnwort „Tomate“ kommt aus dem Spanischen."
+    },
+    {
+      "id": "b2_wortschatz",
+      "article": "der",
+      "de": "Wortschatz",
+      "ar": "المفردات",
+      "example": "Der Wortschatz muss ständig erweitert werden."
+    },
+    {
+      "id": "b2_rechtschreibung",
+      "article": "die",
+      "de": "Rechtschreibung",
+      "ar": "الإملاء",
+      "example": "Die Rechtschreibung ist nicht immer logisch."
+    },
+    {
+      "id": "b2_zeichensetzung",
+      "article": "die",
+      "de": "Zeichensetzung",
+      "ar": "علامات الترقيم",
+      "example": "Die Zeichensetzung ändert den Sinn."
+    },
+    {
+      "id": "b2_aussprache",
+      "article": "die",
+      "de": "Aussprache",
+      "ar": "النطق",
+      "example": "Die Aussprache des „r“ ist schwer."
+    },
+    {
+      "id": "b2_betonung",
+      "article": "die",
+      "de": "Betonung",
+      "ar": "النبرة",
+      "example": "Die Betonung entscheidet über die Bedeutung."
+    },
+    {
+      "id": "b2_satzbau",
+      "article": "der",
+      "de": "Satzbau",
+      "ar": "بناء الجملة",
+      "example": "Der Satzbau im Deutschen ist besonders."
+    },
+    {
+      "id": "b2_satzglied",
+      "article": "das",
+      "de": "Satzglied",
+      "ar": "عنصر الجملة",
+      "example": "Das Satzglied steht an der ersten Stelle."
+    },
+    {
+      "id": "b2_stilmittel",
+      "article": "das",
+      "de": "Stilmittel",
+      "ar": "الأداة الأسلوبية",
+      "example": "Die Wiederholung ist ein wichtiges Stilmittel."
+    },
+    {
+      "id": "b2_wortwahl",
+      "article": "die",
+      "de": "Wortwahl",
+      "ar": "اختيار الكلمات",
+      "example": "Die Wortwahl zeigt Respekt."
+    },
+    {
+      "id": "b2_formulierung",
+      "article": "die",
+      "de": "Formulierung",
+      "ar": "الصياغة",
+      "example": "Die Formulierung im Vertrag ist unklar."
+    },
+    {
+      "id": "b2_umgangssprache",
+      "article": "die",
+      "de": "Umgangssprache",
+      "ar": "لغة الحديث اليومي",
+      "example": "Die Umgangssprache ist im Alltag verbreitet."
+    },
+    {
+      "id": "b2_hochsprache",
+      "article": "die",
+      "de": "Hochsprache",
+      "ar": "اللغة الفصيحة",
+      "example": "Die Hochsprache wird in Schulen gelehrt."
+    },
+    {
+      "id": "b2_fachsprache",
+      "article": "die",
+      "de": "Fachsprache",
+      "ar": "اللغة المتخصصة",
+      "example": "Die Fachsprache der Juristen ist schwer."
+    },
+    {
+      "id": "b2_jugendsprache",
+      "article": "die",
+      "de": "Jugendsprache",
+      "ar": "لغة الشباب",
+      "example": "Die Jugendsprache verändert sich schnell."
+    },
+    {
+      "id": "b2_standardsprache",
+      "article": "die",
+      "de": "Standardsprache",
+      "ar": "اللغة المعيارية",
+      "example": "Die Standardsprache wird in Medien genutzt."
+    },
+    {
+      "id": "b2_akzent",
+      "article": "der",
+      "de": "Akzent",
+      "ar": "اللكنة",
+      "example": "Sein Akzent verrät seine Herkunft."
+    },
+    {
+      "id": "b2_missverstaendnis",
+      "article": "das",
+      "de": "Missverständnis",
+      "ar": "سوء الفهم",
+      "example": "Das Missverständnis wurde schnell geklärt."
+    },
+    {
+      "id": "b2_beleg",
+      "article": "der",
+      "de": "Beleg",
+      "ar": "الدليل / السند",
+      "example": "Dafür gibt es keinen Beleg."
+    },
+    {
+      "id": "b2_ironie",
+      "article": "die",
+      "de": "Ironie",
+      "ar": "السخرية",
+      "example": "Seine Ironie war nicht zu überhören."
+    },
+    {
+      "id": "b2_humor",
+      "article": "der",
+      "de": "Humor",
+      "ar": "الفكاهة",
+      "example": "Humor hilft in schwierigen Situationen."
+    },
+    {
+      "id": "b2_witz",
+      "article": "der",
+      "de": "Witz",
+      "ar": "النكتة",
+      "example": "Der Witz kam nicht gut an."
+    },
+    {
+      "id": "b2_anspielung",
+      "article": "die",
+      "de": "Anspielung",
+      "ar": "التلميح",
+      "example": "Die Anspielung war für alle klar."
+    },
+    {
+      "id": "b2_hoeflichkeit",
+      "article": "die",
+      "de": "Höflichkeit",
+      "ar": "الأدب / اللباقة",
+      "example": "Höflichkeit erleichtert das Gespräch."
+    },
+    {
+      "id": "b2_koerpersprache",
+      "article": "die",
+      "de": "Körpersprache",
+      "ar": "لغة الجسد",
+      "example": "Die Körpersprache verrät viel."
+    },
+    {
+      "id": "b2_mimik",
+      "article": "die",
+      "de": "Mimik",
+      "ar": "تعابير الوجه",
+      "example": "Seine Mimik zeigte Überraschung."
+    },
+    {
+      "id": "b2_gestik",
+      "article": "die",
+      "de": "Gestik",
+      "ar": "الإشارات باليد",
+      "example": "Die Gestik unterstreicht seine Worte."
+    },
+    {
+      "id": "b2_lautstaerke",
+      "article": "die",
+      "de": "Lautstärke",
+      "ar": "مستوى الصوت",
+      "example": "Die Lautstärke war zu hoch."
+    },
+    {
+      "id": "b2_tonfall",
+      "article": "der",
+      "de": "Tonfall",
+      "ar": "نبرة الصوت",
+      "example": "Der Tonfall war freundlich."
+    },
+    {
+      "id": "b2_rhetorik",
+      "article": "die",
+      "de": "Rhetorik",
+      "ar": "فن الخطابة",
+      "example": "Die Rhetorik des Redners war überzeugend."
+    },
+    {
+      "id": "b2_redner",
+      "article": "der",
+      "de": "Redner",
+      "ar": "المتحدث / الخطيب",
+      "example": "Der Redner sprach zwei Stunden."
+    },
+    {
+      "id": "b2_rede",
+      "article": "die",
+      "de": "Rede",
+      "ar": "الكلمة / الخطاب",
+      "example": "Die Rede des Bürgermeisters war kurz."
+    },
+    {
+      "id": "b2_vortrag",
+      "article": "der",
+      "de": "Vortrag",
+      "ar": "المحاضرة / العرض",
+      "example": "Der Vortrag war sehr informativ."
+    },
+    {
+      "id": "b2_uebersetzer",
+      "article": "der",
+      "de": "Übersetzer",
+      "ar": "المترجم",
+      "example": "Der Übersetzer arbeitet für einen Verlag."
+    },
+    {
+      "id": "b2_untertitel",
+      "article": "der",
+      "de": "Untertitel",
+      "ar": "الترجمة المكتوبة أسفل الشاشة",
+      "example": "Der Film hat deutsche Untertitel."
+    },
+    {
+      "id": "b2_synonym",
+      "article": "das",
+      "de": "Synonym",
+      "ar": "المرادف",
+      "example": "Für „schnell“ gibt es viele Synonyme."
+    },
+    {
+      "id": "b2_antonym",
+      "article": "das",
+      "de": "Antonym",
+      "ar": "الكلمة المضادة",
+      "example": "Das Antonym von „laut“ ist „leise“."
+    },
+    {
+      "id": "b2_formulieren",
+      "de": "formulieren",
+      "ar": "يصوغ",
+      "example": "Sie formuliert ihre Frage sehr präzise."
+    },
+    {
+      "id": "b2_betonen",
+      "de": "betonen",
+      "ar": "يؤكد / ينبّه",
+      "example": "Er betont die Wichtigkeit des Themas."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Indirekte Fragen und Wünsche im Präteritum (Er fragte، ob …)",
+      "explain_ar": "لما ننقل سؤال أو كلام حد في الماضي، بنستخدم الفعل في الماضي، والجملة الفرعية بيكون فيها الفعل في الآخر: Er fragte, ob ich komme. ولو فيه W-Wort: Sie fragte, wo ich wohne. ولو كلام فيه تمني، بنستخدم Konjunktiv II: Er sagte, er wäre gern gekommen.",
+      "examples": [
+        {
+          "de": "Er fragte, ob ich morgen komme.",
+          "ar": "هو سألني هل جاي بكرة."
+        },
+        {
+          "de": "Sie wollte wissen, wo wir uns treffen.",
+          "ar": "هي عايزة تعرف احنا هنتقابل فين."
+        },
+        {
+          "de": "Er sagte, er wäre gern früher gekommen.",
+          "ar": "هو قال إنه كان نفسه يجي بدري."
+        }
+      ],
+      "table": [
+        [
+          "الكلام الأصلي",
+          "المنقول بالماضي"
+        ],
+        [
+          "„Kommst du morgen?“",
+          "Er fragte, ob ich morgen komme."
+        ],
+        [
+          "„Wo wohnst du?“",
+          "Sie fragte, wo ich wohne."
+        ]
+      ],
+      "tip_ar": "في الكلام المنقول بالماضي، الفعل في الجملة الفرعية بيكون في آخرها زي أي جملة فرعية."
+    },
+    {
+      "title": "Inversion nach Adverbien (Nur so kann …، Selten habe ich …)",
+      "explain_ar": "لما نبدأ الجملة بكلمة زي nur so، selten، kaum، nie، erst، ممكن نعمل Inversion: الفعل بيجي في الموضع التاني والفاعل بعده. ده بيدي تأكيد قوي على الكلام.",
+      "examples": [
+        {
+          "de": "Nur so kann man die Sprache wirklich lernen.",
+          "ar": "بالطريقة دي بس ممكن تتعلم اللغة فعلاً."
+        },
+        {
+          "de": "Selten habe ich so einen klaren Vortrag gehört.",
+          "ar": "نادراً ما سمعت محاضرة واضحة كده."
+        },
+        {
+          "de": "Erst nach der Übung verstand er die Regel.",
+          "ar": "بعد التدريب بس فهم القاعدة."
+        }
+      ],
+      "table": [
+        [
+          "البداية",
+          "الترتيب",
+          "مثال"
+        ],
+        [
+          "Nur so",
+          "Verb + Subjekt",
+          "Nur so kann man …"
+        ],
+        [
+          "Selten",
+          "Verb + Subjekt",
+          "Selten habe ich …"
+        ],
+        [
+          "Erst",
+          "Verb + Subjekt",
+          "Erst dann verstand er …"
+        ]
+      ],
+      "tip_ar": "التقنية دي بتخلي الكلام أقوى وأرسمى، وبتيجي كتير في الكتابة الراقية وفي امتحان Goethe C1/B2."
+    }
+  ],
+  "reading": {
+    "title": "Wenn Worte anders ankommen",
+    "text": "Viele Missverständnisse entstehen nicht durch falsche Wörter, sondern durch Tonfall, Betonung oder Körpersprache. Ein Sprachwissenschaftler hat in einer Untersuchung gezeigt, dass Zuhörer eine Aussage oft anders verstehen, wenn Mimik und Stimme nicht zum Gesagten passen. Besonders bei ironischen Bemerkungen zeigt sich das deutlich, weil die Bedeutung erst aus dem Zusammenhang erschlossen werden muss. Wer einen Satz wie „Das hast du ja toll gemacht“ mit verschränkten Armen spricht, meint vermutlich das Gegenteil. Im Berufsleben kann das zu Konflikten führen, etwa wenn eine Kritik sachlich gemeint ist, aber verletzend klingt, vor allem in schriftlichen Nachrichten ohne Mimik. Trainer für Kommunikation empfehlen daher, Aussagen durch kurze Rückfragen zu überprüfen, bevor man darauf reagiert. Auch die Wortwahl spielt eine Rolle: Wer statt „Das ist falsch“ sagt „Ich sehe das anders“, öffnet meist ein Gespräch statt eine Debatte. Der Forscher betont jedoch, dass auch gute Absichten nicht immer ankommen, weil jeder Mensch Sprache anders wahrnimmt. Ein Missverständnis sei deshalb kein Zeichen von Unhöflichkeit, sondern eine normale Folge unterschiedlicher Erfahrungen. Wichtig sei vor allem, nicht nur auf die Worte, sondern auch auf die Reaktion des Gegenübers zu achten.",
+    "questions": [
+      {
+        "q": "Woraus entstehen Missverständnisse laut Text oft?",
+        "options": [
+          "Aus zu vielen Fremdwörtern.",
+          "Aus fehlender Grammatik.",
+          "Aus Tonfall, Betonung und Körpersprache."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum sind ironische Bemerkungen schwierig?",
+        "options": [
+          "Ihre Bedeutung ergibt sich erst aus dem Zusammenhang.",
+          "Sie werden meist schriftlich verwendet.",
+          "Sie sind grammatisch meist falsch."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum entstehen besonders in schriftlichen Nachrichten Konflikte?",
+        "options": [
+          "Schriftliche Nachrichten sind immer zu lang.",
+          "Ohne Mimik und Stimme kann eine sachliche Kritik verletzend wirken.",
+          "Man darf dort keine Kritik äußern."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was empfehlen Kommunikationstrainer?",
+        "options": [
+          "Auf jede Kritik sofort ausführlich zu reagieren.",
+          "Aussagen durch kurze Rückfragen zu überprüfen.",
+          "Möglichst wenig zu sprechen, um Konflikte zu vermeiden."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was betont der Forscher zu Missverständnissen?",
+        "options": [
+          "Sie sind eine normale Folge unterschiedlicher Erfahrungen und kein Zeichen von Unhöflichkeit.",
+          "Sie zeigen immer eine böse Absicht.",
+          "Sie lassen sich durch Grammatikregeln vollständig vermeiden."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Er fragte, ___ ich morgen komme.",
+      "options": [
+        "ob",
+        "wenn",
+        "dass"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie wollte wissen, ___ wir uns treffen.",
+      "options": [
+        "wer",
+        "wo",
+        "was"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nur so ___ man die Sprache wirklich lernen.",
+      "options": [
+        "könnte",
+        "konnte",
+        "kann"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Selten ___ ich so einen klaren Vortrag gehört.",
+      "options": [
+        "habe",
+        "hatte",
+        "hätte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Ironie war nicht zu ___.",
+      "options": [
+        "überhörte",
+        "überhören",
+        "überhörend"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe ihn völlig ___.",
+      "options": [
+        "verstanden",
+        "missverstehe",
+        "missverstanden"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Antonym von „laut“ ist „___“.",
+      "options": [
+        "leise",
+        "lauter",
+        "leiser"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die ___ des Redners war überzeugend.",
+      "options": [
+        "rhetorisch",
+        "Rhetorik",
+        "rhetorischen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Bitte ___ Sie mich nicht.",
+      "options": [
+        "unterbricht",
+        "unterbrach",
+        "unterbrechen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er ___ sich klar und deutlich aus.",
+      "options": [
+        "ausdrückt",
+        "drückt",
+        "ausgedrückt"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Vortrag: Missverständnisse im Alltag",
+    "type": "Vortrag",
+    "segments": [
+      {
+        "s": "Professor Hartmann",
+        "t": "Meine Damen und Herren, ich möchte heute über ein Phänomen sprechen, das wir alle kennen: das Missverständnis. Viele glauben, dass es an falschen Wörtern liegt. Meine Untersuchungen zeigen jedoch etwas anderes."
+      },
+      {
+        "s": "Professor Hartmann",
+        "t": "In einer Studie haben wir Probanden kurze Sätze vorgespielt. Der gleiche Satz, mit freundlicher Stimme gesprochen, wurde als Lob verstanden. Mit kühler Stimme und verschränkten Armen wurde er als Kritik empfunden."
+      },
+      {
+        "s": "Professor Hartmann",
+        "t": "Besonders schwierig ist die Ironie. Sie funktioniert nur, wenn der Zuhörer den Zusammenhang kennt. In schriftlichen Nachrichten fehlt genau dieser Hinweis, und deshalb entstehen dort die meisten Konflikte."
+      },
+      {
+        "s": "Professor Hartmann",
+        "t": "Was können wir tun? Ich empfehle eine einfache Methode: Wenn Sie unsicher sind, fragen Sie nach. Ein Satz wie: Habe ich dich richtig verstanden? Diese Frage kostet nur eine Sekunde und verhindert oft einen Streit."
+      },
+      {
+        "s": "Professor Hartmann",
+        "t": "Zum Schluss: Auch gute Absichten kommen nicht immer an. Jeder Mensch hört Sprache durch seine eigenen Erfahrungen. Ein Missverständnis ist deshalb kein Zeichen von Unhöflichkeit, sondern eine normale Folge dieser Unterschiede."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Was ist laut Professor Hartmann die Hauptursache vieler Missverständnisse?",
+        "options": [
+          "Tonfall und Körpersprache spielen eine große Rolle.",
+          "Die Wörter sind oft falsch gewählt.",
+          "Die Zuhörer sind zu schnell."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was zeigte die Studie mit dem gleichen Satz?",
+        "options": [
+          "Alle Zuhörer verstanden ihn gleich.",
+          "Der Satz war nur auf Englisch verständlich.",
+          "Mit freundlicher Stimme wirkte er wie Lob, mit kühler Stimme wie Kritik."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum sind schriftliche Nachrichten problematisch?",
+        "options": [
+          "Sie sind immer zu lang.",
+          "Der Zusammenhang und die Mimik fehlen.",
+          "Sie werden zu selten gelesen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Methode empfiehlt der Professor?",
+        "options": [
+          "Das Gespräch sofort zu beenden.",
+          "Immer laut zu sprechen.",
+          "Nachzufragen, zum Beispiel: Habe ich dich richtig verstanden?"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie erklärt der Professor Missverständnisse am Ende?",
+        "options": [
+          "Sie zeigen immer Unhöflichkeit.",
+          "Sie sind eine normale Folge unterschiedlicher Erfahrungen.",
+          "Sie entstehen nur bei Ausländern."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

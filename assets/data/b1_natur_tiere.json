@@ -1,0 +1,531 @@
+{
+  "id": "b1_natur_tiere",
+  "level": "B1",
+  "title": "Natur und Tiere",
+  "source": "original",
+  "lessons": [
+    "Natur und Landschaft",
+    "Tiere und ihr Lebensraum",
+    "Umwelt schützen"
+  ],
+  "words": [
+    {
+      "id": "b1_wiese",
+      "article": "die",
+      "de": "Wiese",
+      "ar": "المرج",
+      "example": "Die Wiese ist voller Blumen."
+    },
+    {
+      "id": "b1_stein",
+      "article": "der",
+      "de": "Stein",
+      "ar": "الحجر",
+      "example": "Der Stein liegt am Weg."
+    },
+    {
+      "id": "b1_pferd",
+      "article": "das",
+      "de": "Pferd",
+      "ar": "الحصان",
+      "example": "Das Pferd läuft über die Wiese."
+    },
+    {
+      "id": "b1_kuh",
+      "article": "die",
+      "de": "Kuh",
+      "ar": "البقرة",
+      "example": "Die Kuh gibt Milch."
+    },
+    {
+      "id": "b1_schaf",
+      "article": "das",
+      "de": "Schaf",
+      "ar": "الخروف",
+      "example": "Das Schaf frisst Gras."
+    },
+    {
+      "id": "b1_baer",
+      "article": "der",
+      "de": "Bär",
+      "ar": "الدب",
+      "example": "Der Bär lebt im Wald."
+    },
+    {
+      "id": "b1_wolf",
+      "article": "der",
+      "de": "Wolf",
+      "ar": "الذئب",
+      "example": "Der Wolf ist ein Wildtier."
+    },
+    {
+      "id": "b1_fuchs",
+      "article": "der",
+      "de": "Fuchs",
+      "ar": "الثعلب",
+      "example": "Der Fuchs ist sehr schlau."
+    },
+    {
+      "id": "b1_insekt",
+      "article": "das",
+      "de": "Insekt",
+      "ar": "الحشرة",
+      "example": "Das Insekt fliegt um die Lampe."
+    },
+    {
+      "id": "b1_biene",
+      "article": "die",
+      "de": "Biene",
+      "ar": "النحلة",
+      "example": "Die Biene sammelt Honig."
+    },
+    {
+      "id": "b1_schmetterling",
+      "article": "der",
+      "de": "Schmetterling",
+      "ar": "الفراشة",
+      "example": "Der Schmetterling ist bunt."
+    },
+    {
+      "id": "b1_tierheim",
+      "article": "das",
+      "de": "Tierheim",
+      "ar": "دار رعاية الحيوانات",
+      "example": "Das Tierheim sucht Helfer."
+    },
+    {
+      "id": "b1_tierschutz",
+      "article": "der",
+      "de": "Tierschutz",
+      "ar": "حماية الحيوانات",
+      "example": "Tierschutz ist wichtig."
+    },
+    {
+      "id": "b1_oekosystem",
+      "article": "das",
+      "de": "Ökosystem",
+      "ar": "النظام البيئي",
+      "example": "Das Ökosystem ist empfindlich."
+    },
+    {
+      "id": "b1_lebensraum",
+      "article": "der",
+      "de": "Lebensraum",
+      "ar": "الموطن الطبيعي",
+      "example": "Der Lebensraum der Tiere wird kleiner."
+    },
+    {
+      "id": "b1_umweltverschmutzung",
+      "article": "die",
+      "de": "Umweltverschmutzung",
+      "ar": "التلوث البيئي",
+      "example": "Die Umweltverschmutzung ist groß."
+    },
+    {
+      "id": "b1_nationalpark",
+      "article": "der",
+      "de": "Nationalpark",
+      "ar": "المحمية الوطنية",
+      "example": "Der Nationalpark ist sehr schön."
+    },
+    {
+      "id": "b1_pflegen",
+      "de": "pflegen",
+      "ar": "يعتني / يرعى",
+      "example": "Sie pflegt die Pflanzen."
+    },
+    {
+      "id": "b1_zoo",
+      "article": "der",
+      "de": "Zoo",
+      "ar": "حديقة الحيوانات",
+      "example": "Der Zoo ist am Wochenende voll."
+    },
+    {
+      "id": "b1_gefaehrden",
+      "de": "gefährden",
+      "ar": "يهدد / يعرّض للخطر",
+      "example": "Die Abholzung gefährdet den Wald."
+    },
+    {
+      "id": "b1_trennen",
+      "de": "trennen",
+      "ar": "يفصل (النفايات)",
+      "example": "Ich trenne den Müll."
+    },
+    {
+      "id": "b1_recyclingtonne",
+      "article": "die",
+      "de": "Recyclingtonne",
+      "ar": "حاوية إعادة التدوين",
+      "example": "Die Recyclingtonne ist blau."
+    },
+    {
+      "id": "b1_regenwald",
+      "article": "der",
+      "de": "Regenwald",
+      "ar": "الغابة المطيرة",
+      "example": "Der Regenwald ist sehr feucht."
+    },
+    {
+      "id": "b1_tierart",
+      "article": "die",
+      "de": "Tierart",
+      "ar": "نوع الحيوان",
+      "example": "Diese Tierart ist selten."
+    },
+    {
+      "id": "b1_jagd",
+      "article": "die",
+      "de": "Jagd",
+      "ar": "الصيد",
+      "example": "Die Jagd ist in diesem Park verboten."
+    },
+    {
+      "id": "b1_naturschutz",
+      "article": "der",
+      "de": "Naturschutz",
+      "ar": "حماية الطبيعة",
+      "example": "Naturschutz ist eine Aufgabe für alle."
+    },
+    {
+      "id": "b1_herde",
+      "article": "die",
+      "de": "Herde",
+      "ar": "القطيع",
+      "example": "Eine Herde Schafe steht auf der Wiese."
+    },
+    {
+      "id": "b1_nest",
+      "article": "das",
+      "de": "Nest",
+      "ar": "العش",
+      "example": "Der Vogel baut ein Nest."
+    },
+    {
+      "id": "b1_blatt",
+      "article": "das",
+      "de": "Blatt",
+      "ar": "الورقة (شجرة)",
+      "example": "Das Blatt fällt im Herbst."
+    },
+    {
+      "id": "b1_wurzel",
+      "article": "die",
+      "de": "Wurzel",
+      "ar": "الجذر",
+      "example": "Die Wurzel ist tief."
+    },
+    {
+      "id": "b1_ast",
+      "article": "der",
+      "de": "Ast",
+      "ar": "الفرع",
+      "example": "Der Ast ist gebrochen."
+    },
+    {
+      "id": "b1_felsen",
+      "article": "der",
+      "de": "Felsen",
+      "ar": "الصخرة الكبيرة",
+      "example": "Der Felsen ist sehr hoch."
+    },
+    {
+      "id": "b1_bach",
+      "article": "der",
+      "de": "Bach",
+      "ar": "الجدول",
+      "example": "Der Bach fließt langsam."
+    },
+    {
+      "id": "b1_teich",
+      "article": "der",
+      "de": "Teich",
+      "ar": "البركة",
+      "example": "Der Teich ist voller Frösche."
+    },
+    {
+      "id": "b1_hochwasser",
+      "article": "das",
+      "de": "Hochwasser",
+      "ar": "الفيضان",
+      "example": "Das Hochwasser war gefährlich."
+    },
+    {
+      "id": "b1_waldbrand",
+      "article": "der",
+      "de": "Waldbrand",
+      "ar": "حريق الغابة",
+      "example": "Der Waldbrand war sehr groß."
+    },
+    {
+      "id": "b1_raubtier",
+      "article": "das",
+      "de": "Raubtier",
+      "ar": "الحيوان المفترس",
+      "example": "Der Löwe ist ein Raubtier."
+    },
+    {
+      "id": "b1_haustier",
+      "article": "das",
+      "de": "Haustier",
+      "ar": "الحيوان الأليف",
+      "example": "Mein Haustier heißt Max."
+    },
+    {
+      "id": "b1_nutztier",
+      "article": "das",
+      "de": "Nutztier",
+      "ar": "الحيوان الداجن",
+      "example": "Die Kuh ist ein Nutztier."
+    },
+    {
+      "id": "b1_huhn",
+      "article": "das",
+      "de": "Huhn",
+      "ar": "الدجاجة",
+      "example": "Das Huhn legt Eier."
+    },
+    {
+      "id": "b1_hase",
+      "article": "der",
+      "de": "Hase",
+      "ar": "الأرنب",
+      "example": "Der Hase springt schnell."
+    },
+    {
+      "id": "b1_reh",
+      "article": "das",
+      "de": "Reh",
+      "ar": "الغزال",
+      "example": "Das Reh steht am Waldrand."
+    },
+    {
+      "id": "b1_eichhoernchen",
+      "article": "das",
+      "de": "Eichhörnchen",
+      "ar": "السنجاب",
+      "example": "Das Eichhörnchen klettert auf den Baum."
+    },
+    {
+      "id": "b1_igel",
+      "article": "der",
+      "de": "Igel",
+      "ar": "القنفذ",
+      "example": "Der Igel rollt sich zusammen."
+    },
+    {
+      "id": "b1_schlange",
+      "article": "die",
+      "de": "Schlange",
+      "ar": "الثعبان",
+      "example": "Die Schlange liegt in der Sonne."
+    },
+    {
+      "id": "b1_frosch",
+      "article": "der",
+      "de": "Frosch",
+      "ar": "الضفدع",
+      "example": "Der Frosch sitzt am Teich."
+    },
+    {
+      "id": "b1_ameise",
+      "article": "die",
+      "de": "Ameise",
+      "ar": "النملة",
+      "example": "Die Ameise trägt ein Blatt."
+    },
+    {
+      "id": "b1_spinne",
+      "article": "die",
+      "de": "Spinne",
+      "ar": "العنكبوت",
+      "example": "Die Spinne baut ein Netz."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passiv mit Modalverb (muss gemacht werden)",
+      "explain_ar": "الـ Passiv مع Modalverb بيتكون من: Modalverb + Partizip II + werden. مثال: Der Müll muss getrennt werden. = لازم الزبالة تتفرز.",
+      "table": [
+        [
+          "الصيغة",
+          "المثال"
+        ],
+        [
+          "Präsens + Modalverb",
+          "Das muss gemacht werden."
+        ],
+        [
+          "Präteritum + Modalverb",
+          "Das musste gemacht werden."
+        ],
+        [
+          "Perfekt (Hilfsverb sein)",
+          "Das hat gemacht werden müssen."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Der Wald muss geschützt werden.",
+          "ar": "الغابة لازم تتحمي."
+        },
+        {
+          "de": "Der Müll darf nicht im Park liegen.",
+          "ar": "الزبالة ماينفعش تبقى في الحديقة."
+        }
+      ],
+      "tip_ar": "الـ werden في الآخر، والـ Modalverb بيتصرف زي أي Modalverb."
+    },
+    {
+      "title": "Bedingungssätze mit wenn (Konjunktiv II)",
+      "explain_ar": "لو عايز تتكلم عن حاجة لو حصلت: wenn + Konjunktiv II في الجملة الشرطية، والنتيجة بعدها بالـ Konjunktiv II كمان: Wenn ich Zeit hätte, würde ich wandern.",
+      "table": [
+        [
+          "الشرط",
+          "النتيجة"
+        ],
+        [
+          "Wenn ich Zeit hätte,",
+          "würde ich wandern."
+        ],
+        [
+          "Wenn es regnen würde,",
+          "bliebe ich zu Hause."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wenn wir mehr Bäume hätten, wäre die Luft besser.",
+          "ar": "لو عندنا شجر أكتر، الهوا كان هيبقى أحسن."
+        }
+      ],
+      "tip_ar": "لو الجملة الشرطية في الأول، الفعل اللي بعد الشرط بيكون في الآخر، والنتيجة فعلها في الموضع الثاني."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag im Park",
+    "text": "Am Sonntag sind wir im Nationalpark gewandert. Die Landschaft war wunderschön. Wir haben viele Vögel und einen Fuchs gesehen. Der Müll muss getrennt werden, deshalb haben wir eine Recyclingtonne benutzt. Wenn es mehr Parks gäbe, würde die Natur besser geschützt werden.",
+    "questions": [
+      {
+        "q": "Wohin sind sie gegangen?",
+        "options": [
+          "in den Nationalpark",
+          "in den Zoo",
+          "in den Garten"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Welches Tier haben sie gesehen?",
+        "options": [
+          "einen Bären",
+          "einen Fuchs",
+          "eine Katze"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was muss getrennt werden?",
+        "options": [
+          "das Wasser",
+          "die Blumen",
+          "der Müll"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das Tier muss ___ werden.",
+      "options": [
+        "geschützt",
+        "schützen",
+        "schützt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Wald ___ geschützt werden.",
+      "options": [
+        "müsste",
+        "muss",
+        "musste"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wenn ich Zeit ___, würde ich wandern.",
+      "options": [
+        "habe",
+        "hatte",
+        "hätte"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wenn es regnen ___, bliebe ich zu Hause.",
+      "options": [
+        "würde",
+        "wird",
+        "werde"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Vogel baut ein ___.",
+      "options": [
+        "Bett",
+        "Nest",
+        "Haus"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Umwelt braucht ___.",
+      "options": [
+        "Schützer",
+        "schützend",
+        "Schutz"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Fluss ___ durch die Stadt.",
+      "options": [
+        "fließt",
+        "fließen",
+        "fleißt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Viele Tierarten sind ___.",
+      "options": [
+        "gestorben",
+        "ausgestorben",
+        "aussterben"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ den Müll.",
+      "options": [
+        "trennst",
+        "getrennt",
+        "trenne"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Bienen sind sehr ___.",
+      "options": [
+        "wichtige",
+        "wichtig",
+        "wichtigen"
+      ],
+      "answer": 1
+    }
+  ]
+}

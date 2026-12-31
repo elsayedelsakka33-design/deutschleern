@@ -1,0 +1,530 @@
+{
+  "id": "b1_nachrichten",
+  "level": "B1",
+  "title": "Nachrichten und Meinung",
+  "source": "original",
+  "lessons": [
+    "Zeitung und Fernsehen",
+    "Politik und Meinungen",
+    "Argumente austauschen"
+  ],
+  "words": [
+    {
+      "id": "b1_nachrichtenlage",
+      "article": "die",
+      "de": "Nachrichtenlage",
+      "ar": "الوضع الإخباري",
+      "example": "Die Nachrichtenlage ist unklar."
+    },
+    {
+      "id": "b1_zeitschrift",
+      "article": "die",
+      "de": "Zeitschrift",
+      "ar": "المجلة",
+      "example": "Die Zeitschrift ist sehr beliebt."
+    },
+    {
+      "id": "b1_artikel",
+      "article": "der",
+      "de": "Artikel",
+      "ar": "المقال",
+      "example": "Der Artikel ist interessant."
+    },
+    {
+      "id": "b1_journalist",
+      "article": "der",
+      "de": "Journalist",
+      "ar": "الصحفي",
+      "example": "Der Journalist schreibt einen Bericht."
+    },
+    {
+      "id": "b1_journalistin",
+      "article": "die",
+      "de": "Journalistin",
+      "ar": "الصحفية",
+      "example": "Die Journalistin stellt Fragen."
+    },
+    {
+      "id": "b1_redaktion",
+      "article": "die",
+      "de": "Redaktion",
+      "ar": "هيئة التحرير",
+      "example": "Die Redaktion sitzt im Zentrum."
+    },
+    {
+      "id": "b1_meldung",
+      "article": "die",
+      "de": "Meldung",
+      "ar": "الخبر القصير",
+      "example": "Die Meldung kam am Morgen."
+    },
+    {
+      "id": "b1_reportage",
+      "article": "die",
+      "de": "Reportage",
+      "ar": "التحقيق الصحفي",
+      "example": "Die Reportage war spannend."
+    },
+    {
+      "id": "b1_interview",
+      "article": "das",
+      "de": "Interview",
+      "ar": "المقابلة (الصحفية)",
+      "example": "Das Interview dauerte eine Stunde."
+    },
+    {
+      "id": "b1_kommentar",
+      "article": "der",
+      "de": "Kommentar",
+      "ar": "التعليق / الرأي",
+      "example": "Der Kommentar ist sehr kritisch."
+    },
+    {
+      "id": "b1_schlagzeile",
+      "article": "die",
+      "de": "Schlagzeile",
+      "ar": "العنوان الرئيسي",
+      "example": "Die Schlagzeile ist groß."
+    },
+    {
+      "id": "b1_quelle",
+      "article": "die",
+      "de": "Quelle",
+      "ar": "المصدر",
+      "example": "Die Quelle ist glaubwürdig."
+    },
+    {
+      "id": "b1_sender",
+      "article": "der",
+      "de": "Sender",
+      "ar": "القناة",
+      "example": "Der Sender zeigt Nachrichten."
+    },
+    {
+      "id": "b1_moderator",
+      "article": "der",
+      "de": "Moderator",
+      "ar": "المذيع",
+      "example": "Der Moderator ist sehr bekannt."
+    },
+    {
+      "id": "b1_politiker",
+      "article": "der",
+      "de": "Politiker",
+      "ar": "السياسي",
+      "example": "Der Politiker hält eine Rede."
+    },
+    {
+      "id": "b1_politikerin",
+      "article": "die",
+      "de": "Politikerin",
+      "ar": "السياسية",
+      "example": "Die Politikerin spricht im Parlament."
+    },
+    {
+      "id": "b1_minister",
+      "article": "der",
+      "de": "Minister",
+      "ar": "الوزير",
+      "example": "Der Minister kommt morgen."
+    },
+    {
+      "id": "b1_regierung",
+      "article": "die",
+      "de": "Regierung",
+      "ar": "الحكومة",
+      "example": "Die Regierung plant neue Gesetze."
+    },
+    {
+      "id": "b1_parlament",
+      "article": "das",
+      "de": "Parlament",
+      "ar": "البرلمان",
+      "example": "Das Parlament stimmt ab."
+    },
+    {
+      "id": "b1_abgeordnete",
+      "article": "der",
+      "de": "Abgeordnete",
+      "ar": "النائب",
+      "example": "Der Abgeordnete spricht über das Thema."
+    },
+    {
+      "id": "b1_wahlkampf",
+      "article": "der",
+      "de": "Wahlkampf",
+      "ar": "الحملة الانتخابية",
+      "example": "Der Wahlkampf ist sehr laut."
+    },
+    {
+      "id": "b1_umfrage",
+      "article": "die",
+      "de": "Umfrage",
+      "ar": "الاستطلاع",
+      "example": "Die Umfrage zeigt neue Zahlen."
+    },
+    {
+      "id": "b1_skepsis",
+      "article": "die",
+      "de": "Skepsis",
+      "ar": "الشك",
+      "example": "Ich habe Skepsis gegenüber dem Plan."
+    },
+    {
+      "id": "b1_skeptisch",
+      "de": "skeptisch",
+      "ar": "متشكك",
+      "example": "Ich bin skeptisch."
+    },
+    {
+      "id": "b1_kritik",
+      "article": "die",
+      "de": "Kritik",
+      "ar": "النقد",
+      "example": "Die Kritik war hart."
+    },
+    {
+      "id": "b1_kritisieren",
+      "de": "kritisieren",
+      "ar": "ينتقد",
+      "example": "Die Opposition kritisiert die Regierung."
+    },
+    {
+      "id": "b1_zustimmung",
+      "article": "die",
+      "de": "Zustimmung",
+      "ar": "الموافقة",
+      "example": "Die Zustimmung kam schnell."
+    },
+    {
+      "id": "b1_ablehnung",
+      "article": "die",
+      "de": "Ablehnung",
+      "ar": "الرفض",
+      "example": "Die Ablehnung war deutlich."
+    },
+    {
+      "id": "b1_stellung_nehmen",
+      "de": "Stellung nehmen",
+      "ar": "يعلّق على",
+      "example": "Der Sprecher nahm zu dem Thema Stellung."
+    },
+    {
+      "id": "b1_behauptung",
+      "article": "die",
+      "de": "Behauptung",
+      "ar": "الادعاء",
+      "example": "Die Behauptung ist falsch."
+    },
+    {
+      "id": "b1_behaupten",
+      "de": "behaupten",
+      "ar": "يدّعي",
+      "example": "Er behauptet, er habe das nicht gesagt."
+    },
+    {
+      "id": "b1_geruecht",
+      "article": "das",
+      "de": "Gerücht",
+      "ar": "الشائعة",
+      "example": "Das Gerücht ist nicht wahr."
+    },
+    {
+      "id": "b1_tatsache",
+      "article": "die",
+      "de": "Tatsache",
+      "ar": "الحقيقة (واقعة)",
+      "example": "Das ist eine Tatsache."
+    },
+    {
+      "id": "b1_wahrheit",
+      "article": "die",
+      "de": "Wahrheit",
+      "ar": "الحقيقة",
+      "example": "Die Wahrheit kommt ans Licht."
+    },
+    {
+      "id": "b1_luege",
+      "article": "die",
+      "de": "Lüge",
+      "ar": "الكذبة",
+      "example": "Die Lüge hat viele Folgen."
+    },
+    {
+      "id": "b1_fehlinformation",
+      "article": "die",
+      "de": "Fehlinformation",
+      "ar": "المعلومة الخاطئة",
+      "example": "Die Fehlinformation verbreitet sich schnell."
+    },
+    {
+      "id": "b1_information",
+      "article": "die",
+      "de": "Information",
+      "ar": "المعلومة",
+      "example": "Die Information ist wichtig."
+    },
+    {
+      "id": "b1_informieren",
+      "de": "informieren",
+      "ar": "يعرّف / يبلغ",
+      "example": "Die Zeitung informiert über die Wahl."
+    },
+    {
+      "id": "b1_veroeffentlichen",
+      "de": "veröffentlichen",
+      "ar": "ينشر",
+      "example": "Die Firma veröffentlicht den Bericht."
+    },
+    {
+      "id": "b1_veroeffentlichung",
+      "article": "die",
+      "de": "Veröffentlichung",
+      "ar": "النشر",
+      "example": "Die Veröffentlichung war am Montag."
+    },
+    {
+      "id": "b1_berichten",
+      "de": "berichten",
+      "ar": "يخبر / يروي",
+      "example": "Er berichtet über den Unfall."
+    },
+    {
+      "id": "b1_hintergrund",
+      "article": "der",
+      "de": "Hintergrund",
+      "ar": "الخلفية",
+      "example": "Der Hintergrund ist interessant."
+    },
+    {
+      "id": "b1_thema",
+      "article": "das",
+      "de": "Thema",
+      "ar": "الموضوع",
+      "example": "Das Thema ist sehr aktuell."
+    },
+    {
+      "id": "b1_pressekonferenz",
+      "article": "die",
+      "de": "Pressekonferenz",
+      "ar": "المؤتمر الصحفي",
+      "example": "Die Pressekonferenz beginnt um zehn."
+    },
+    {
+      "id": "b1_reform",
+      "article": "die",
+      "de": "Reform",
+      "ar": "الإصلاح",
+      "example": "Die Reform ist umstritten."
+    },
+    {
+      "id": "b1_debatte",
+      "article": "die",
+      "de": "Debatte",
+      "ar": "المناقشة",
+      "example": "Die Debatte war lebhaft."
+    },
+    {
+      "id": "b1_aktuell",
+      "de": "aktuell",
+      "ar": "حديث / جاري",
+      "example": "Die Nachrichten sind aktuell."
+    },
+    {
+      "id": "b1_nachrichtenagentur",
+      "article": "die",
+      "de": "Nachrichtenagentur",
+      "ar": "وكالة الأنباء",
+      "example": "Die Nachrichtenagentur meldet das Ergebnis."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Indirekte Rede (Konjunktiv I، للتعرف عليه)",
+      "explain_ar": "عشان ننقل كلام حد من غير ما نقتبس حرفيًا، بنستخدم Konjunktiv I. أغلب الوقت بنعرفه من الصيغ زي habe وsei وkomme. في الكلام اليومي غالبًا بنستخدم Konjunktiv II أو Indikativ بدلها.",
+      "table": [
+        [
+          "الكلام الأصلي",
+          "الكلام المنقول"
+        ],
+        [
+          "„Ich habe keine Zeit.“",
+          "Er sagt, er habe keine Zeit."
+        ],
+        [
+          "„Ich bin müde.“",
+          "Sie sagt, sie sei müde."
+        ],
+        [
+          "„Ich komme morgen.“",
+          "Er sagt, er komme morgen."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Der Minister sagt, er werde die Gesetze ändern.",
+          "ar": "الوزير بيقول إنه هيغيّر القوانين."
+        }
+      ],
+      "tip_ar": "في الأخبار والكتابة الرسمية بنستخدم Konjunktiv I، والأهم تعرف تفهمه لما تقراه."
+    },
+    {
+      "title": "الحجج (einerseits … andererseits، zwar … aber)",
+      "explain_ar": "عشان نعرض رأيين أو نقول صح ولكن: einerseits … andererseits = من ناحية … ومن ناحية، zwar … aber = صحيح … لكن، nicht nur … sondern auch = مش بس … لكن كمان.",
+      "table": [
+        [
+          "الأداة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "einerseits … andererseits",
+          "من ناحية … ومن ناحية",
+          "Einerseits ist es teuer, andererseits praktisch."
+        ],
+        [
+          "zwar … aber",
+          "صحيح … لكن",
+          "Das Auto ist zwar teuer, aber sicher."
+        ],
+        [
+          "nicht nur … sondern auch",
+          "مش بس … لكن كمان",
+          "Es ist nicht nur billig, sondern auch gut."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich bin zwar skeptisch, aber ich höre zu.",
+          "ar": "أنا صحيح متشكك، لكن باسمع."
+        }
+      ],
+      "tip_ar": "لما تكتب رأي، استخدم الأدوات دي عشان الكلام يبقى مترابط."
+    }
+  ],
+  "reading": {
+    "title": "Nachrichten am Morgen",
+    "text": "Heute Morgen habe ich die Nachrichten gelesen. Der Minister sagt, er werde die Gesetze ändern. Einerseits finde ich das gut, andererseits bin ich skeptisch. Die Zeitung schreibt, dass die Preise gestiegen sind. Nicht nur die Politik, sondern auch die Wirtschaft ist im Gespräch.",
+    "questions": [
+      {
+        "q": "Was hat die Person heute Morgen gemacht?",
+        "options": [
+          "Sie hat Sport gemacht.",
+          "Sie hat Nachrichten gelesen.",
+          "Sie hat gekocht."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was sagt der Minister?",
+        "options": [
+          "Er wird die Gesetze ändern.",
+          "Er geht in Urlaub.",
+          "Er hat keine Zeit."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was ist im Gespräch?",
+        "options": [
+          "nur das Wetter",
+          "nur die Politik",
+          "die Politik und die Wirtschaft"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Er sagt, er ___ keine Zeit.",
+      "options": [
+        "habe",
+        "hat",
+        "haben"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie sagt, sie ___ müde.",
+      "options": [
+        "ist",
+        "sei",
+        "bin"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Einerseits ist das Auto teuer, ___ ist es praktisch.",
+      "options": [
+        "aber",
+        "zwar",
+        "andererseits"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Auto ist ___ teuer, aber sehr sicher.",
+      "options": [
+        "zwar",
+        "nur",
+        "weder"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Es ist nicht nur billig, ___ auch gut.",
+      "options": [
+        "aber",
+        "sondern",
+        "oder"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Nachricht ___ in der Zeitung gestanden.",
+      "options": [
+        "hat",
+        "wird",
+        "ist"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Zeitung ___ jeden Tag um sechs Uhr.",
+      "options": [
+        "erscheint",
+        "erscheinen",
+        "erscheinst"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Laut dem Bericht ___ die Preise gestiegen.",
+      "options": [
+        "haben",
+        "sind",
+        "werden"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Politikerin hat ___ Stellung genommen.",
+      "options": [
+        "sich",
+        "für",
+        "zu"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Meinung ___ eine wichtige Rolle.",
+      "options": [
+        "spielen",
+        "spielt",
+        "spielst"
+      ],
+      "answer": 1
+    }
+  ]
+}

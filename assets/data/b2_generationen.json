@@ -1,0 +1,656 @@
+{
+  "id": "b2_generationen",
+  "level": "B2",
+  "title": "Familie und Generationen",
+  "source": "original",
+  "lessons": [
+    "Zusammenleben der Generationen",
+    "Erziehung und Jugend",
+    "Erbe und Erinnerung"
+  ],
+  "words": [
+    {
+      "id": "b2_generationenkonflikt",
+      "article": "der",
+      "de": "Generationenkonflikt",
+      "ar": "الصراع بين الأجيال",
+      "example": "Der Generationenkonflikt ist oft ein Missverständnis."
+    },
+    {
+      "id": "b2_mehrgenerationenhaus",
+      "article": "das",
+      "de": "Mehrgenerationenhaus",
+      "ar": "بيت متعدد الأجيال",
+      "example": "Im Mehrgenerationenhaus leben Jung und Alt zusammen."
+    },
+    {
+      "id": "b2_generationenwechsel",
+      "article": "der",
+      "de": "Generationenwechsel",
+      "ar": "تغيير الأجيال",
+      "example": "Der Generationenwechsel im Betrieb verlief reibungslos."
+    },
+    {
+      "id": "b2_urgrossvater",
+      "article": "der",
+      "de": "Urgroßvater",
+      "ar": "الجد الكبير",
+      "example": "Mein Urgroßvater kam aus Polen."
+    },
+    {
+      "id": "b2_urgrossmutter",
+      "article": "die",
+      "de": "Urgroßmutter",
+      "ar": "الجدة الكبيرة",
+      "example": "Die Urgroßmutter erzählt gern Geschichten."
+    },
+    {
+      "id": "b2_enkelkind",
+      "article": "das",
+      "de": "Enkelkind",
+      "ar": "الحفيد (طفل)",
+      "example": "Das Enkelkind lernt gerade laufen."
+    },
+    {
+      "id": "b2_elternteil",
+      "article": "der",
+      "de": "Elternteil",
+      "ar": "أحد الوالدين",
+      "example": "Jeder Elternteil trägt Verantwortung."
+    },
+    {
+      "id": "b2_erzieher",
+      "article": "der",
+      "de": "Erzieher",
+      "ar": "المربّي",
+      "example": "Der Erzieher spielt mit den Kindern."
+    },
+    {
+      "id": "b2_erzieherin",
+      "article": "die",
+      "de": "Erzieherin",
+      "ar": "المربية",
+      "example": "Die Erzieherin kennt jedes Kind."
+    },
+    {
+      "id": "b2_pubertaet",
+      "article": "die",
+      "de": "Pubertät",
+      "ar": "البلوغ / المراهقة",
+      "example": "Die Pubertät kann für Eltern schwierig sein."
+    },
+    {
+      "id": "b2_jugendliche",
+      "article": "der",
+      "de": "Jugendliche",
+      "ar": "المراهق",
+      "example": "Der Jugendliche hört laute Musik."
+    },
+    {
+      "id": "b2_senior",
+      "article": "der",
+      "de": "Senior",
+      "ar": "كبير السن",
+      "example": "Der Senior macht jeden Morgen einen Spaziergang."
+    },
+    {
+      "id": "b2_seniorin",
+      "article": "die",
+      "de": "Seniorin",
+      "ar": "كبيرة السن",
+      "example": "Die Seniorin lernt im Internet-Kurs."
+    },
+    {
+      "id": "b2_altersheim",
+      "article": "das",
+      "de": "Altersheim",
+      "ar": "دار المسنين",
+      "example": "Das Altersheim liegt in der Nähe des Parks."
+    },
+    {
+      "id": "b2_pflegebeduerftigkeit",
+      "article": "die",
+      "de": "Pflegebedürftigkeit",
+      "ar": "الحاجة للرعاية",
+      "example": "Die Pflegebedürftigkeit nimmt im Alter zu."
+    },
+    {
+      "id": "b2_pflegedienst",
+      "article": "der",
+      "de": "Pflegedienst",
+      "ar": "خدمة الرعاية المنزلية",
+      "example": "Der Pflegedienst kommt zweimal am Tag."
+    },
+    {
+      "id": "b2_pflegekraft",
+      "article": "die",
+      "de": "Pflegekraft",
+      "ar": "موظف الرعاية",
+      "example": "Die Pflegekraft arbeitet im Schichtdienst."
+    },
+    {
+      "id": "b2_erbe",
+      "article": "das",
+      "de": "Erbe",
+      "ar": "الإرث",
+      "example": "Das Erbe der Familie ist groß."
+    },
+    {
+      "id": "b2_erbschaft",
+      "article": "die",
+      "de": "Erbschaft",
+      "ar": "الميراث",
+      "example": "Die Erbschaft wurde gerecht verteilt."
+    },
+    {
+      "id": "b2_nachlass",
+      "article": "der",
+      "de": "Nachlass",
+      "ar": "التركة",
+      "example": "Der Nachlass umfasst ein Haus und Bilder."
+    },
+    {
+      "id": "b2_familiengeschichte",
+      "article": "die",
+      "de": "Familiengeschichte",
+      "ar": "تاريخ العائلة",
+      "example": "Die Familiengeschichte ist sehr spannend."
+    },
+    {
+      "id": "b2_stammbaum",
+      "article": "der",
+      "de": "Stammbaum",
+      "ar": "الشجرة العائلية",
+      "example": "Der Stammbaum zeigt alle Verwandten."
+    },
+    {
+      "id": "b2_vorfahr",
+      "article": "der",
+      "de": "Vorfahr",
+      "ar": "السلف",
+      "example": "Unsere Vorfahren lebten auf dem Land."
+    },
+    {
+      "id": "b2_nachfahr",
+      "article": "der",
+      "de": "Nachfahr",
+      "ar": "الخلف / السليل",
+      "example": "Die Nachfahren kennen die Geschichte nicht mehr."
+    },
+    {
+      "id": "b2_rueckblick",
+      "article": "der",
+      "de": "Rückblick",
+      "ar": "النظرة إلى الوراء",
+      "example": "Im Rückblick war die Entscheidung richtig."
+    },
+    {
+      "id": "b2_lebenserfahrung",
+      "article": "die",
+      "de": "Lebenserfahrung",
+      "ar": "الخبرة الحياتية",
+      "example": "Die Lebenserfahrung der Großeltern ist wertvoll."
+    },
+    {
+      "id": "b2_rolle",
+      "article": "die",
+      "de": "Rolle",
+      "ar": "الدور",
+      "example": "Die Rolle der Mutter hat sich verändert."
+    },
+    {
+      "id": "b2_rollenbild",
+      "article": "das",
+      "de": "Rollenbild",
+      "ar": "الصورة النمطية للدور",
+      "example": "Das Rollenbild hat sich in den letzten Jahrzehnten verändert."
+    },
+    {
+      "id": "b2_gleichaltrige",
+      "article": "die",
+      "de": "Gleichaltrige",
+      "ar": "الأقران",
+      "example": "Die Gleichaltrigen spielen eine große Rolle."
+    },
+    {
+      "id": "b2_lebensabschnitt",
+      "article": "das",
+      "de": "Lebensabschnitt",
+      "ar": "مرحلة من الحياة",
+      "example": "Die Pubertät ist ein wichtiger Lebensabschnitt."
+    },
+    {
+      "id": "b2_jugendzeit",
+      "article": "die",
+      "de": "Jugendzeit",
+      "ar": "سنوات الشباب",
+      "example": "Die Jugendzeit war voller Abenteuer."
+    },
+    {
+      "id": "b2_erwachsenwerden",
+      "article": "das",
+      "de": "Erwachsenwerden",
+      "ar": "النضج",
+      "example": "Das Erwachsenwerden bringt neue Pflichten."
+    },
+    {
+      "id": "b2_familienplanung",
+      "article": "die",
+      "de": "Familienplanung",
+      "ar": "تنظيم الأسرة",
+      "example": "Die Familienplanung ist eine persönliche Entscheidung."
+    },
+    {
+      "id": "b2_kinderwunsch",
+      "article": "der",
+      "de": "Kinderwunsch",
+      "ar": "الرغبة في الإنجاب",
+      "example": "Der Kinderwunsch ist bei jungen Paaren unterschiedlich."
+    },
+    {
+      "id": "b2_elternzeit",
+      "article": "die",
+      "de": "Elternzeit",
+      "ar": "إجازة الوالدين",
+      "example": "Die Elternzeit kann zwischen beiden aufgeteilt werden."
+    },
+    {
+      "id": "b2_kita",
+      "article": "die",
+      "de": "Kita",
+      "ar": "الحضانة",
+      "example": "Die Kita öffnet um sieben Uhr."
+    },
+    {
+      "id": "b2_schulweg",
+      "article": "der",
+      "de": "Schulweg",
+      "ar": "طريق المدرسة",
+      "example": "Der Schulweg ist fünf Minuten lang."
+    },
+    {
+      "id": "b2_betreuung",
+      "article": "die",
+      "de": "Betreuung",
+      "ar": "الرعاية",
+      "example": "Die Betreuung der Kinder ist organisiert."
+    },
+    {
+      "id": "b2_familienmitglied",
+      "article": "das",
+      "de": "Familienmitglied",
+      "ar": "فرد من العائلة",
+      "example": "Jedes Familienmitglied hilft im Haushalt."
+    },
+    {
+      "id": "b2_schwiegersohn",
+      "article": "der",
+      "de": "Schwiegersohn",
+      "ar": "صهر (زوج البنت)",
+      "example": "Der Schwiegersohn kommt aus Hamburg."
+    },
+    {
+      "id": "b2_aufwachsen",
+      "de": "aufwachsen",
+      "ar": "يكبر / ينشأ",
+      "example": "Sie ist auf dem Land aufgewachsen."
+    },
+    {
+      "id": "b2_erben",
+      "de": "erben",
+      "ar": "يرث",
+      "example": "Er hat das Haus von seinem Vater geerbt."
+    },
+    {
+      "id": "b2_vererben",
+      "de": "vererben",
+      "ar": "يورّث",
+      "example": "Sie vererbt ihren Schmuck der Tochter."
+    },
+    {
+      "id": "b2_erziehen",
+      "de": "erziehen",
+      "ar": "يربي",
+      "example": "Die Eltern erziehen ihre Kinder gemeinsam."
+    },
+    {
+      "id": "b2_stammen",
+      "de": "stammen",
+      "ar": "ينحدر من",
+      "example": "Ihre Familie stammt aus Ägypten."
+    },
+    {
+      "id": "b2_sich_erinnern_an",
+      "de": "sich erinnern an",
+      "ar": "يتذكر",
+      "example": "Er erinnert sich an seine Kindheit."
+    },
+    {
+      "id": "b2_grossfamilie",
+      "article": "die",
+      "de": "Großfamilie",
+      "ar": "العائلة الكبيرة",
+      "example": "Die Großfamilie traf sich zum Fest."
+    },
+    {
+      "id": "b2_stiefvater",
+      "article": "der",
+      "de": "Stiefvater",
+      "ar": "زوج الأم (أب بالتبني)",
+      "example": "Der Stiefvater kam mit neun Jahren in die Familie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Präpositionalobjekte mit Nebensatz (sich darauf verlassen، dass …)",
+      "explain_ar": "بعض الأفعال بتاخد حرف جر وبعده شيء، والشيء ده ممكن يكون جملة فرعية بـ dass أو zu. في الجملة الرئيسية بنحط da + حرف الجر (darauf، damit، daran)، وبعدين الجملة الفرعية: Ich verlasse mich darauf, dass du kommst.",
+      "examples": [
+        {
+          "de": "Ich verlasse mich darauf, dass meine Eltern helfen.",
+          "ar": "أنا واثق إن أهلي هيساعدوا."
+        },
+        {
+          "de": "Sie denkt daran, dass sie ihre Mutter besuchen muss.",
+          "ar": "هي بتفكر إنها لازم تزور أمها."
+        },
+        {
+          "de": "Er freut sich darüber, dass er Großvater wird.",
+          "ar": "هو فرحان إنه هيبقى جدو."
+        }
+      ],
+      "table": [
+        [
+          "الفعل",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "sich verlassen auf",
+          "auf → darauf",
+          "Ich verlasse mich darauf, dass …"
+        ],
+        [
+          "denken an",
+          "an → daran",
+          "Sie denkt daran, dass …"
+        ],
+        [
+          "sich freuen über",
+          "über → darüber",
+          "Er freut sich darüber, dass …"
+        ]
+      ],
+      "tip_ar": "الفعل اللي بيتبع حرف الجر ثابت، واللي بيتبع dass بيكون بعد darauf/daran/darüber."
+    },
+    {
+      "title": "Nomen mit festen Präpositionen (die Angst vor، das Interesse an، die Bereitschaft zu)",
+      "explain_ar": "فيه أسماء بتاخد حرف جر ثابت، زي die Angst vor (الخوف من)، das Interesse an (الاهتمام بـ)، die Bereitschaft zu (الاستعداد لـ)، der Anspruch auf (الحق في). ولازم تحفظ كل تركيبة معاها.",
+      "examples": [
+        {
+          "de": "Viele Eltern haben Angst vor dem Älterwerden.",
+          "ar": "كتير من الأهل عندهم خوف من التقدم في السن."
+        },
+        {
+          "de": "Die Jugend zeigt großes Interesse an Technik.",
+          "ar": "الشباب بيبان عندهم اهتمام كبير بالتكنولوجيا."
+        },
+        {
+          "de": "Er zeigt die Bereitschaft zu helfen.",
+          "ar": "هو بيبين استعداده للمساعدة."
+        }
+      ],
+      "table": [
+        [
+          "الاسم",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "die Angst",
+          "vor + Dativ",
+          "Angst vor dem Alleinsein"
+        ],
+        [
+          "das Interesse",
+          "an + Dativ",
+          "Interesse an Musik"
+        ],
+        [
+          "die Bereitschaft",
+          "zu + Infinitiv",
+          "Bereitschaft zu helfen"
+        ],
+        [
+          "der Anspruch",
+          "auf + Akkusativ",
+          "Anspruch auf Elternzeit"
+        ]
+      ],
+      "tip_ar": "الحالة بعد حرف الجر بتتحدد من الحرف نفسه، فاحفظ التركيبة كاملة مع حرف الجر."
+    }
+  ],
+  "reading": {
+    "title": "Drei Generationen, eine Familie",
+    "text": "In vielen deutschen Familien leben heute drei Generationen nicht mehr unter einem Dach, doch der Kontakt ist oft enger, als man vermutet. Eine große Familienstudie zeigt, dass Großeltern, Eltern und Kinder sich im Durchschnitt mehrmals pro Woche sehen oder miteinander telefonieren. Die Soziologin Anna Berger erklärt, dass Familien heute weniger hierarchisch organisiert sind als früher. Junge Erwachsene suchen den Rat ihrer Eltern, aber sie treffen ihre Entscheidungen meist selbst. Konflikte entstehen dennoch regelmäßig, besonders bei Erziehungsfragen, bei Geld oder bei der Pflege der Großeltern. Berger rät, die Aufgaben frühzeitig gemeinsam zu verteilen, damit nicht eine einzige Person die ganze Last trägt. Gerade Frauen übernehmen häufig den größten Teil der Pflege, und das führt auf Dauer zu Erschöpfung. Ein weiteres Thema ist die Erbschaft, über die viele Familien ungern sprechen, obwohl klare Absprachen Streit vorbeugen können. Berger betont, dass Großeltern als Quelle von Erfahrung gelten und dass Jüngere ihnen zuhören sollten. Wer es schafft, Respekt und Offenheit auf beiden Seiten zu pflegen, erlebt die Familie oft als starke Stütze im Alltag.",
+    "questions": [
+      {
+        "q": "Was zeigt die Familienstudie?",
+        "options": [
+          "Generationen bleiben trotz getrennter Wohnungen oft in engem Kontakt.",
+          "Junge Familien wohnen meist bei den Großeltern.",
+          "Die meisten Familien haben den Kontakt abgebrochen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie beschreibt Anna Berger die heutigen Familien?",
+        "options": [
+          "Sie sind strenger organisiert als früher.",
+          "Sie sind weniger hierarchisch, junge Erwachsene treffen ihre Entscheidungen meist selbst.",
+          "Die Eltern bestimmen alle Entscheidungen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann entstehen laut Text besonders häufig Konflikte?",
+        "options": [
+          "Bei Urlaubsplanung und Hobbys.",
+          "Bei der Wahl des Wohnortes der Kinder.",
+          "Bei Erziehung, Geld oder der Pflege der Großeltern."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was rät Berger bei der Pflege?",
+        "options": [
+          "Die Aufgaben frühzeitig gemeinsam zu verteilen.",
+          "Die Pflege einer einzigen Person zu überlassen.",
+          "Die Pflege komplett an Fremde abzugeben."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum ist das Thema Erbschaft schwierig?",
+        "options": [
+          "Erbschaften sind in Deutschland verboten.",
+          "Viele Familien sprechen ungern darüber, obwohl klare Absprachen helfen.",
+          "Erbschaften betreffen nur sehr reiche Familien."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich verlasse mich darauf, ___ du kommst.",
+      "options": [
+        "dass",
+        "ob",
+        "wenn"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie denkt daran, ___ sie ihre Mutter besuchen muss.",
+      "options": [
+        "wenn",
+        "dass",
+        "damit"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er freut sich darüber, ___ er Großvater wird.",
+      "options": [
+        "ob",
+        "weil",
+        "dass"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Viele Eltern haben Angst ___ dem Älterwerden.",
+      "options": [
+        "vor",
+        "über",
+        "auf"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Jugend zeigt großes Interesse ___ Technik.",
+      "options": [
+        "auf",
+        "an",
+        "für"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er zeigt die Bereitschaft ___ helfen.",
+      "options": [
+        "um",
+        "für",
+        "zu"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie ist auf dem Land ___.",
+      "options": [
+        "aufgewachsen",
+        "aufgewachst",
+        "aufwachsen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er hat das Haus von seinem Vater ___.",
+      "options": [
+        "erbt",
+        "geerbt",
+        "erben"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Tochter ___ sich um ihre Mutter.",
+      "options": [
+        "kümmern",
+        "kümmerte",
+        "kümmert"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ___ bringt neue Pflichten.",
+      "options": [
+        "erwachsen",
+        "Erwachsenwerden",
+        "erwachsene"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Familie am Sonntagstisch",
+    "type": "Dialog",
+    "segments": [
+      {
+        "s": "Mutter Elif",
+        "t": "Papa, du hast schon wieder nur die halbe Suppe gegessen. Geht es dir nicht gut?"
+      },
+      {
+        "s": "Großvater Hasan",
+        "t": "Doch, doch. Ich bin nur müde. Die Nachbarn haben letzte Woche wieder den ganzen Abend Lärm gemacht."
+      },
+      {
+        "s": "Tochter Lena",
+        "t": "Opa, du wohnst seit einem Jahr allein. Vielleicht solltest du mal mit uns darüber reden, ob du nicht lieber in die Nähe von uns ziehst."
+      },
+      {
+        "s": "Großvater Hasan",
+        "t": "Ich habe hier meinen Garten und meine Freunde. Ich will nicht alles aufgeben, nur weil ihr euch Sorgen macht."
+      },
+      {
+        "s": "Mutter Elif",
+        "t": "Niemand will dir etwas wegnehmen. Aber wir wechseln uns bei den Besuchen ab, und das ist für alle anstrengend. Außerdem sollten wir die Pflege nicht nur mir überlassen."
+      },
+      {
+        "s": "Tochter Lena",
+        "t": "Ich kann jeden zweiten Samstag kommen und die Einkäufe machen. Vielleicht kann Mama am Mittwoch den Arzt begleiten."
+      },
+      {
+        "s": "Großvater Hasan",
+        "t": "Gut, machen wir es so. Aber ich möchte, dass wir auch über etwas anderes reden. Ich erzähle euch morgen von Istanbul, wie es damals war."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Warum isst Großvater Hasan nur die halbe Suppe?",
+        "options": [
+          "Er ist müde, weil die Nachbarn nachts laut waren.",
+          "Ihm schmeckt die Suppe nicht.",
+          "Er hat schon bei den Nachbarn gegessen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was schlägt Lena vor?",
+        "options": [
+          "Dass er ins Altersheim geht.",
+          "Dass er seinen Garten verkauft.",
+          "Dass Großvater in die Nähe der Familie zieht."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum will Hasan nicht umziehen?",
+        "options": [
+          "Die Wohnung der Familie ist zu klein.",
+          "Er hat seinen Garten und seine Freunde hier.",
+          "Der Arzt wohnt in der Nähe."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was stört die Mutter an der Situation?",
+        "options": [
+          "Die Familie besucht ihn zu selten.",
+          "Die Einkäufe sind zu teuer.",
+          "Die Besuche sind anstrengend, und die Pflege liegt zu sehr bei ihr."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was hat Lena angeboten?",
+        "options": [
+          "Jeden Tag im Garten zu arbeiten.",
+          "Jeden zweiten Samstag die Einkäufe zu machen.",
+          "Die Miete für Großvater zu bezahlen."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

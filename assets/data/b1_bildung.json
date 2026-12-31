@@ -1,0 +1,539 @@
+{
+  "id": "b1_bildung",
+  "level": "B1",
+  "title": "Bildung und Lernen",
+  "source": "original",
+  "lessons": [
+    "Schule und Fächer",
+    "Prüfungen und Noten",
+    "Studium und Wissen"
+  ],
+  "words": [
+    {
+      "id": "b1_lehrplan",
+      "article": "der",
+      "de": "Lehrplan",
+      "ar": "المنهج الدراسي",
+      "example": "Der Lehrplan ist neu."
+    },
+    {
+      "id": "b1_fach",
+      "article": "das",
+      "de": "Fach",
+      "ar": "المادة الدراسية",
+      "example": "Mein Lieblingsfach ist Geschichte."
+    },
+    {
+      "id": "b1_mathematik",
+      "article": "die",
+      "de": "Mathematik",
+      "ar": "الرياضيات",
+      "example": "Mathematik ist schwer für mich."
+    },
+    {
+      "id": "b1_physik",
+      "article": "die",
+      "de": "Physik",
+      "ar": "الفيزياء",
+      "example": "Physik ist sehr interessant."
+    },
+    {
+      "id": "b1_chemie",
+      "article": "die",
+      "de": "Chemie",
+      "ar": "الكيمياء",
+      "example": "In Chemie haben wir ein Experiment gemacht."
+    },
+    {
+      "id": "b1_biologie",
+      "article": "die",
+      "de": "Biologie",
+      "ar": "علم الأحياء",
+      "example": "Biologie hat viele Themen."
+    },
+    {
+      "id": "b1_geschichte",
+      "article": "die",
+      "de": "Geschichte",
+      "ar": "التاريخ",
+      "example": "Geschichte ist mein Lieblingsfach."
+    },
+    {
+      "id": "b1_erdkunde",
+      "article": "die",
+      "de": "Erdkunde",
+      "ar": "الجغرافيا",
+      "example": "Erdkunde lernen wir am Montag."
+    },
+    {
+      "id": "b1_pruefen",
+      "de": "prüfen",
+      "ar": "يمتحن / يفحص",
+      "example": "Der Lehrer prüft unser Wissen."
+    },
+    {
+      "id": "b1_klassenarbeit",
+      "article": "die",
+      "de": "Klassenarbeit",
+      "ar": "الامتحان الشهري",
+      "example": "Die Klassenarbeit ist morgen."
+    },
+    {
+      "id": "b1_stipendium",
+      "article": "das",
+      "de": "Stipendium",
+      "ar": "المنحة الدراسية",
+      "example": "Sie hat ein Stipendium bekommen."
+    },
+    {
+      "id": "b1_hochschule",
+      "article": "die",
+      "de": "Hochschule",
+      "ar": "المعهد العالي",
+      "example": "Die Hochschule ist in der Stadt."
+    },
+    {
+      "id": "b1_fakultaet",
+      "article": "die",
+      "de": "Fakultät",
+      "ar": "الكلية",
+      "example": "Ich studiere an der Fakultät für Technik."
+    },
+    {
+      "id": "b1_vorlesung",
+      "article": "die",
+      "de": "Vorlesung",
+      "ar": "المحاضرة",
+      "example": "Die Vorlesung beginnt um zehn."
+    },
+    {
+      "id": "b1_dozent",
+      "article": "der",
+      "de": "Dozent",
+      "ar": "المحاضر",
+      "example": "Der Dozent erklärt gut."
+    },
+    {
+      "id": "b1_professorin",
+      "article": "die",
+      "de": "Professorin",
+      "ar": "الأستاذة الجامعية",
+      "example": "Die Professorin ist sehr streng."
+    },
+    {
+      "id": "b1_bibliothek",
+      "article": "die",
+      "de": "Bibliothek",
+      "ar": "المكتبة",
+      "example": "Ich lerne oft in der Bibliothek."
+    },
+    {
+      "id": "b1_lehrbuch",
+      "article": "das",
+      "de": "Lehrbuch",
+      "ar": "الكتاب الدراسي",
+      "example": "Das Lehrbuch ist neu."
+    },
+    {
+      "id": "b1_lernmethode",
+      "article": "die",
+      "de": "Lernmethode",
+      "ar": "طريقة التعلم",
+      "example": "Diese Lernmethode hilft mir."
+    },
+    {
+      "id": "b1_wissenschaft",
+      "article": "die",
+      "de": "Wissenschaft",
+      "ar": "العلم",
+      "example": "Die Wissenschaft macht Fortschritte."
+    },
+    {
+      "id": "b1_forscher",
+      "article": "der",
+      "de": "Forscher",
+      "ar": "الباحث",
+      "example": "Der Forscher arbeitet im Labor."
+    },
+    {
+      "id": "b1_abitur",
+      "article": "das",
+      "de": "Abitur",
+      "ar": "الثانوية العامة",
+      "example": "Das Abitur ist eine wichtige Prüfung."
+    },
+    {
+      "id": "b1_berufsschule",
+      "article": "die",
+      "de": "Berufsschule",
+      "ar": "المدرسة المهنية",
+      "example": "Er geht in die Berufsschule."
+    },
+    {
+      "id": "b1_kindergarten",
+      "article": "der",
+      "de": "Kindergarten",
+      "ar": "الحضانة",
+      "example": "Die Kinder gehen in den Kindergarten."
+    },
+    {
+      "id": "b1_grundschule",
+      "article": "die",
+      "de": "Grundschule",
+      "ar": "المدرسة الابتدائية",
+      "example": "Die Grundschule ist um die Ecke."
+    },
+    {
+      "id": "b1_gymnasium",
+      "article": "das",
+      "de": "Gymnasium",
+      "ar": "المدرسة الثانوية",
+      "example": "Sie besucht das Gymnasium."
+    },
+    {
+      "id": "b1_lernstoff",
+      "article": "der",
+      "de": "Lernstoff",
+      "ar": "المادة للمذاكرة",
+      "example": "Der Lernstoff ist umfangreich."
+    },
+    {
+      "id": "b1_auswendig_lernen",
+      "de": "auswendig lernen",
+      "ar": "يحفظ",
+      "example": "Ich lerne die Vokabeln auswendig."
+    },
+    {
+      "id": "b1_wiederholung",
+      "article": "die",
+      "de": "Wiederholung",
+      "ar": "المراجعة",
+      "example": "Die Wiederholung hilft sehr."
+    },
+    {
+      "id": "b1_seminar",
+      "article": "das",
+      "de": "Seminar",
+      "ar": "الورشة / الدورة",
+      "example": "Das Seminar war interessant."
+    },
+    {
+      "id": "b1_schulfach",
+      "article": "das",
+      "de": "Schulfach",
+      "ar": "المادة الدراسية (مدرسة)",
+      "example": "Sport ist mein Schulfach."
+    },
+    {
+      "id": "b1_klassenzimmer",
+      "article": "das",
+      "de": "Klassenzimmer",
+      "ar": "الفصل الدراسي",
+      "example": "Das Klassenzimmer ist hell."
+    },
+    {
+      "id": "b1_wettbewerb",
+      "article": "der",
+      "de": "Wettbewerb",
+      "ar": "المسابقة",
+      "example": "Der Wettbewerb war spannend."
+    },
+    {
+      "id": "b1_schulleiter",
+      "article": "der",
+      "de": "Schulleiter",
+      "ar": "مدير المدرسة",
+      "example": "Der Schulleiter spricht mit den Eltern."
+    },
+    {
+      "id": "b1_schuelerin",
+      "article": "die",
+      "de": "Schülerin",
+      "ar": "التلميذة",
+      "example": "Die Schülerin liest sehr gern."
+    },
+    {
+      "id": "b1_semester",
+      "article": "das",
+      "de": "Semester",
+      "ar": "الترم الجامعي",
+      "example": "Das Semester beginnt im Oktober."
+    },
+    {
+      "id": "b1_studienfach",
+      "article": "das",
+      "de": "Studienfach",
+      "ar": "التخصص الجامعي",
+      "example": "Mein Studienfach ist Informatik."
+    },
+    {
+      "id": "b1_gruppenarbeit",
+      "article": "die",
+      "de": "Gruppenarbeit",
+      "ar": "العمل الجماعي",
+      "example": "Die Gruppenarbeit macht Spaß."
+    },
+    {
+      "id": "b1_klausur",
+      "article": "die",
+      "de": "Klausur",
+      "ar": "امتحان الجامعة",
+      "example": "Die Klausur ist am Freitag."
+    },
+    {
+      "id": "b1_abschlussarbeit",
+      "article": "die",
+      "de": "Abschlussarbeit",
+      "ar": "رسالة التخرج",
+      "example": "Die Abschlussarbeit ist fertig."
+    },
+    {
+      "id": "b1_bachelor",
+      "article": "der",
+      "de": "Bachelor",
+      "ar": "البكالوريوس",
+      "example": "Sie hat den Bachelor gemacht."
+    },
+    {
+      "id": "b1_master",
+      "article": "der",
+      "de": "Master",
+      "ar": "الماجستير",
+      "example": "Er macht den Master in Physik."
+    },
+    {
+      "id": "b1_lerngruppe",
+      "article": "die",
+      "de": "Lerngruppe",
+      "ar": "مجموعة المذاكرة",
+      "example": "Die Lerngruppe trifft sich jeden Dienstag."
+    },
+    {
+      "id": "b1_nachhilfe",
+      "article": "die",
+      "de": "Nachhilfe",
+      "ar": "الدروس الخصوصية",
+      "example": "Er braucht Nachhilfe in Mathe."
+    },
+    {
+      "id": "b1_mensa",
+      "article": "die",
+      "de": "Mensa",
+      "ar": "كافتيريا الجامعة",
+      "example": "In der Mensa gibt es günstiges Essen."
+    },
+    {
+      "id": "b1_sprachzertifikat",
+      "article": "das",
+      "de": "Sprachzertifikat",
+      "ar": "شهادة اللغة",
+      "example": "Ich brauche ein Sprachzertifikat."
+    },
+    {
+      "id": "b1_erziehung",
+      "article": "die",
+      "de": "Erziehung",
+      "ar": "التربية",
+      "example": "Erziehung braucht Geduld."
+    },
+    {
+      "id": "b1_pruefungsangst",
+      "article": "die",
+      "de": "Prüfungsangst",
+      "ar": "الخوف من الامتحان",
+      "example": "Die Prüfungsangst ist groß."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Konjunktiv II der Vergangenheit (hätte / wäre + Partizip II)",
+      "explain_ar": "بنستخدمه عشان نتكلم عن حاجة كان ممكن تحصل لو الظروف كانت مختلفة. الشكل: hätte أو wäre + Partizip II، وفي الجملة الفرعية بتيجي wenn مع الفعل في الآخر.",
+      "table": [
+        [
+          "النوع",
+          "الشكل",
+          "مثال"
+        ],
+        [
+          "فعل مع haben",
+          "hätte + Partizip II",
+          "Ich hätte gern gelernt."
+        ],
+        [
+          "فعل مع sein",
+          "wäre + Partizip II",
+          "Ich wäre gern nach Berlin gefahren."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wenn ich mehr Zeit gehabt hätte, hätte ich das Seminar besucht.",
+          "ar": "لو كان عندي وقت أكتر، كنت حضرت الدورة."
+        },
+        {
+          "de": "Der Test wäre leichter gewesen, wenn wir mehr geübt hätten.",
+          "ar": "الامتحان كان هيبقى أسهل لو كنا اتمرنّا أكتر."
+        }
+      ],
+      "tip_ar": "Konjunktiv II الماضي بيتكون من hätte أو wäre مع الـ Partizip II في آخر الجملة."
+    },
+    {
+      "title": "Relativsätze mit Präposition (in der، mit dem، für die)",
+      "explain_ar": "لما الفعل أو الصفة قبل الجملة الموصولة لازم حرف جر معين، الحرف بيتحط قبل الـ Relativpronomen: die Schule, in der ich lerne. الـ Relativpronomen بيتعمل حسب الاسم والحالة اللي بعد الحرف.",
+      "table": [
+        [
+          "الاسم",
+          "الحرف والحالة",
+          "مثال"
+        ],
+        [
+          "die Schule",
+          "in + Dativ → in der",
+          "Die Schule, in der ich lerne, ist groß."
+        ],
+        [
+          "das Fach",
+          "mit + Dativ → mit dem",
+          "Das Fach, mit dem ich Probleme habe, ist Mathe."
+        ],
+        [
+          "die Prüfung",
+          "für + Akkusativ → für die",
+          "Die Prüfung, für die ich lerne, ist morgen."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Das ist der Lehrer, mit dem ich viel spreche.",
+          "ar": "دا المدرس اللي بتكلم معاه كتير."
+        }
+      ],
+      "tip_ar": "الحرف بيتحط قبل الـ Relativpronomen مباشرة، والـ Relativpronomen بيتعمل حسب الحالة اللي الحرف بيطلبها."
+    }
+  ],
+  "reading": {
+    "title": "Mein Studium",
+    "text": "Ich studiere Technik an der Universität in Kairo. Im ersten Semester hatte ich große Probleme mit Mathematik. Wenn ich mehr Zeit gehabt hätte, hätte ich öfter in der Bibliothek gelernt. Jetzt bin ich dankbar für den Dozenten, mit dem ich viel spreche. Die Prüfung, für die ich lerne, ist nächste Woche.",
+    "questions": [
+      {
+        "q": "Was studiert die Person?",
+        "options": [
+          "Medizin",
+          "Technik",
+          "Sprachen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was war im ersten Semester schwierig?",
+        "options": [
+          "Deutsch",
+          "Sport",
+          "Mathematik"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wann ist die Prüfung?",
+        "options": [
+          "nächste Woche",
+          "heute",
+          "nächsten Monat"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Wenn ich mehr Zeit gehabt ___, hätte ich das Seminar besucht.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ gern nach Berlin gefahren.",
+      "options": [
+        "hätte",
+        "wäre",
+        "würde"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Test ___ leichter gewesen, wenn wir mehr geübt hätten.",
+      "options": [
+        "hätte",
+        "würde",
+        "wäre"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ist die Schule, in ___ ich gelernt habe.",
+      "options": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ist das Fach, mit ___ ich Probleme habe.",
+      "options": [
+        "der",
+        "dem",
+        "das"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Prüfung, für ___ ich gelernt habe, war schwer.",
+      "options": [
+        "der",
+        "den",
+        "die"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein Abschluss ___ anerkannt worden.",
+      "options": [
+        "ist",
+        "hat",
+        "wurde"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ sich besser vorbereitet, wenn er Zeit gehabt hätte.",
+      "options": [
+        "wäre",
+        "hätte",
+        "hat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Wissenschaft ___ viele neue Ergebnisse gebracht.",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ ist heute wichtig.",
+      "options": [
+        "Lebenslanges lernen",
+        "Lebenslanges Lernen",
+        "Lebenslang gelernt"
+      ],
+      "answer": 1
+    }
+  ]
+}

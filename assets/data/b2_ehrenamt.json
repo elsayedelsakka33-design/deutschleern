@@ -1,0 +1,669 @@
+{
+  "id": "b2_ehrenamt",
+  "level": "B2",
+  "title": "Ehrenamt und Engagement",
+  "source": "original",
+  "lessons": [
+    "Freiwillig helfen",
+    "Vereine und Verbände",
+    "Anerkennung und Dank"
+  ],
+  "words": [
+    {
+      "id": "b2_freiwilligenarbeit",
+      "article": "die",
+      "de": "Freiwilligenarbeit",
+      "ar": "العمل التطوعي",
+      "example": "Die Freiwilligenarbeit kostet viel Zeit, bringt aber viel zurück."
+    },
+    {
+      "id": "b2_freiwillige",
+      "article": "die",
+      "de": "Freiwillige",
+      "ar": "المتطوع (مؤنث)",
+      "example": "Die Freiwillige hilft jeden Samstag im Heim."
+    },
+    {
+      "id": "b2_ehrenamtliche",
+      "article": "die",
+      "de": "Ehrenamtliche",
+      "ar": "المتطوعة",
+      "example": "Die Ehrenamtliche betreut die Kinder."
+    },
+    {
+      "id": "b2_vereinsmitglied",
+      "article": "das",
+      "de": "Vereinsmitglied",
+      "ar": "عضو الجمعية",
+      "example": "Das Vereinsmitglied zahlt jedes Jahr einen Beitrag."
+    },
+    {
+      "id": "b2_stiftung",
+      "article": "die",
+      "de": "Stiftung",
+      "ar": "المؤسسة الخيرية",
+      "example": "Die Stiftung unterstützt junge Künstler."
+    },
+    {
+      "id": "b2_spende",
+      "article": "die",
+      "de": "Spende",
+      "ar": "التبرع",
+      "example": "Die Spende war sehr großzügig."
+    },
+    {
+      "id": "b2_spender",
+      "article": "der",
+      "de": "Spender",
+      "ar": "المتبرع",
+      "example": "Der Spender möchte anonym bleiben."
+    },
+    {
+      "id": "b2_spendenaktion",
+      "article": "die",
+      "de": "Spendenaktion",
+      "ar": "حملة التبرعات",
+      "example": "Die Spendenaktion sammelte zehntausend Euro."
+    },
+    {
+      "id": "b2_engagement",
+      "article": "das",
+      "de": "Engagement",
+      "ar": "الالتزام / المشاركة التطوعية",
+      "example": "Ihr Engagement beeindruckt alle."
+    },
+    {
+      "id": "b2_einsatz",
+      "article": "der",
+      "de": "Einsatz",
+      "ar": "الجهد / الخدمة",
+      "example": "Sein Einsatz für den Park war vorbildlich."
+    },
+    {
+      "id": "b2_projektarbeit",
+      "article": "die",
+      "de": "Projektarbeit",
+      "ar": "العمل المشروعي",
+      "example": "Die Projektarbeit im Quartier ist sehr wichtig."
+    },
+    {
+      "id": "b2_mentor",
+      "article": "der",
+      "de": "Mentor",
+      "ar": "المرشد",
+      "example": "Der Mentor hilft ihr beim Einstieg."
+    },
+    {
+      "id": "b2_mentorin",
+      "article": "die",
+      "de": "Mentorin",
+      "ar": "المرشدة",
+      "example": "Die Mentorin gibt wertvolle Tipps."
+    },
+    {
+      "id": "b2_patenschaft",
+      "article": "die",
+      "de": "Patenschaft",
+      "ar": "الكفالة / الرعاية",
+      "example": "Die Patenschaft für ein Kind kostet wenig."
+    },
+    {
+      "id": "b2_pate",
+      "article": "der",
+      "de": "Pate",
+      "ar": "الكفيل / الراعي",
+      "example": "Der Pate besucht das Kind einmal im Monat."
+    },
+    {
+      "id": "b2_tafel",
+      "article": "die",
+      "de": "Tafel",
+      "ar": "بنك الطعام",
+      "example": "Die Tafel verteilt Lebensmittel an Bedürftige."
+    },
+    {
+      "id": "b2_lebensmittelspende",
+      "article": "die",
+      "de": "Lebensmittelspende",
+      "ar": "تبرع بالطعام",
+      "example": "Die Lebensmittelspende reicht für eine Woche."
+    },
+    {
+      "id": "b2_obdachlosigkeit",
+      "article": "die",
+      "de": "Obdachlosigkeit",
+      "ar": "التشرد",
+      "example": "Die Obdachlosigkeit ist in der Stadt gestiegen."
+    },
+    {
+      "id": "b2_beduerftige",
+      "article": "der",
+      "de": "Bedürftige",
+      "ar": "المحتاج",
+      "example": "Der Bedürftige bekam Hilfe vom Verein."
+    },
+    {
+      "id": "b2_sozialarbeit",
+      "article": "die",
+      "de": "Sozialarbeit",
+      "ar": "العمل الاجتماعي",
+      "example": "Die Sozialarbeit leistet wichtige Hilfe."
+    },
+    {
+      "id": "b2_sozialarbeiter",
+      "article": "der",
+      "de": "Sozialarbeiter",
+      "ar": "الأخصائي الاجتماعي",
+      "example": "Der Sozialarbeiter berät Familien."
+    },
+    {
+      "id": "b2_kinderbetreuung",
+      "article": "die",
+      "de": "Kinderbetreuung",
+      "ar": "رعاية الأطفال",
+      "example": "Die Kinderbetreuung am Nachmittag ist ein Angebot."
+    },
+    {
+      "id": "b2_seniorenbetreuung",
+      "article": "die",
+      "de": "Seniorenbetreuung",
+      "ar": "رعاية كبار السن",
+      "example": "Die Seniorenbetreuung findet dienstags statt."
+    },
+    {
+      "id": "b2_pflegeheim",
+      "article": "das",
+      "de": "Pflegeheim",
+      "ar": "دار المسنين",
+      "example": "Im Pflegeheim besuchen Freiwillige die Bewohner."
+    },
+    {
+      "id": "b2_besuchsdienst",
+      "article": "der",
+      "de": "Besuchsdienst",
+      "ar": "خدمة الزيارات",
+      "example": "Der Besuchsdienst bringt Gesellschaft."
+    },
+    {
+      "id": "b2_rettungsdienst",
+      "article": "der",
+      "de": "Rettungsdienst",
+      "ar": "خدمة الإسعاف",
+      "example": "Der Rettungsdienst war in zehn Minuten da."
+    },
+    {
+      "id": "b2_feuerwehr",
+      "article": "die",
+      "de": "Feuerwehr",
+      "ar": "الإطفاء",
+      "example": "Die Feuerwehr hat ein Feuer gelöscht."
+    },
+    {
+      "id": "b2_technische_hilfswerk",
+      "article": "das",
+      "de": "Technische Hilfswerk",
+      "ar": "هيئة الإغاثة التقنية",
+      "example": "Das Technische Hilfswerk hilft nach Unwettern."
+    },
+    {
+      "id": "b2_katastrophenschutz",
+      "article": "der",
+      "de": "Katastrophenschutz",
+      "ar": "الحماية من الكوارث",
+      "example": "Der Katastrophenschutz wurde verstärkt."
+    },
+    {
+      "id": "b2_erste_hilfe",
+      "article": "die",
+      "de": "Erste Hilfe",
+      "ar": "الإسعافات الأولية",
+      "example": "Ein Kurs in Erster Hilfe ist sinnvoll."
+    },
+    {
+      "id": "b2_helfer",
+      "article": "der",
+      "de": "Helfer",
+      "ar": "المساعد",
+      "example": "Die Helfer arbeiteten die ganze Nacht."
+    },
+    {
+      "id": "b2_ehrenamtskarte",
+      "article": "die",
+      "de": "Ehrenamtskarte",
+      "ar": "بطاقة التطوع",
+      "example": "Mit der Ehrenamtskarte gibt es Vergünstigungen."
+    },
+    {
+      "id": "b2_auszeichnung",
+      "article": "die",
+      "de": "Auszeichnung",
+      "ar": "الجائزة / التكريم",
+      "example": "Die Auszeichnung wurde im Rathaus überreicht."
+    },
+    {
+      "id": "b2_urkunde",
+      "article": "die",
+      "de": "Urkunde",
+      "ar": "الشهادة / الوثيقة التكريمية",
+      "example": "Er bekam eine Urkunde für seinen Einsatz."
+    },
+    {
+      "id": "b2_zeitaufwand",
+      "article": "der",
+      "de": "Zeitaufwand",
+      "ar": "الوقت المستغرق",
+      "example": "Der Zeitaufwand ist überschaubar."
+    },
+    {
+      "id": "b2_verpflichtung",
+      "article": "die",
+      "de": "Verpflichtung",
+      "ar": "الالتزام",
+      "example": "Die Verpflichtung ist freiwillig."
+    },
+    {
+      "id": "b2_gemeinschaftsgefuehl",
+      "article": "das",
+      "de": "Gemeinschaftsgefühl",
+      "ar": "الشعور بالانتماء الجماعي",
+      "example": "Das Gemeinschaftsgefühl im Verein ist stark."
+    },
+    {
+      "id": "b2_gemeinwohl",
+      "article": "der",
+      "de": "Gemeinwohl",
+      "ar": "الصالح العام",
+      "example": "Das Gemeinwohl steht im Mittelpunkt."
+    },
+    {
+      "id": "b2_gemeinnuetzigkeit",
+      "article": "die",
+      "de": "Gemeinnützigkeit",
+      "ar": "النفع العام",
+      "example": "Die Gemeinnützigkeit des Vereins wurde anerkannt."
+    },
+    {
+      "id": "b2_vorstand",
+      "article": "der",
+      "de": "Vorstand",
+      "ar": "مجلس الإدارة",
+      "example": "Der Vorstand trifft sich einmal im Monat."
+    },
+    {
+      "id": "b2_vorsitzende",
+      "article": "der",
+      "de": "Vorsitzende",
+      "ar": "الرئيس",
+      "example": "Der Vorsitzende leitet die Versammlung."
+    },
+    {
+      "id": "b2_mitgliederversammlung",
+      "article": "die",
+      "de": "Mitgliederversammlung",
+      "ar": "الجمعية العمومية",
+      "example": "Die Mitgliederversammlung findet im März statt."
+    },
+    {
+      "id": "b2_satzung",
+      "article": "die",
+      "de": "Satzung",
+      "ar": "النظام الأساسي",
+      "example": "Die Satzung regelt die Aufgaben des Vereins."
+    },
+    {
+      "id": "b2_initiative",
+      "article": "die",
+      "de": "Initiative",
+      "ar": "المبادرة",
+      "example": "Die Initiative entstand aus der Nachbarschaft."
+    },
+    {
+      "id": "b2_selbstwirksamkeit",
+      "article": "die",
+      "de": "Selbstwirksamkeit",
+      "ar": "الشعور بالقدرة على التأثير",
+      "example": "Selbstwirksamkeit stärkt das Selbstbewusstsein."
+    },
+    {
+      "id": "b2_sinnstiftung",
+      "article": "die",
+      "de": "Sinnstiftung",
+      "ar": "منح معنى",
+      "example": "Ehrenamt bringt Sinnstiftung im Leben."
+    },
+    {
+      "id": "b2_mitwirken",
+      "de": "mitwirken",
+      "ar": "يشارك / يساهم",
+      "example": "Viele Bürger wirken am Projekt mit."
+    },
+    {
+      "id": "b2_spenden",
+      "de": "spenden",
+      "ar": "يتبرع",
+      "example": "Sie spendet regelmäßig Blut."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Wortbildung: Präfixe und Suffixe (un-، miss-، -bar، -los، -haft)",
+      "explain_ar": "بنعمل كلمات جديدة بإضافة بادئة (Präfix) أو لاحقة (Suffix). un- وmiss- بيقلبوا المعنى: unmöglich (مستحيل)، missverstehen (يسيء الفهم). ولاحقة -bar بتعني \"قابل لـ\"، و-los بتعني \"من غير\"، و-haft بتعني \"شبيه بـ\".",
+      "examples": [
+        {
+          "de": "Die Hilfe war unbezahlbar.",
+          "ar": "المساعدة كانت بلا ثمن."
+        },
+        {
+          "de": "Er hat die Bitte missverstanden.",
+          "ar": "هو فهم الطلب غلط."
+        },
+        {
+          "de": "Diese Arbeit ist wertlos.",
+          "ar": "الشغل ده من غير قيمة."
+        },
+        {
+          "de": "Der Film war sehr vorbildhaft.",
+          "ar": "الفيلم كان شبه نموذج يُحتذى."
+        }
+      ],
+      "table": [
+        [
+          "اللاحقة / البادئة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "un-",
+          "عكس / سلبي",
+          "unmöglich"
+        ],
+        [
+          "miss-",
+          "خطأ في",
+          "missverstehen"
+        ],
+        [
+          "-bar",
+          "قابل لـ",
+          "machbar"
+        ],
+        [
+          "-los",
+          "بدون",
+          "kostenlos"
+        ],
+        [
+          "-haft",
+          "شبيه بـ",
+          "vorbildhaft"
+        ]
+      ],
+      "tip_ar": "لما تشوف كلمة جديدة، ابص الأول على البادئة واللاحقة، ممكن تفهم معناها من غير ما تحفظها."
+    },
+    {
+      "title": "Modalverben im Konjunktiv II für Empfehlungen (sollte، könnte، dürfte)",
+      "explain_ar": "عشان تقدم نصيحة أو اقتراح بأدب، استخدم sollte أو könnte أو dürfte بصيغة Konjunktiv II: Man sollte sich engagieren. / Du könntest helfen. / Sie dürfte bald kommen (غالبًا هتيجي).",
+      "examples": [
+        {
+          "de": "Man sollte mehr Freiwillige suchen.",
+          "ar": "لازم نبحث عن متطوعين أكتر."
+        },
+        {
+          "de": "Du könntest im Verein mitmachen.",
+          "ar": "ممكن تشارك في الجمعية."
+        },
+        {
+          "de": "Sie dürfte schon angekommen sein.",
+          "ar": "غالبًا وصلت خلاص."
+        }
+      ],
+      "table": [
+        [
+          "الفعل",
+          "Konjunktiv II",
+          "المعنى"
+        ],
+        [
+          "sollen",
+          "sollte",
+          "لازم / من الأفضل"
+        ],
+        [
+          "können",
+          "könnte",
+          "ممكن"
+        ],
+        [
+          "dürfen",
+          "dürfte",
+          "غالبًا (تخمين)"
+        ]
+      ],
+      "tip_ar": "sollte بتستخدم للنصيحة، وdürfte للتخمين، وده مهم في الكتابة الرسمية وفي امتحان Goethe."
+    }
+  ],
+  "reading": {
+    "title": "Zeit schenken, Sinn finden",
+    "text": "Wer sich ehrenamtlich engagiert, übernimmt meist Aufgaben, für die keine Bezahlung vorgesehen ist, und dennoch bringt die Tätigkeit vielen Helfern viel zurück. Eine Studie des Freiwilligenzentrums zeigt, dass die meisten Ehrenamtlichen vor allem Sinn, neue Kontakte und das Gefühl, gebraucht zu werden, schätzen. Trotzdem fällt es vielen Vereinen schwer, neue Mitglieder zu gewinnen, weil die Zeit der Menschen knapp geworden ist und lange Sitzungen viele abschrecken. Ein Verein für Nachbarschaftshilfe hat deshalb feste Termine eingeführt, zu denen man einmalig und ohne lange Verpflichtung mitarbeiten kann. Der Vorsitzende berichtet, dass sich dadurch auch Berufstätige beteiligen, die sonst keine Zeit gehabt hätten. Gleichzeitig wird die Anerkennung der Arbeit oft unterschätzt. Die Stadt verleiht deshalb einmal im Jahr Urkunden an besonders engagierte Bürger. Viele Helfer wünschen sich jedoch vor allem Wertschätzung im Alltag, etwa durch ein ehrliches Dankeschön oder durch die Einbeziehung in wichtige Entscheidungen. Wer regelmäßig Hilfe anbietet, sollte außerdem auf Pausen achten, damit das Engagement nicht zur Überlastung führt. Eine Koordinatorin rät, die eigenen Grenzen früh zu benennen und Aufgaben rechtzeitig abzugeben.",
+    "questions": [
+      {
+        "q": "Was schätzen die meisten Ehrenamtlichen laut Studie?",
+        "options": [
+          "Sinn, neue Kontakte und das Gefühl, gebraucht zu werden.",
+          "Einen festen Lohn und Steuervorteile.",
+          "Eine lange Liste von Verpflichtungen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum fällt es Vereinen schwer, Mitglieder zu gewinnen?",
+        "options": [
+          "Die Beiträge sind zu niedrig.",
+          "Die Menschen haben wenig Zeit, und lange Sitzungen schrecken ab.",
+          "Die Aufgaben sind den Helfern zu einfach."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was hat der Verein für Nachbarschaftshilfe geändert?",
+        "options": [
+          "Er hat die Termine auf das Wochenende verschoben.",
+          "Er hat die Mitgliedsbeiträge abgeschafft.",
+          "Er bietet einmalige Einsätze ohne lange Verpflichtung an."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was wünschen sich viele Helfer besonders?",
+        "options": [
+          "Wertschätzung im Alltag und Einbeziehung in Entscheidungen.",
+          "Eine jährliche Urkunde der Stadt.",
+          "Eine höhere Bezahlung für ihre Arbeit."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was rät die Koordinatorin?",
+        "options": [
+          "Möglichst alle Aufgaben allein zu übernehmen.",
+          "Die eigenen Grenzen früh zu benennen und Aufgaben rechtzeitig abzugeben.",
+          "Den Verein sofort zu verlassen, wenn es Probleme gibt."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Die Hilfe war un___.",
+      "options": [
+        "bezahlbar",
+        "bezahlt",
+        "bezahlung"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er hat die Bitte ___.",
+      "options": [
+        "unverstanden",
+        "missverstanden",
+        "verstanden"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Diese Arbeit ist ___.",
+      "options": [
+        "wertbar",
+        "wertvoll",
+        "wertlos"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Film war sehr ___.",
+      "options": [
+        "vorbildhaft",
+        "vorbildlich",
+        "vorbildend"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Man ___ mehr Freiwillige suchen.",
+      "options": [
+        "soll",
+        "sollte",
+        "sollen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Du ___ im Verein mitmachen.",
+      "options": [
+        "kannst",
+        "konntest",
+        "könntest"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie ___ schon angekommen sein.",
+      "options": [
+        "dürfte",
+        "darf",
+        "durfte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die ___ verteilt Lebensmittel.",
+      "options": [
+        "tafeln",
+        "Tafel",
+        "getafelt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er ___ sich für Kinder ein.",
+      "options": [
+        "setze",
+        "gesetzt",
+        "setzt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Stadt ___ ihren Einsatz.",
+      "options": [
+        "würdigen",
+        "würdigt",
+        "gewürdigt"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Gespräch im Verein",
+    "type": "Dialog",
+    "segments": [
+      {
+        "s": "Jan Weber",
+        "t": "Hallo Sabine, du bist neu hier im Verein. Wie gefällt dir die Arbeit bisher?"
+      },
+      {
+        "s": "Sabine Hahn",
+        "t": "Gut, ehrlich gesagt. Ich habe gedacht, es wäre viel Papierkram, aber die meisten Aufgaben machen Spaß, zum Beispiel die Ausgabe von Lebensmitteln."
+      },
+      {
+        "s": "Jan Weber",
+        "t": "Das freut mich. Viele kommen nur einmal und hören dann auf, weil sie das Gefühl haben, unter Druck zu stehen."
+      },
+      {
+        "s": "Sabine Hahn",
+        "t": "Das kann ich verstehen. Ich habe am Anfang auch gedacht, ich muss sofort jeden Termin übernehmen. Aber die Vorsitzende hat gesagt, ich soll erst einmal nur zwei Schichten im Monat machen."
+      },
+      {
+        "s": "Jan Weber",
+        "t": "Genau so ist es richtig. Wir haben jetzt auch Einsätze ohne feste Verpflichtung. Dadurch kommen Leute, die arbeiten und keine Zeit für lange Sitzungen haben."
+      },
+      {
+        "s": "Sabine Hahn",
+        "t": "Und wie werde ich denn anerkannt? Gibt es da etwas außer dem Dank bei der Jahresfeier?"
+      },
+      {
+        "s": "Jan Weber",
+        "t": "Ja, wir haben ein Treffen im Monat, bei dem man Ideen einbringen kann. Viele Vorschläge wurden schon umgesetzt, zum Beispiel die Ausgabe am Samstag. Man wird wirklich gefragt."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Was gefällt Sabine an ihrer Arbeit?",
+        "options": [
+          "Die meisten Aufgaben machen ihr Spaß.",
+          "Sie muss kaum etwas tun.",
+          "Sie bekommt einen festen Lohn."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum hören viele Freiwillige nach einem Mal auf?",
+        "options": [
+          "Der Verein ist zu weit weg.",
+          "Die Aufgaben sind zu leicht.",
+          "Sie haben das Gefühl, unter Druck zu stehen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was hat die Vorsitzende Sabine geraten?",
+        "options": [
+          "Sie soll sofort die Leitung übernehmen.",
+          "Sie soll erst zwei Schichten im Monat übernehmen.",
+          "Sie soll nur an Jahresfeiern helfen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was hat der Verein neu eingeführt?",
+        "options": [
+          "Eine Pflicht zu wöchentlichen Sitzungen.",
+          "Eine Bezahlung für alle Helfer.",
+          "Einsätze ohne feste Verpflichtung."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie wird Anerkennung laut Jan gezeigt?",
+        "options": [
+          "Man bekommt jeden Monat eine Urkunde.",
+          "Man kann einmal im Monat Ideen einbringen, und Vorschläge werden umgesetzt.",
+          "Man wird nur am Jahresende gelobt."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "id": "b1_geld_finanzen",
+  "level": "B1",
+  "title": "Geld und Finanzen",
+  "source": "original",
+  "lessons": [
+    "Geld und Konto",
+    "Preise und Kosten",
+    "Sparen und Schulden"
+  ],
+  "words": [
+    {
+      "id": "b1_zins",
+      "article": "der",
+      "de": "Zins",
+      "ar": "الفايدة",
+      "example": "Die Zinsen sind niedrig."
+    },
+    {
+      "id": "b1_zinsen",
+      "article": "die",
+      "de": "Zinsen",
+      "ar": "الفوايد",
+      "example": "Die Zinsen steigen langsam."
+    },
+    {
+      "id": "b1_einnahmen",
+      "article": "die",
+      "de": "Einnahmen",
+      "ar": "الإيرادات",
+      "example": "Die Einnahmen sind gestiegen."
+    },
+    {
+      "id": "b1_einkommen",
+      "article": "das",
+      "de": "Einkommen",
+      "ar": "الدخل",
+      "example": "Das Einkommen ist stabil."
+    },
+    {
+      "id": "b1_vermoegen",
+      "article": "das",
+      "de": "Vermögen",
+      "ar": "الثروة",
+      "example": "Sein Vermögen ist groß."
+    },
+    {
+      "id": "b1_ersparnisse",
+      "article": "die",
+      "de": "Ersparnisse",
+      "ar": "المدخرات",
+      "example": "Meine Ersparnisse reichen für ein Jahr."
+    },
+    {
+      "id": "b1_sparkonto",
+      "article": "das",
+      "de": "Sparkonto",
+      "ar": "حساب التوفير",
+      "example": "Das Sparkonto bringt Zinsen."
+    },
+    {
+      "id": "b1_geldautomat",
+      "article": "der",
+      "de": "Geldautomat",
+      "ar": "ماكينة الفلوس (ATM)",
+      "example": "Der Geldautomat ist kaputt."
+    },
+    {
+      "id": "b1_ueberweisung",
+      "article": "die",
+      "de": "Überweisung",
+      "ar": "التحويل البنكي",
+      "example": "Die Überweisung dauert einen Tag."
+    },
+    {
+      "id": "b1_ueberweisen",
+      "de": "überweisen",
+      "ar": "يحوّل (فلوس)",
+      "example": "Ich überweise die Miete."
+    },
+    {
+      "id": "b1_kontoauszug",
+      "article": "der",
+      "de": "Kontoauszug",
+      "ar": "كشف الحساب",
+      "example": "Der Kontoauszug ist im Briefkasten."
+    },
+    {
+      "id": "b1_inflation",
+      "article": "die",
+      "de": "Inflation",
+      "ar": "التضخم",
+      "example": "Die Inflation ist hoch."
+    },
+    {
+      "id": "b1_preissteigerung",
+      "article": "die",
+      "de": "Preissteigerung",
+      "ar": "ارتفاع الأسعار",
+      "example": "Die Preissteigerung ist spürbar."
+    },
+    {
+      "id": "b1_krise",
+      "article": "die",
+      "de": "Krise",
+      "ar": "الأزمة",
+      "example": "Die Krise hat viele Jobs gekostet."
+    },
+    {
+      "id": "b1_wirtschaftskrise",
+      "article": "die",
+      "de": "Wirtschaftskrise",
+      "ar": "الأزمة الاقتصادية",
+      "example": "Die Wirtschaftskrise war hart."
+    },
+    {
+      "id": "b1_boerse",
+      "article": "die",
+      "de": "Börse",
+      "ar": "البورصة",
+      "example": "An der Börse gibt es Schwankungen."
+    },
+    {
+      "id": "b1_aktie",
+      "article": "die",
+      "de": "Aktie",
+      "ar": "السهم",
+      "example": "Die Aktie ist gefallen."
+    },
+    {
+      "id": "b1_investition",
+      "article": "die",
+      "de": "Investition",
+      "ar": "الاستثمار",
+      "example": "Die Investition lohnt sich."
+    },
+    {
+      "id": "b1_investieren",
+      "de": "investieren",
+      "ar": "يستثمر",
+      "example": "Er investiert in Immobilien."
+    },
+    {
+      "id": "b1_rendite",
+      "article": "die",
+      "de": "Rendite",
+      "ar": "العائد",
+      "example": "Die Rendite war gut."
+    },
+    {
+      "id": "b1_anlage",
+      "article": "die",
+      "de": "Anlage",
+      "ar": "الاستثمار (الوديعة)",
+      "example": "Die Anlage ist sicher."
+    },
+    {
+      "id": "b1_finanziell",
+      "de": "finanziell",
+      "ar": "مالي",
+      "example": "Die finanzielle Lage ist schwierig."
+    },
+    {
+      "id": "b1_schuld",
+      "article": "die",
+      "de": "Schuld",
+      "ar": "الدين / الذنب",
+      "example": "Die Schuld muss bezahlt werden."
+    },
+    {
+      "id": "b1_zurueckzahlen",
+      "de": "zurückzahlen",
+      "ar": "يرجّع الفلوس",
+      "example": "Ich zahle das Geld zurück."
+    },
+    {
+      "id": "b1_verlust",
+      "article": "der",
+      "de": "Verlust",
+      "ar": "الخسارة",
+      "example": "Der Verlust war groß."
+    },
+    {
+      "id": "b1_armut",
+      "article": "die",
+      "de": "Armut",
+      "ar": "الفقر",
+      "example": "Die Armut ist ein Problem."
+    },
+    {
+      "id": "b1_reich",
+      "de": "reich",
+      "ar": "غني",
+      "example": "Er ist reich geworden."
+    },
+    {
+      "id": "b1_lebenshaltungskosten",
+      "article": "die",
+      "de": "Lebenshaltungskosten",
+      "ar": "تكاليف المعيشة",
+      "example": "Die Lebenshaltungskosten steigen."
+    },
+    {
+      "id": "b1_mietspiegel",
+      "article": "der",
+      "de": "Mietspiegel",
+      "ar": "متوسط الإيجار",
+      "example": "Der Mietspiegel zeigt die Preise."
+    },
+    {
+      "id": "b1_wohnungsmarkt",
+      "article": "der",
+      "de": "Wohnungsmarkt",
+      "ar": "سوق الشقق",
+      "example": "Der Wohnungsmarkt ist angespannt."
+    },
+    {
+      "id": "b1_hypothek",
+      "article": "die",
+      "de": "Hypothek",
+      "ar": "الرهن العقاري",
+      "example": "Die Hypothek ist hoch."
+    },
+    {
+      "id": "b1_eigentum",
+      "article": "das",
+      "de": "Eigentum",
+      "ar": "الملكية",
+      "example": "Das Eigentum ist geschützt."
+    },
+    {
+      "id": "b1_eigentumswohnung",
+      "article": "die",
+      "de": "Eigentumswohnung",
+      "ar": "شقة ملك",
+      "example": "Wir kaufen eine Eigentumswohnung."
+    },
+    {
+      "id": "b1_geldboerse",
+      "article": "die",
+      "de": "Geldbörse",
+      "ar": "محفظة الفلوس",
+      "example": "Meine Geldbörse ist im Auto."
+    },
+    {
+      "id": "b1_sparsamkeit",
+      "article": "die",
+      "de": "Sparsamkeit",
+      "ar": "التوفير",
+      "example": "Sparsamkeit ist wichtig."
+    },
+    {
+      "id": "b1_sparsam",
+      "de": "sparsam",
+      "ar": "مقتصد",
+      "example": "Sie lebt sehr sparsam."
+    },
+    {
+      "id": "b1_finanzen",
+      "article": "die",
+      "de": "Finanzen",
+      "ar": "الماليات",
+      "example": "Die Finanzen sind geordnet."
+    },
+    {
+      "id": "b1_schuldenfalle",
+      "article": "die",
+      "de": "Schuldenfalle",
+      "ar": "فخ الديون",
+      "example": "Man darf nicht in die Schuldenfalle geraten."
+    },
+    {
+      "id": "b1_kontostand",
+      "article": "der",
+      "de": "Kontostand",
+      "ar": "رصيد الحساب",
+      "example": "Der Kontostand ist niedrig."
+    },
+    {
+      "id": "b1_abbuchung",
+      "article": "die",
+      "de": "Abbuchung",
+      "ar": "الخصم من الحساب",
+      "example": "Die Abbuchung kam am Monatsende."
+    },
+    {
+      "id": "b1_girokonto",
+      "article": "das",
+      "de": "Girokonto",
+      "ar": "الحساب الجاري",
+      "example": "Das Girokonto ist bei der Bank."
+    },
+    {
+      "id": "b1_dauerauftrag",
+      "article": "der",
+      "de": "Dauerauftrag",
+      "ar": "الأمر الدائم بالتحويل",
+      "example": "Die Miete ist als Dauerauftrag eingerichtet."
+    },
+    {
+      "id": "b1_lastschrift",
+      "article": "die",
+      "de": "Lastschrift",
+      "ar": "الخصم المباشر",
+      "example": "Die Lastschrift ist für die Versicherung."
+    },
+    {
+      "id": "b1_einzahlung",
+      "article": "die",
+      "de": "Einzahlung",
+      "ar": "الإيداع",
+      "example": "Die Einzahlung war heute."
+    },
+    {
+      "id": "b1_auszahlung",
+      "article": "die",
+      "de": "Auszahlung",
+      "ar": "السحب",
+      "example": "Die Auszahlung dauert einen Tag."
+    },
+    {
+      "id": "b1_gehaltsabrechnung",
+      "article": "die",
+      "de": "Gehaltsabrechnung",
+      "ar": "كشف المرتب",
+      "example": "Die Gehaltsabrechnung ist im Briefkasten."
+    },
+    {
+      "id": "b1_steuererklaerung",
+      "article": "die",
+      "de": "Steuererklärung",
+      "ar": "الإقرار الضريبي",
+      "example": "Die Steuererklärung ist kompliziert."
+    },
+    {
+      "id": "b1_altersvorsorge",
+      "article": "die",
+      "de": "Altersvorsorge",
+      "ar": "التأمين للمعاش",
+      "example": "Altersvorsorge ist wichtig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Genitivpräpositionen (aufgrund، anstatt، innerhalb، außerhalb)",
+      "explain_ar": "في الألماني فيه حروف جر بتاخد Genitiv: aufgrund = بسبب، anstatt = بدل، innerhalb = داخل، außerhalb = خارج. وبنستخدم Genitiv مع الاسم: aufgrund der Krise.",
+      "table": [
+        [
+          "الحرف",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "aufgrund",
+          "بسبب",
+          "Aufgrund der Krise haben viele Firmen gespart."
+        ],
+        [
+          "anstatt",
+          "بدل",
+          "Anstatt eines Kredits spare ich Geld."
+        ],
+        [
+          "innerhalb",
+          "داخل",
+          "Innerhalb des Monats zahle ich zurück."
+        ],
+        [
+          "außerhalb",
+          "خارج",
+          "Außerhalb der Stadt sind die Mieten niedriger."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Trotz des Gehalts ist er unzufrieden.",
+          "ar": "رغم المرتب هو مش مبسوط."
+        }
+      ],
+      "tip_ar": "بعد الحروف دي الاسم بياخد Genitiv: des أو der."
+    },
+    {
+      "title": "صفات وأفعال مع حروف جر (abhängig von، interessiert an)",
+      "explain_ar": "بعض الصفات بتاخد حرف جر معين: abhängig von = معتمد على، interessiert an = مهتم بـ، zufrieden mit = راضي عن. الحرف لازم يتحفظ مع الصفة.",
+      "table": [
+        [
+          "الصفة",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "abhängig",
+          "von",
+          "Das Gehalt ist abhängig von der Leistung."
+        ],
+        [
+          "interessiert",
+          "an",
+          "Sie ist an Finanzen interessiert."
+        ],
+        [
+          "zufrieden",
+          "mit",
+          "Ich bin mit meinem Gehalt zufrieden."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Er ist stolz auf seine Ersparnisse.",
+          "ar": "هو فخور بمدخراته."
+        }
+      ],
+      "tip_ar": "احفظ الصفة مع حرف الجر كأنهم كلمة واحدة."
+    }
+  ],
+  "reading": {
+    "title": "Mein Budget",
+    "text": "Ich habe ein festes Budget. Aufgrund der hohen Mieten spare ich jeden Monat einen Teil meines Gehalts. Anstatt essen zu gehen, koche ich lieber zu Hause. Ich bin mit meiner finanziellen Situation zufrieden, aber ich möchte mehr verdienen.",
+    "questions": [
+      {
+        "q": "Warum spart die Person?",
+        "options": [
+          "wegen des Urlaubs",
+          "wegen der hohen Mieten",
+          "wegen eines Autos"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was macht die Person anstatt essen zu gehen?",
+        "options": [
+          "Sie geht ins Kino.",
+          "Sie bestellt online.",
+          "Sie kocht zu Hause."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was möchte die Person?",
+        "options": [
+          "mehr verdienen",
+          "weniger arbeiten",
+          "umziehen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "___ der Krise haben viele Firmen Leute entlassen.",
+      "options": [
+        "Aufgrund",
+        "Anstatt",
+        "Außerhalb"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "___ des Büros gibt es einen Parkplatz.",
+      "options": [
+        "Anstatt",
+        "Innerhalb",
+        "Ohne"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ eines neuen Autos kaufte er ein Fahrrad.",
+      "options": [
+        "Außerhalb",
+        "Dank",
+        "Anstatt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Gehalt ist abhängig ___ der Leistung.",
+      "options": [
+        "von",
+        "an",
+        "zu"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich bin nicht zufrieden ___ meinem Gehalt.",
+      "options": [
+        "an",
+        "mit",
+        "für"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sie ist interessiert ___ Finanzen.",
+      "options": [
+        "für",
+        "von",
+        "an"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Rechnung ___ 50 Euro.",
+      "options": [
+        "beträgt",
+        "betragen",
+        "beträgst"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ jeden Monat einen Teil meines Gehalts.",
+      "options": [
+        "sparen",
+        "spare",
+        "gespart"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wenn du mehr ___, kannst du dir mehr leisten.",
+      "options": [
+        "verdienen",
+        "verdient",
+        "verdienst"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Bank ___ mir einen Kredit verweigert.",
+      "options": [
+        "ist",
+        "hat",
+        "wird"
+      ],
+      "answer": 1
+    }
+  ]
+}

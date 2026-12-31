@@ -1,0 +1,580 @@
+{
+  "id": "b2_wissenschaft",
+  "level": "B2",
+  "title": "Wissenschaft und Forschung",
+  "source": "original",
+  "lessons": [
+    "Forschung planen",
+    "Daten auswerten",
+    "Ergebnisse veröffentlichen"
+  ],
+  "words": [
+    {
+      "id": "b2_forscherin",
+      "article": "die",
+      "de": "Forscherin",
+      "ar": "الباحثة",
+      "example": "Die Forscherin hat einen Preis gewonnen."
+    },
+    {
+      "id": "b2_studie",
+      "article": "die",
+      "de": "Studie",
+      "ar": "الدراسة",
+      "example": "Eine neue Studie zeigt überraschende Zahlen."
+    },
+    {
+      "id": "b2_hypothese",
+      "article": "die",
+      "de": "Hypothese",
+      "ar": "الفرضية",
+      "example": "Die Hypothese muss überprüft werden."
+    },
+    {
+      "id": "b2_methode",
+      "article": "die",
+      "de": "Methode",
+      "ar": "المنهج",
+      "example": "Die Methode ist sehr genau."
+    },
+    {
+      "id": "b2_analyse",
+      "article": "die",
+      "de": "Analyse",
+      "ar": "التحليل",
+      "example": "Die Analyse der Daten ist abgeschlossen."
+    },
+    {
+      "id": "b2_auswertung",
+      "article": "die",
+      "de": "Auswertung",
+      "ar": "التقييم / التفسير",
+      "example": "Die Auswertung der Umfrage war schwierig."
+    },
+    {
+      "id": "b2_befund",
+      "article": "der",
+      "de": "Befund",
+      "ar": "النتيجة الطبية / البحثية",
+      "example": "Der Befund war eindeutig."
+    },
+    {
+      "id": "b2_beobachtung",
+      "article": "die",
+      "de": "Beobachtung",
+      "ar": "الملاحظة",
+      "example": "Die Beobachtung dauerte eine Woche."
+    },
+    {
+      "id": "b2_messung",
+      "article": "die",
+      "de": "Messung",
+      "ar": "القياس",
+      "example": "Die Messung wurde wiederholt."
+    },
+    {
+      "id": "b2_datensatz",
+      "article": "der",
+      "de": "Datensatz",
+      "ar": "مجموعة البيانات",
+      "example": "Der Datensatz enthält tausend Fälle."
+    },
+    {
+      "id": "b2_fachzeitschrift",
+      "article": "die",
+      "de": "Fachzeitschrift",
+      "ar": "المجلة المتخصصة",
+      "example": "Der Artikel erschien in einer Fachzeitschrift."
+    },
+    {
+      "id": "b2_institut",
+      "article": "das",
+      "de": "Institut",
+      "ar": "المعهد",
+      "example": "Das Institut sucht neue Mitarbeiter."
+    },
+    {
+      "id": "b2_entdeckung",
+      "article": "die",
+      "de": "Entdeckung",
+      "ar": "الاكتشاف",
+      "example": "Die Entdeckung war ein Durchbruch."
+    },
+    {
+      "id": "b2_durchbruch",
+      "article": "der",
+      "de": "Durchbruch",
+      "ar": "الإنجاز الكبير",
+      "example": "Der Durchbruch kam nach zehn Jahren."
+    },
+    {
+      "id": "b2_technologie",
+      "article": "die",
+      "de": "Technologie",
+      "ar": "التكنولوجيا",
+      "example": "Die Technologie entwickelt sich schnell."
+    },
+    {
+      "id": "b2_wissenschaftler",
+      "article": "der",
+      "de": "Wissenschaftler",
+      "ar": "العالم",
+      "example": "Der Wissenschaftler hält einen Vortrag."
+    },
+    {
+      "id": "b2_expertise",
+      "article": "die",
+      "de": "Expertise",
+      "ar": "الخبرة المتخصصة",
+      "example": "Ihre Expertise ist sehr gefragt."
+    },
+    {
+      "id": "b2_fachkenntnis",
+      "article": "die",
+      "de": "Fachkenntnis",
+      "ar": "المعرفة المتخصصة",
+      "example": "Fachkenntnis ist für diesen Job nötig."
+    },
+    {
+      "id": "b2_theorie",
+      "article": "die",
+      "de": "Theorie",
+      "ar": "النظرية",
+      "example": "Die Theorie erklärt viele Phänomene."
+    },
+    {
+      "id": "b2_phaenomen",
+      "article": "das",
+      "de": "Phänomen",
+      "ar": "الظاهرة",
+      "example": "Das Phänomen ist noch nicht erklärt."
+    },
+    {
+      "id": "b2_beweis",
+      "article": "der",
+      "de": "Beweis",
+      "ar": "الدليل",
+      "example": "Der Beweis fehlt noch."
+    },
+    {
+      "id": "b2_schlussfolgerung",
+      "article": "die",
+      "de": "Schlussfolgerung",
+      "ar": "الاستنتاج",
+      "example": "Die Schlussfolgerung ist logisch."
+    },
+    {
+      "id": "b2_zusammenfassung",
+      "article": "die",
+      "de": "Zusammenfassung",
+      "ar": "الملخص",
+      "example": "Die Zusammenfassung steht am Anfang."
+    },
+    {
+      "id": "b2_literaturliste",
+      "article": "die",
+      "de": "Literaturliste",
+      "ar": "قائمة المراجع",
+      "example": "Die Literaturliste ist sehr lang."
+    },
+    {
+      "id": "b2_zitat",
+      "article": "das",
+      "de": "Zitat",
+      "ar": "الاقتباس",
+      "example": "Das Zitat muss korrekt sein."
+    },
+    {
+      "id": "b2_fussnote",
+      "article": "die",
+      "de": "Fußnote",
+      "ar": "الحاشية",
+      "example": "Die Fußnote erklärt den Begriff."
+    },
+    {
+      "id": "b2_erkenntnis",
+      "article": "die",
+      "de": "Erkenntnis",
+      "ar": "المعرفة / الاستنتاج",
+      "example": "Die Erkenntnis kam spät."
+    },
+    {
+      "id": "b2_zusammenhang",
+      "article": "der",
+      "de": "Zusammenhang",
+      "ar": "الارتباط / السياق",
+      "example": "Es gibt einen Zusammenhang zwischen beiden."
+    },
+    {
+      "id": "b2_korrelation",
+      "article": "die",
+      "de": "Korrelation",
+      "ar": "الارتباط الإحصائي",
+      "example": "Die Korrelation ist stark."
+    },
+    {
+      "id": "b2_stichprobe",
+      "article": "die",
+      "de": "Stichprobe",
+      "ar": "العينة",
+      "example": "Die Stichprobe umfasst zweitausend Personen."
+    },
+    {
+      "id": "b2_genauigkeit",
+      "article": "die",
+      "de": "Genauigkeit",
+      "ar": "الدقة",
+      "example": "Die Genauigkeit der Messung ist wichtig."
+    },
+    {
+      "id": "b2_reproduzierbarkeit",
+      "article": "die",
+      "de": "Reproduzierbarkeit",
+      "ar": "إمكانية التكرار",
+      "example": "Die Reproduzierbarkeit ist ein Qualitätsmerkmal."
+    },
+    {
+      "id": "b2_finanzierung",
+      "article": "die",
+      "de": "Finanzierung",
+      "ar": "التمويل",
+      "example": "Die Finanzierung des Projekts ist gesichert."
+    },
+    {
+      "id": "b2_foerderantrag",
+      "article": "der",
+      "de": "Förderantrag",
+      "ar": "طلب التمويل",
+      "example": "Der Förderantrag wurde genehmigt."
+    },
+    {
+      "id": "b2_forschen",
+      "de": "forschen",
+      "ar": "يبحث / يجري بحثاً",
+      "example": "Sie forscht seit zehn Jahren zu Klima."
+    },
+    {
+      "id": "b2_ueberpruefen",
+      "de": "überprüfen",
+      "ar": "يتحقق من",
+      "example": "Man muss die Daten überprüfen."
+    },
+    {
+      "id": "b2_auswerten",
+      "de": "auswerten",
+      "ar": "يحلل / يقيّم",
+      "example": "Wir werten die Umfrage aus."
+    },
+    {
+      "id": "b2_belegen",
+      "de": "belegen",
+      "ar": "يثبت بالأدلة",
+      "example": "Die Zahlen belegen die These."
+    },
+    {
+      "id": "b2_ableiten",
+      "de": "ableiten",
+      "ar": "يستنتج",
+      "example": "Man kann daraus Regeln ableiten."
+    },
+    {
+      "id": "b2_versuchsreihe",
+      "article": "die",
+      "de": "Versuchsreihe",
+      "ar": "سلسلة التجارب",
+      "example": "Die Versuchsreihe dauerte ein Jahr."
+    },
+    {
+      "id": "b2_versuchsaufbau",
+      "article": "der",
+      "de": "Versuchsaufbau",
+      "ar": "تصميم التجربة",
+      "example": "Der Versuchsaufbau war sehr aufwendig."
+    },
+    {
+      "id": "b2_fragestellung",
+      "article": "die",
+      "de": "Fragestellung",
+      "ar": "صياغة السؤال البحثي",
+      "example": "Die Fragestellung ist präzise formuliert."
+    },
+    {
+      "id": "b2_modell",
+      "article": "das",
+      "de": "Modell",
+      "ar": "النموذج",
+      "example": "Das Modell beschreibt das System genau."
+    },
+    {
+      "id": "b2_simulation",
+      "article": "die",
+      "de": "Simulation",
+      "ar": "المحاكاة",
+      "example": "Die Simulation zeigt neue Muster."
+    },
+    {
+      "id": "b2_prognose",
+      "article": "die",
+      "de": "Prognose",
+      "ar": "التوقع",
+      "example": "Die Prognose für nächstes Jahr ist unsicher."
+    },
+    {
+      "id": "b2_wert",
+      "article": "der",
+      "de": "Wert",
+      "ar": "القيمة",
+      "example": "Der Wert liegt bei fünfzig Prozent."
+    },
+    {
+      "id": "b2_gutachter",
+      "article": "der",
+      "de": "Gutachter",
+      "ar": "المحكّم العلمي",
+      "example": "Der Gutachter prüfte den Artikel."
+    },
+    {
+      "id": "b2_promotion",
+      "article": "die",
+      "de": "Promotion",
+      "ar": "الدكتوراه",
+      "example": "Die Promotion dauert vier Jahre."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Relativsätze mit Präposition und was / wo",
+      "explain_ar": "لما الفعل في الجملة الفرعية محتاج حرف جر، بنحط حرف الجر قبل الـ Relativpronomen: das Thema, über das wir sprechen. ولو الكلام عن شيء كامل أو عن فكرة، بنستخدم was أو wo + حرف الجر (wofür، womit).",
+      "examples": [
+        {
+          "de": "Das ist das Projekt, über das alle sprechen.",
+          "ar": "ده المشروع اللي الكل بيتكلم عنه."
+        },
+        {
+          "de": "Die Methode, mit der sie arbeitet, ist neu.",
+          "ar": "المنهج اللي بتشتغل بيه ده جديد."
+        },
+        {
+          "de": "Das ist etwas, was niemand erwartet hat.",
+          "ar": "ده حاجة محدش كان متوقعها."
+        },
+        {
+          "de": "Das ist der Grund, weshalb wir forschen.",
+          "ar": "ده السبب إحنا بنبحث عشانه."
+        }
+      ],
+      "table": [
+        [
+          "الحالة",
+          "الاستعمال",
+          "مثال"
+        ],
+        [
+          "Präposition + der / die / das",
+          "لو فيه حرف جر قبل الاسم",
+          "über das Thema"
+        ],
+        [
+          "was",
+          "لو الكلام عن كلام كامل أو شيء غير محدد",
+          "alles, was …"
+        ],
+        [
+          "wo(r) + Präposition",
+          "لو الشيء مش شخص",
+          "womit، wofür"
+        ]
+      ],
+      "tip_ar": "لو الاسم شخص، استخدم Präposition + der/die/den مش wo."
+    },
+    {
+      "title": "Genitivpräpositionen erweitert (aufgrund، infolge، anhand، hinsichtlich)",
+      "explain_ar": "في الكتابة الرسمية بنستخدم حروف جر بتاخد Genitiv: aufgrund (بسبب)، infolge (نتيجة)، anhand (عن طريق / حسب)، hinsichtlich وbezüglich (فيما يتعلق بـ)، im Laufe (خلال). بتيجي قبل الاسم في الجملة.",
+      "examples": [
+        {
+          "de": "Aufgrund der Daten wurde die Theorie geändert.",
+          "ar": "بسبب البيانات، النظرية اتغيرت."
+        },
+        {
+          "de": "Anhand der Ergebnisse lässt sich viel ableiten.",
+          "ar": "من خلال النتايج يقدر يتستنتج كتير."
+        },
+        {
+          "de": "Hinsichtlich der Kosten gibt es Fragen.",
+          "ar": "فيما يخص التكاليف فيه أسئلة."
+        }
+      ],
+      "table": [
+        [
+          "حرف الجر",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "aufgrund",
+          "بسبب",
+          "aufgrund des Fehlers"
+        ],
+        [
+          "infolge",
+          "نتيجة لـ",
+          "infolge der Krise"
+        ],
+        [
+          "anhand",
+          "حسب / عن طريق",
+          "anhand der Tabelle"
+        ],
+        [
+          "hinsichtlich",
+          "فيما يخص",
+          "hinsichtlich der Methode"
+        ]
+      ],
+      "tip_ar": "في الكلام اليومي بنقول wegen بدل aufgrund، بس في الكتابة الرسمية (زي Goethe) لازم تستخدم الكلمات دي."
+    }
+  ],
+  "reading": {
+    "title": "Eine Studie mit Folgen",
+    "text": "Ein Forscherteam einer Universität hat untersucht, wie sich die Schlafdauer auf das Lernen auswirkt. Die Studie umfasste über zweitausend Schüler, die über zwei Jahre begleitet wurden. Dabei zeigte sich ein deutlicher Zusammenhang zwischen ausreichendem Schlaf und besseren Noten, allerdings nicht in allen Fächern gleichermaßen. Die Wissenschaftler betonen, dass Korrelation allein noch keinen Beweis für Ursache und Wirkung liefere. Deshalb wurde in einem zweiten Schritt ein Teil der Teilnehmer gebeten, ihre Schlafenszeiten zu verändern. Die Ergebnisse sind laut der Projektleiterin noch vorläufig, sie sollen jedoch in einer Fachzeitschrift veröffentlicht werden, sobald die Auswertung abgeschlossen ist. Kritische Stimmen aus der Bildungspolitik fordern bereits, die Schulzeiten entsprechend anzupassen, während andere Forscher eine größere Stichprobe für notwendig halten. Die Forscher planen außerdem, die Daten nach Alter und sozialem Umfeld der Schüler aufzuschlüsseln. Ob sich die Ergebnisse dann bestätigen, ist offen. Die Projektleiterin betont jedoch, dass man in jedem Fall ehrlich über Unsicherheiten sprechen müsse, bevor die Befunde in die Politik gelangen.",
+    "questions": [
+      {
+        "q": "Was wurde in der Studie untersucht?",
+        "options": [
+          "Der Einfluss der Schlafdauer auf das Lernen.",
+          "Die Wirkung von Sport auf die Konzentration.",
+          "Die Kosten der Schulgebäude in der Stadt."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Welche Aussage über die Ergebnisse stimmt?",
+        "options": [
+          "Der Schlaf hatte in allen Fächern den gleichen Einfluss.",
+          "Der Zusammenhang zwischen Schlaf und Noten war nicht in allen Fächern gleich stark.",
+          "Die Schüler mit weniger Schlaf hatten durchweg bessere Noten."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum wurde ein zweiter Schritt gemacht?",
+        "options": [
+          "Um die Teilnehmer für ihre Mitarbeit zu belohnen.",
+          "Weil die erste Gruppe zu klein war, um Daten zu sammeln.",
+          "Um zu prüfen, ob Schlaf tatsächlich die Ursache für bessere Noten ist."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie beurteilt die Projektleiterin die Ergebnisse?",
+        "options": [
+          "Sie sind noch vorläufig und müssen erst ausgewertet werden.",
+          "Sie sind bereits endgültig und wurden veröffentlicht.",
+          "Sie sind so eindeutig, dass keine weitere Forschung nötig ist."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was fordern manche Forscher?",
+        "options": [
+          "Eine Verkürzung der Studiendauer auf ein Jahr.",
+          "Eine größere Gruppe von Teilnehmern.",
+          "Die sofortige Anpassung der Schulzeiten."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das ist das Projekt, über ___ alle sprechen.",
+      "options": [
+        "das",
+        "dem",
+        "die"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ist etwas, ___ niemand erwartet hat.",
+      "options": [
+        "das",
+        "was",
+        "wer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Methode, mit ___ sie arbeitet, ist neu.",
+      "options": [
+        "den",
+        "die",
+        "der"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ der Daten wurde die Theorie geändert.",
+      "options": [
+        "Aufgrund",
+        "Mit",
+        "Während"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Anhand ___ Ergebnisse lässt sich viel ableiten.",
+      "options": [
+        "die",
+        "der",
+        "dem"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Forscherin hat einen ___ erzielt.",
+      "options": [
+        "durchbrechen",
+        "durchbrochen",
+        "Durchbruch"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Theorie ___ viele Phänomene.",
+      "options": [
+        "erklärt",
+        "erklären",
+        "erklärte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Man muss die Daten ___.",
+      "options": [
+        "überprüft",
+        "überprüfen",
+        "überprüfend"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die ___ der Messung ist wichtig.",
+      "options": [
+        "genau",
+        "genaue",
+        "Genauigkeit"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Ergebnis ___ alle überrascht.",
+      "options": [
+        "ist",
+        "hat",
+        "war"
+      ],
+      "answer": 1
+    }
+  ]
+}

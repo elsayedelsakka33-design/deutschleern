@@ -1,0 +1,394 @@
+{
+  "id": "a1_freizeit",
+  "level": "A1",
+  "title": "Freizeit und Hobbys",
+  "source": "original",
+  "lessons": [
+    "Mein Hobby",
+    "Was ich gern mache",
+    "Am Wochenende"
+  ],
+  "words": [
+    {
+      "id": "a1_freizeit_n",
+      "article": "die",
+      "de": "Freizeit",
+      "ar": "وقت الفراغ",
+      "example": "In meiner Freizeit lese ich."
+    },
+    {
+      "id": "a1_hobby",
+      "article": "das",
+      "de": "Hobby",
+      "ar": "الهواية",
+      "example": "Mein Hobby ist Musik."
+    },
+    {
+      "id": "a1_lesen",
+      "de": "lesen",
+      "ar": "يقرأ",
+      "example": "Ich lese gern Bücher."
+    },
+    {
+      "id": "a1_buch",
+      "article": "das",
+      "de": "Buch",
+      "ar": "الكتاب",
+      "example": "Das Buch ist interessant."
+    },
+    {
+      "id": "a1_musik",
+      "article": "die",
+      "de": "Musik",
+      "ar": "الموسيقى",
+      "example": "Ich höre gern Musik."
+    },
+    {
+      "id": "a1_spielen",
+      "de": "spielen",
+      "ar": "يلعب",
+      "example": "Er spielt Fußball."
+    },
+    {
+      "id": "a1_fussball",
+      "article": "der",
+      "de": "Fußball",
+      "ar": "كرة القدم",
+      "example": "Der Fußball ist toll."
+    },
+    {
+      "id": "a1_gern",
+      "de": "gern",
+      "ar": "بحب / بكل سرور",
+      "example": "Ich tanze gern."
+    },
+    {
+      "id": "a1_schwimmen",
+      "de": "schwimmen",
+      "ar": "يسبح",
+      "example": "Ich schwimme im Meer."
+    },
+    {
+      "id": "a1_film",
+      "article": "der",
+      "de": "Film",
+      "ar": "الفيلم",
+      "example": "Der Film ist lang."
+    },
+    {
+      "id": "a1_kino",
+      "article": "das",
+      "de": "Kino",
+      "ar": "السينما",
+      "example": "Wir gehen ins Kino."
+    },
+    {
+      "id": "a1_theater",
+      "article": "das",
+      "de": "Theater",
+      "ar": "المسرح",
+      "example": "Das Theater ist groß."
+    },
+    {
+      "id": "a1_park",
+      "article": "der",
+      "de": "Park",
+      "ar": "الحديقة",
+      "example": "Im Park spielen die Kinder."
+    },
+    {
+      "id": "a1_tanzen",
+      "de": "tanzen",
+      "ar": "يرقص",
+      "example": "Ich tanze gern."
+    },
+    {
+      "id": "a1_sport",
+      "article": "der",
+      "de": "Sport",
+      "ar": "الرياضة",
+      "example": "Sport ist gesund."
+    },
+    {
+      "id": "a1_schach",
+      "article": "das",
+      "de": "Schach",
+      "ar": "الشطرنج",
+      "example": "Ich spiele Schach."
+    },
+    {
+      "id": "a1_zeitung",
+      "article": "die",
+      "de": "Zeitung",
+      "ar": "الجريدة",
+      "example": "Die Zeitung ist neu."
+    },
+    {
+      "id": "a1_konzert",
+      "article": "das",
+      "de": "Konzert",
+      "ar": "الحفلة / الكونسرت",
+      "example": "Das Konzert ist am Abend."
+    },
+    {
+      "id": "a1_party",
+      "article": "die",
+      "de": "Party",
+      "ar": "الحفلة",
+      "example": "Die Party ist heute."
+    },
+    {
+      "id": "a1_malen",
+      "de": "malen",
+      "ar": "يرسم",
+      "example": "Meine Schwester malt gern."
+    },
+    {
+      "id": "a1_kochen",
+      "de": "kochen",
+      "ar": "يطبخ",
+      "example": "Ich koche gern."
+    },
+    {
+      "id": "a1_laufen",
+      "de": "laufen",
+      "ar": "يجري",
+      "example": "Er läuft im Park."
+    },
+    {
+      "id": "a1_ball",
+      "article": "der",
+      "de": "Ball",
+      "ar": "الكورة",
+      "example": "Der Ball ist rund."
+    },
+    {
+      "id": "a1_radio",
+      "article": "das",
+      "de": "Radio",
+      "ar": "الراديو",
+      "example": "Das Radio spielt Musik."
+    },
+    {
+      "id": "a1_fernseher",
+      "article": "der",
+      "de": "Fernseher",
+      "ar": "التليفزيون",
+      "example": "Der Fernseher ist neu."
+    },
+    {
+      "id": "a1_fernsehen",
+      "de": "fernsehen",
+      "ar": "يتفرج على التليفزيون",
+      "example": "Abends sehe ich fern."
+    },
+    {
+      "id": "a1_treffen",
+      "de": "treffen",
+      "ar": "يقابل",
+      "example": "Ich treffe meine Freunde."
+    },
+    {
+      "id": "a1_lusthaben",
+      "de": "Lust haben",
+      "ar": "نفسه في / عنده رغبة",
+      "example": "Ich habe Lust auf Kaffee."
+    },
+    {
+      "id": "a1_spaziergang",
+      "article": "der",
+      "de": "Spaziergang",
+      "ar": "المشي",
+      "example": "Ich mache einen Spaziergang."
+    },
+    {
+      "id": "a1_spazieren",
+      "de": "spazieren",
+      "ar": "يتمشى",
+      "example": "Wir gehen spazieren."
+    },
+    {
+      "id": "a1_instrument",
+      "article": "das",
+      "de": "Instrument",
+      "ar": "الآلة الموسيقية",
+      "example": "Ich spiele ein Instrument."
+    },
+    {
+      "id": "a1_gitarre",
+      "article": "die",
+      "de": "Gitarre",
+      "ar": "الجيتار",
+      "example": "Die Gitarre ist alt."
+    },
+    {
+      "id": "a1_klavier",
+      "article": "das",
+      "de": "Klavier",
+      "ar": "البيانو",
+      "example": "Das Klavier ist schön."
+    },
+    {
+      "id": "a1_singen",
+      "de": "singen",
+      "ar": "يغني",
+      "example": "Er singt gern."
+    },
+    {
+      "id": "a1_reisen",
+      "de": "reisen",
+      "ar": "يسافر",
+      "example": "Ich reise gern."
+    },
+    {
+      "id": "a1_urlaub",
+      "article": "der",
+      "de": "Urlaub",
+      "ar": "الإجازة",
+      "example": "Im Urlaub bin ich am Meer."
+    },
+    {
+      "id": "a1_meer",
+      "article": "das",
+      "de": "Meer",
+      "ar": "البحر",
+      "example": "Das Meer ist blau."
+    },
+    {
+      "id": "a1_strand",
+      "article": "der",
+      "de": "Strand",
+      "ar": "الشاطئ",
+      "example": "Der Strand ist lang."
+    },
+    {
+      "id": "a1_foto",
+      "article": "das",
+      "de": "Foto",
+      "ar": "الصورة",
+      "example": "Das Foto ist schön."
+    },
+    {
+      "id": "a1_fotografieren",
+      "de": "fotografieren",
+      "ar": "يصوّر",
+      "example": "Ich fotografiere gern."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "gern",
+      "note_ar": "لما تحب تعمل حاجة، بتحط gern بعد الفعل: Ich lese gern. لو الكلام عن شخص تاني بتغير الفعل حسب الفاعل.",
+      "examples": [
+        "Ich lese gern.",
+        "Er spielt gern Fußball."
+      ]
+    },
+    {
+      "title": "Sport mit spielen",
+      "note_ar": "بعد spielen بنقول اسم الرياضة من غير artikel: Ich spiele Fußball.",
+      "examples": [
+        "Ich spiele Fußball.",
+        "Wir spielen Tennis."
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Am Wochenende",
+    "text": "In meiner Freizeit lese ich gern. Ich habe viele Bücher. Mein Bruder spielt gern Fußball. Am Wochenende schwimmen wir im Meer.",
+    "questions": [
+      {
+        "q": "Was liest die Person gern?",
+        "options": [
+          "Musik",
+          "Bücher",
+          "Zeitungen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was spielt der Bruder gern?",
+        "options": [
+          "Tennis",
+          "Karten",
+          "Fußball"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich ___ gern Bücher.",
+      "options": [
+        "lese",
+        "liest",
+        "lesen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ Fußball.",
+      "options": [
+        "spiele",
+        "spielt",
+        "spielen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Wort für «هواية» ist:",
+      "options": [
+        "Buch",
+        "Musik",
+        "Hobby"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ gern Fußball.",
+      "options": [
+        "spiele",
+        "spielst",
+        "spielt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir gehen ins ___.",
+      "options": [
+        "Kinos",
+        "Kino",
+        "Kinder"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er ___ im Park.",
+      "options": [
+        "laufe",
+        "laufen",
+        "läuft"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Was liest man? Eine ___.",
+      "options": [
+        "Zeitung",
+        "Schwimmen",
+        "Ball"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ Lust auf Kaffee.",
+      "options": [
+        "bin",
+        "habe",
+        "hat"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "prompts": [
+    {
+      "id": "homeoffice",
+      "title": "Homeoffice",
+      "task": "Schreiben Sie einen Blog-Beitrag zum Thema Homeoffice. Nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung.",
+      "minWords": 80,
+      "maxWords": 100,
+      "checklist": [
+        "Einleitung schreiben",
+        "Meinung äußern",
+        "Gründe nennen",
+        "Möglichkeiten beschreiben",
+        "Vorteile nennen",
+        "Schluss schreiben"
+      ]
+    },
+    {
+      "id": "sport_verein",
+      "title": "Sport im Verein",
+      "task": "Schreiben Sie einen Blog-Beitrag über Sportvereine. Beschreiben Sie die Vorteile für Kinder und Erwachsene und geben Sie Ihre Meinung dazu.",
+      "minWords": 80,
+      "maxWords": 100,
+      "checklist": [
+        "Einleitung schreiben",
+        "Meinung äußern",
+        "Gründe nennen",
+        "Möglichkeiten beschreiben",
+        "Vorteile nennen",
+        "Schluss schreiben"
+      ]
+    }
+  ]
+}

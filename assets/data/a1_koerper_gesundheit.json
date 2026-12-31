@@ -1,0 +1,438 @@
+{
+  "id": "a1_koerper_gesundheit",
+  "level": "A1",
+  "title": "Körper und Gesundheit",
+  "source": "original",
+  "lessons": [
+    "Der Körper",
+    "Ich bin krank",
+    "In der Apotheke"
+  ],
+  "words": [
+    {
+      "id": "a1_kopf",
+      "article": "der",
+      "de": "Kopf",
+      "ar": "الرأس",
+      "example": "Mein Kopf tut weh."
+    },
+    {
+      "id": "a1_hand",
+      "article": "die",
+      "de": "Hand",
+      "ar": "اليد",
+      "example": "Meine Hand ist kalt."
+    },
+    {
+      "id": "a1_bein",
+      "article": "das",
+      "de": "Bein",
+      "ar": "الرِجل",
+      "example": "Mein Bein ist lang."
+    },
+    {
+      "id": "a1_arm",
+      "article": "der",
+      "de": "Arm",
+      "ar": "الذراع",
+      "example": "Der Arm tut nicht weh."
+    },
+    {
+      "id": "a1_krank",
+      "de": "krank",
+      "ar": "مريض",
+      "example": "Ich bin krank."
+    },
+    {
+      "id": "a1_gesund",
+      "de": "gesund",
+      "ar": "بصحة جيدة",
+      "example": "Morgen bin ich gesund."
+    },
+    {
+      "id": "a1_fieber",
+      "article": "das",
+      "de": "Fieber",
+      "ar": "الحمى",
+      "example": "Ich habe Fieber."
+    },
+    {
+      "id": "a1_wehtun",
+      "de": "wehtun",
+      "ar": "يؤلم",
+      "example": "Mein Bein tut weh."
+    },
+    {
+      "id": "a1_apotheke",
+      "article": "die",
+      "de": "Apotheke",
+      "ar": "الصيدلية",
+      "example": "Die Apotheke ist dort."
+    },
+    {
+      "id": "a1_auge",
+      "article": "das",
+      "de": "Auge",
+      "ar": "العين",
+      "example": "Meine Augen sind braun."
+    },
+    {
+      "id": "a1_ohr",
+      "article": "das",
+      "de": "Ohr",
+      "ar": "الودن",
+      "example": "Mein Ohr tut weh."
+    },
+    {
+      "id": "a1_nase",
+      "article": "die",
+      "de": "Nase",
+      "ar": "الأنف",
+      "example": "Die Nase ist klein."
+    },
+    {
+      "id": "a1_mund",
+      "article": "der",
+      "de": "Mund",
+      "ar": "الفم",
+      "example": "Der Mund ist offen."
+    },
+    {
+      "id": "a1_zahn",
+      "article": "der",
+      "de": "Zahn",
+      "ar": "السن",
+      "example": "Mein Zahn tut weh."
+    },
+    {
+      "id": "a1_bauch",
+      "article": "der",
+      "de": "Bauch",
+      "ar": "البطن",
+      "example": "Mein Bauch tut weh."
+    },
+    {
+      "id": "a1_rucken",
+      "article": "der",
+      "de": "Rücken",
+      "ar": "الضهر",
+      "example": "Mein Rücken tut weh."
+    },
+    {
+      "id": "a1_fuss",
+      "article": "der",
+      "de": "Fuß",
+      "ar": "القدم / الرجل من تحت",
+      "example": "Mein Fuß ist groß."
+    },
+    {
+      "id": "a1_finger",
+      "article": "der",
+      "de": "Finger",
+      "ar": "الصباع",
+      "example": "Der Finger tut weh."
+    },
+    {
+      "id": "a1_haar",
+      "article": "das",
+      "de": "Haar",
+      "ar": "الشعر",
+      "example": "Mein Haar ist lang."
+    },
+    {
+      "id": "a1_herz",
+      "article": "das",
+      "de": "Herz",
+      "ar": "القلب",
+      "example": "Das Herz schlägt schnell."
+    },
+    {
+      "id": "a1_gesicht",
+      "article": "das",
+      "de": "Gesicht",
+      "ar": "الوش",
+      "example": "Das Gesicht ist rund."
+    },
+    {
+      "id": "a1_hals",
+      "article": "der",
+      "de": "Hals",
+      "ar": "الرقبة / الزور",
+      "example": "Mein Hals tut weh."
+    },
+    {
+      "id": "a1_knie",
+      "article": "das",
+      "de": "Knie",
+      "ar": "الركبة",
+      "example": "Das Knie tut weh."
+    },
+    {
+      "id": "a1_schmerzen",
+      "article": "die",
+      "de": "Schmerzen",
+      "ar": "الألم",
+      "example": "Ich habe Schmerzen."
+    },
+    {
+      "id": "a1_husten",
+      "article": "der",
+      "de": "Husten",
+      "ar": "الكحة",
+      "example": "Ich habe Husten."
+    },
+    {
+      "id": "a1_schnupfen",
+      "article": "der",
+      "de": "Schnupfen",
+      "ar": "الزكام / الرشح",
+      "example": "Ich habe Schnupfen."
+    },
+    {
+      "id": "a1_medizin",
+      "article": "die",
+      "de": "Medizin",
+      "ar": "الدوا",
+      "example": "Die Medizin ist gut."
+    },
+    {
+      "id": "a1_tablette",
+      "article": "die",
+      "de": "Tablette",
+      "ar": "الحبة",
+      "example": "Ich nehme eine Tablette."
+    },
+    {
+      "id": "a1_krankenhaus",
+      "article": "das",
+      "de": "Krankenhaus",
+      "ar": "المستشفى",
+      "example": "Das Krankenhaus ist groß."
+    },
+    {
+      "id": "a1_sehen",
+      "de": "sehen",
+      "ar": "يشوف",
+      "example": "Ich sehe gut."
+    },
+    {
+      "id": "a1_horen",
+      "de": "hören",
+      "ar": "يسمع",
+      "example": "Ich höre gut."
+    },
+    {
+      "id": "a1_schlecht",
+      "de": "schlecht",
+      "ar": "وحش",
+      "example": "Mir geht es schlecht."
+    },
+    {
+      "id": "a1_korper",
+      "article": "der",
+      "de": "Körper",
+      "ar": "الجسم",
+      "example": "Der Körper braucht Wasser."
+    },
+    {
+      "id": "a1_lippe",
+      "article": "die",
+      "de": "Lippe",
+      "ar": "الشفة",
+      "example": "Die Lippe ist rot."
+    },
+    {
+      "id": "a1_zunge",
+      "article": "die",
+      "de": "Zunge",
+      "ar": "اللسان",
+      "example": "Die Zunge ist rosa."
+    },
+    {
+      "id": "a1_schulter",
+      "article": "die",
+      "de": "Schulter",
+      "ar": "الكتف",
+      "example": "Meine Schulter tut weh."
+    },
+    {
+      "id": "a1_ellbogen",
+      "article": "der",
+      "de": "Ellbogen",
+      "ar": "الكوع",
+      "example": "Der Ellbogen tut weh."
+    },
+    {
+      "id": "a1_daumen",
+      "article": "der",
+      "de": "Daumen",
+      "ar": "الإبهام",
+      "example": "Der Daumen ist kurz."
+    },
+    {
+      "id": "a1_brust",
+      "article": "die",
+      "de": "Brust",
+      "ar": "الصدر",
+      "example": "Meine Brust tut weh."
+    },
+    {
+      "id": "a1_magen",
+      "article": "der",
+      "de": "Magen",
+      "ar": "المعدة",
+      "example": "Mein Magen tut weh."
+    },
+    {
+      "id": "a1_stirn",
+      "article": "die",
+      "de": "Stirn",
+      "ar": "الجبهة",
+      "example": "Die Stirn ist warm."
+    },
+    {
+      "id": "a1_fit",
+      "de": "fit",
+      "ar": "لياقة",
+      "example": "Ich bin fit."
+    },
+    {
+      "id": "a1_durchfall",
+      "article": "der",
+      "de": "Durchfall",
+      "ar": "الإسهال",
+      "example": "Ich habe Durchfall."
+    },
+    {
+      "id": "a1_spritze",
+      "article": "die",
+      "de": "Spritze",
+      "ar": "الحقنة",
+      "example": "Die Spritze tut nicht weh."
+    },
+    {
+      "id": "a1_verband",
+      "article": "der",
+      "de": "Verband",
+      "ar": "الشاش / الضماد",
+      "example": "Ich brauche einen Verband."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "mein / meine",
+      "note_ar": "عشان تقول «بتاعي» بتتغير حسب الكلمة: mein للمذكر والمحايد، meine للمؤنث.",
+      "examples": [
+        "mein Kopf",
+        "meine Hand",
+        "mein Bein"
+      ]
+    },
+    {
+      "title": "wehtun",
+      "note_ar": "wehtun فعل منفصل. مع الشخص بنقول tut weh، والجزء weh بيروح في آخر الجملة.",
+      "examples": [
+        "Mein Kopf tut weh.",
+        "Meine Hand tut weh."
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Ein schlechter Tag",
+    "text": "Ich bin krank. Mein Kopf tut weh, und ich habe Fieber. Ich gehe zum Arzt. Danach gehe ich in die Apotheke. Morgen bin ich hoffentlich wieder gesund.",
+    "questions": [
+      {
+        "q": "Was tut weh?",
+        "options": [
+          "das Bein",
+          "der Kopf",
+          "die Hand"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wohin geht die Person danach?",
+        "options": [
+          "in die Schule",
+          "ins Büro",
+          "in die Apotheke"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich bin ___.",
+      "options": [
+        "krank",
+        "kranke",
+        "kranken"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Mein Kopf tut ___.",
+      "options": [
+        "krank",
+        "weh",
+        "gesund"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ Fieber.",
+      "options": [
+        "bin",
+        "hat",
+        "habe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein Zahn ___ weh.",
+      "options": [
+        "tut",
+        "tust",
+        "tun"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ gut.",
+      "options": [
+        "siehst",
+        "sehe",
+        "sieht"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Mit den Augen ___ ich.",
+      "options": [
+        "höre",
+        "rieche",
+        "sehe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein ___ tut weh, ich kann nicht essen.",
+      "options": [
+        "Hals",
+        "Haus",
+        "Hut"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich habe ___ und Fieber.",
+      "options": [
+        "Haus",
+        "Husten",
+        "Tante"
+      ],
+      "answer": 1
+    }
+  ]
+}

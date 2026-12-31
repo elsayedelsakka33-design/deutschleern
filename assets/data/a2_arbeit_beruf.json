@@ -1,0 +1,520 @@
+{
+  "id": "a2_arbeit_beruf",
+  "level": "A2",
+  "title": "Arbeit und Beruf",
+  "source": "original",
+  "lessons": [
+    "Die Stelle suchen",
+    "Im Büro",
+    "Im Team"
+  ],
+  "words": [
+    {
+      "id": "a2_vorstellungsgespraech",
+      "article": "das",
+      "de": "Vorstellungsgespräch",
+      "ar": "مقابلة الشغل",
+      "example": "Das Vorstellungsgespräch war gut."
+    },
+    {
+      "id": "a2_stelle",
+      "article": "die",
+      "de": "Stelle",
+      "ar": "الوظيفة",
+      "example": "Ich suche eine neue Stelle."
+    },
+    {
+      "id": "a2_einstellen",
+      "de": "einstellen",
+      "ar": "يوظّف",
+      "example": "Die Firma stellt zwei Leute ein."
+    },
+    {
+      "id": "a2_kuendigen",
+      "de": "kündigen",
+      "ar": "يستقيل / يفصل",
+      "example": "Er hat seinen Job gekündigt."
+    },
+    {
+      "id": "a2_kuendigung",
+      "article": "die",
+      "de": "Kündigung",
+      "ar": "الاستقالة / الفصل",
+      "example": "Die Kündigung kam überraschend."
+    },
+    {
+      "id": "a2_arbeitgeber",
+      "article": "der",
+      "de": "Arbeitgeber",
+      "ar": "صاحب الشغل",
+      "example": "Mein Arbeitgeber ist sehr fair."
+    },
+    {
+      "id": "a2_arbeitnehmer",
+      "article": "der",
+      "de": "Arbeitnehmer",
+      "ar": "الموظف",
+      "example": "Der Arbeitnehmer hat drei Wochen Urlaub."
+    },
+    {
+      "id": "a2_ueberstunde",
+      "article": "die",
+      "de": "Überstunde",
+      "ar": "ساعة إضافية",
+      "example": "Ich mache oft Überstunden."
+    },
+    {
+      "id": "a2_schicht",
+      "article": "die",
+      "de": "Schicht",
+      "ar": "الوردية",
+      "example": "Ich arbeite in der Nachtschicht."
+    },
+    {
+      "id": "a2_lohn",
+      "article": "der",
+      "de": "Lohn",
+      "ar": "الأجر",
+      "example": "Der Lohn ist gut."
+    },
+    {
+      "id": "a2_aufgabe",
+      "article": "die",
+      "de": "Aufgabe",
+      "ar": "المهمة",
+      "example": "Meine Aufgabe ist die Buchhaltung."
+    },
+    {
+      "id": "a2_buchhaltung",
+      "article": "die",
+      "de": "Buchhaltung",
+      "ar": "المحاسبة",
+      "example": "Die Buchhaltung ist im dritten Stock."
+    },
+    {
+      "id": "a2_verkauf",
+      "article": "der",
+      "de": "Verkauf",
+      "ar": "المبيعات",
+      "example": "Sie arbeitet im Verkauf."
+    },
+    {
+      "id": "a2_abteilung",
+      "article": "die",
+      "de": "Abteilung",
+      "ar": "القسم / الإدارة",
+      "example": "Ich arbeite in der Personalabteilung."
+    },
+    {
+      "id": "a2_besprechung",
+      "article": "die",
+      "de": "Besprechung",
+      "ar": "الاجتماع",
+      "example": "Die Besprechung beginnt um zehn."
+    },
+    {
+      "id": "a2_organisieren",
+      "de": "organisieren",
+      "ar": "ينظّم",
+      "example": "Ich organisiere die Termine."
+    },
+    {
+      "id": "a2_erledigen",
+      "de": "erledigen",
+      "ar": "ينجز",
+      "example": "Ich erledige die Aufgaben am Vormittag."
+    },
+    {
+      "id": "a2_zuverlaessig",
+      "de": "zuverlässig",
+      "ar": "موثوق فيه",
+      "example": "Er ist sehr zuverlässig."
+    },
+    {
+      "id": "a2_fleissig",
+      "de": "fleißig",
+      "ar": "مجتهد",
+      "example": "Meine Kollegin ist sehr fleißig."
+    },
+    {
+      "id": "a2_erfahrung",
+      "article": "die",
+      "de": "Erfahrung",
+      "ar": "الخبرة",
+      "example": "Ich habe zwei Jahre Erfahrung."
+    },
+    {
+      "id": "a2_qualifikation",
+      "article": "die",
+      "de": "Qualifikation",
+      "ar": "المؤهلات",
+      "example": "Meine Qualifikation ist gut."
+    },
+    {
+      "id": "a2_qualifiziert",
+      "de": "qualifiziert",
+      "ar": "مؤهل",
+      "example": "Sie ist sehr qualifiziert."
+    },
+    {
+      "id": "a2_team",
+      "article": "das",
+      "de": "Team",
+      "ar": "الفريق",
+      "example": "Ich arbeite gern im Team."
+    },
+    {
+      "id": "a2_zusammenarbeiten",
+      "de": "zusammenarbeiten",
+      "ar": "يشتغل مع بعض",
+      "example": "Wir arbeiten gut zusammen."
+    },
+    {
+      "id": "a2_vertrag",
+      "article": "der",
+      "de": "Vertrag",
+      "ar": "العقد",
+      "example": "Der Vertrag ist unterschrieben."
+    },
+    {
+      "id": "a2_unterschreiben",
+      "de": "unterschreiben",
+      "ar": "يوقّع",
+      "example": "Bitte unterschreiben Sie hier."
+    },
+    {
+      "id": "a2_beginnen",
+      "de": "beginnen",
+      "ar": "يبدأ",
+      "example": "Die Arbeit beginnt um acht."
+    },
+    {
+      "id": "a2_aufhoeren",
+      "de": "aufhören",
+      "ar": "يخلص / يبطّل",
+      "example": "Wann hört die Arbeit auf?"
+    },
+    {
+      "id": "a2_beantworten",
+      "de": "beantworten",
+      "ar": "يرد على",
+      "example": "Ich beantworte die E-Mail."
+    },
+    {
+      "id": "a2_email",
+      "article": "die",
+      "de": "E-Mail",
+      "ar": "الإيميل",
+      "example": "Ich schreibe eine E-Mail."
+    },
+    {
+      "id": "a2_telefonieren",
+      "de": "telefonieren",
+      "ar": "يكلّم بالتليفون",
+      "example": "Ich telefoniere mit dem Kunden."
+    },
+    {
+      "id": "a2_kunde_arbeit",
+      "article": "der",
+      "de": "Kunde",
+      "ar": "العميل",
+      "example": "Der Kunde wartet im Büro."
+    },
+    {
+      "id": "a2_bearbeiten",
+      "de": "bearbeiten",
+      "ar": "يعالج / يشتغل على",
+      "example": "Ich bearbeite die Akten."
+    },
+    {
+      "id": "a2_akte",
+      "article": "die",
+      "de": "Akte",
+      "ar": "الملف",
+      "example": "Die Akte ist im Schrank."
+    },
+    {
+      "id": "a2_computer",
+      "article": "der",
+      "de": "Computer",
+      "ar": "الكمبيوتر",
+      "example": "Der Computer funktioniert nicht."
+    },
+    {
+      "id": "a2_funktionieren",
+      "de": "funktionieren",
+      "ar": "يشتغل (جهاز)",
+      "example": "Das Telefon funktioniert gut."
+    },
+    {
+      "id": "a2_verantwortlich",
+      "de": "verantwortlich",
+      "ar": "مسؤول",
+      "example": "Ich bin für das Projekt verantwortlich."
+    },
+    {
+      "id": "a2_verantwortung",
+      "article": "die",
+      "de": "Verantwortung",
+      "ar": "المسؤولية",
+      "example": "Die Verantwortung ist groß."
+    },
+    {
+      "id": "a2_anstrengend",
+      "de": "anstrengend",
+      "ar": "متعب",
+      "example": "Die Arbeit ist anstrengend."
+    },
+    {
+      "id": "a2_interessant",
+      "de": "interessant",
+      "ar": "مثير للاهتمام",
+      "example": "Der Job ist interessant."
+    },
+    {
+      "id": "a2_puenktlichkeit",
+      "article": "die",
+      "de": "Pünktlichkeit",
+      "ar": "الالتزام بالمعاد",
+      "example": "Pünktlichkeit ist im Büro wichtig."
+    },
+    {
+      "id": "a2_krankmeldung",
+      "article": "die",
+      "de": "Krankmeldung",
+      "ar": "الإجازة المرضية",
+      "example": "Ich habe eine Krankmeldung vom Arzt."
+    },
+    {
+      "id": "a2_urlaubsantrag",
+      "article": "der",
+      "de": "Urlaubsantrag",
+      "ar": "طلب الإجازة",
+      "example": "Ich schreibe einen Urlaubsantrag."
+    },
+    {
+      "id": "a2_genehmigen",
+      "de": "genehmigen",
+      "ar": "يوافق على",
+      "example": "Der Chef genehmigt den Urlaub."
+    },
+    {
+      "id": "a2_weiterbildung",
+      "article": "die",
+      "de": "Weiterbildung",
+      "ar": "التدريب المستمر",
+      "example": "Die Firma bietet eine Weiterbildung an."
+    },
+    {
+      "id": "a2_gehaltserhoehung",
+      "article": "die",
+      "de": "Gehaltserhöhung",
+      "ar": "زيادة المرتب",
+      "example": "Ich bekomme eine Gehaltserhöhung."
+    },
+    {
+      "id": "a2_bekommen",
+      "de": "bekommen",
+      "ar": "يستلم / ياخد",
+      "example": "Ich bekomme einen neuen Laptop."
+    },
+    {
+      "id": "a2_arbeitsplatz",
+      "article": "der",
+      "de": "Arbeitsplatz",
+      "ar": "مكان الشغل",
+      "example": "Mein Arbeitsplatz ist sehr ruhig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "sollen (المفروض / لازم حد يقول)",
+      "explain_ar": "sollen بتتستخدم لما حد يقول لك تعمل حاجة، أو للكلام عن واجب من برا. وده مختلف عن müssen اللي بيقول إنك لازم من نفسك.",
+      "table": [
+        [
+          "",
+          "sollen"
+        ],
+        [
+          "ich",
+          "soll"
+        ],
+        [
+          "du",
+          "sollst"
+        ],
+        [
+          "er / sie / es",
+          "soll"
+        ],
+        [
+          "wir",
+          "sollen"
+        ],
+        [
+          "ihr",
+          "sollt"
+        ],
+        [
+          "sie / Sie",
+          "sollen"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich soll die Akten bearbeiten.",
+          "ar": "المفروض أشتغل على الملفات دي."
+        },
+        {
+          "de": "Du sollst pünktlich sein.",
+          "ar": "إنت المفروض تكون في معادك."
+        }
+      ],
+      "tip_ar": "sollen بتتصرف زي المودالات: الفعل الأساسي بيروح في الآخر بصيغة المصدر."
+    },
+    {
+      "title": "arbeiten als / bei / in (حروف الجر مع الشغل)",
+      "explain_ar": "بنقول arbeiten als لما نتكلم عن الوظيفة، وarbeiten bei لما نتكلم عن الشركة أو الشخص، وarbeiten in لما نتكلم عن المكان. وبعد bei بياخد Dativ.",
+      "examples": [
+        {
+          "de": "Ich arbeite als Lehrer.",
+          "ar": "أنا شغال مدرّس."
+        },
+        {
+          "de": "Ich arbeite bei einer Firma.",
+          "ar": "أنا شغال في شركة."
+        },
+        {
+          "de": "Sie arbeitet im Büro.",
+          "ar": "هي شغالة في المكتب."
+        }
+      ],
+      "tip_ar": "als للوظيفة، bei للشركة، in للمكان."
+    }
+  ],
+  "reading": {
+    "title": "Mein neuer Job",
+    "text": "Ich habe eine neue Stelle in einer Firma gefunden. Mein Chef ist sehr nett, und das Team ist freundlich. Ich arbeite in der Buchhaltung und beantworte viele E-Mails. Am Anfang war es anstrengend, aber jetzt bin ich zuverlässig und habe schon eine gute Erfahrung.",
+    "questions": [
+      {
+        "q": "Wo arbeitet die Person jetzt?",
+        "options": [
+          "in einer Schule",
+          "in einem Krankenhaus",
+          "in einer Firma"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was macht die Person in der Buchhaltung?",
+        "options": [
+          "Sie kocht.",
+          "Sie unterrichtet.",
+          "Sie beantwortet E-Mails."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie ist die Arbeit am Anfang?",
+        "options": [
+          "anstrengend",
+          "einfach",
+          "langweilig"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich ___ heute zwei Überstunden.",
+      "options": [
+        "machen",
+        "machst",
+        "mache"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Vorstellungsgespräch ___ gut.",
+      "options": [
+        "waren",
+        "war",
+        "wart"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Firma ___ zwei Leute ein.",
+      "options": [
+        "einstellt",
+        "einstellen",
+        "stellt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ als Lehrer.",
+      "options": [
+        "arbeiten",
+        "arbeitet",
+        "arbeite"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Du ___ pünktlich sein.",
+      "options": [
+        "sollen",
+        "sollst",
+        "soll"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich soll die Akten ___.",
+      "options": [
+        "bearbeiten",
+        "bearbeitet",
+        "bearbeite"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er hat seinen Job ___.",
+      "options": [
+        "kündigt",
+        "gekündigt",
+        "kündigen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich arbeite ___ einer Firma.",
+      "options": [
+        "in",
+        "als",
+        "bei"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich bin für das Projekt ___.",
+      "options": [
+        "verantwortliche",
+        "verantwortlich",
+        "verantwortlichen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir arbeiten gern im ___.",
+      "options": [
+        "Team",
+        "Teams",
+        "Teamen"
+      ],
+      "answer": 0
+    }
+  ]
+}

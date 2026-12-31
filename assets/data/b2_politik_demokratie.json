@@ -1,0 +1,574 @@
+{
+  "id": "b2_politik_demokratie",
+  "level": "B2",
+  "title": "Politik und Demokratie",
+  "source": "original",
+  "lessons": [
+    "Staat und Parlament",
+    "Rechte und Gerichte",
+    "Engagement und Teilhabe"
+  ],
+  "words": [
+    {
+      "id": "b2_verfassung",
+      "article": "die",
+      "de": "Verfassung",
+      "ar": "الدستور",
+      "example": "Die Verfassung schützt die Grundrechte."
+    },
+    {
+      "id": "b2_grundrecht",
+      "article": "das",
+      "de": "Grundrecht",
+      "ar": "الحق الأساسي",
+      "example": "Das Grundrecht auf Meinungsfreiheit ist wichtig."
+    },
+    {
+      "id": "b2_meinungsfreiheit",
+      "article": "die",
+      "de": "Meinungsfreiheit",
+      "ar": "حرية الرأي",
+      "example": "Die Meinungsfreiheit ist ein hohes Gut."
+    },
+    {
+      "id": "b2_pressefreiheit",
+      "article": "die",
+      "de": "Pressefreiheit",
+      "ar": "حرية الصحافة",
+      "example": "Die Pressefreiheit muss geschützt werden."
+    },
+    {
+      "id": "b2_bundestag",
+      "article": "der",
+      "de": "Bundestag",
+      "ar": "البوندستاغ (البرلمان)",
+      "example": "Der Bundestag beschließt die Gesetze."
+    },
+    {
+      "id": "b2_bundesrat",
+      "article": "der",
+      "de": "Bundesrat",
+      "ar": "مجلس الولايات",
+      "example": "Der Bundesrat vertritt die Länder."
+    },
+    {
+      "id": "b2_bundeskanzler",
+      "article": "der",
+      "de": "Bundeskanzler",
+      "ar": "المستشار",
+      "example": "Der Bundeskanzler leitet die Regierung."
+    },
+    {
+      "id": "b2_koalitionsvertrag",
+      "article": "der",
+      "de": "Koalitionsvertrag",
+      "ar": "اتفاق الائتلاف",
+      "example": "Der Koalitionsvertrag wurde unterschrieben."
+    },
+    {
+      "id": "b2_opposition",
+      "article": "die",
+      "de": "Opposition",
+      "ar": "المعارضة",
+      "example": "Die Opposition kritisiert den Entwurf."
+    },
+    {
+      "id": "b2_gesetzentwurf",
+      "article": "der",
+      "de": "Gesetzentwurf",
+      "ar": "مشروع القانون",
+      "example": "Der Gesetzentwurf wird morgen diskutiert."
+    },
+    {
+      "id": "b2_abstimmung",
+      "article": "die",
+      "de": "Abstimmung",
+      "ar": "التصويت",
+      "example": "Die Abstimmung dauerte zwei Stunden."
+    },
+    {
+      "id": "b2_wahlbeteiligung",
+      "article": "die",
+      "de": "Wahlbeteiligung",
+      "ar": "نسبة المشاركة في التصويت",
+      "example": "Die Wahlbeteiligung war sehr hoch."
+    },
+    {
+      "id": "b2_wahlkreis",
+      "article": "der",
+      "de": "Wahlkreis",
+      "ar": "الدائرة الانتخابية",
+      "example": "Der Wahlkreis hat fünfzigtausend Einwohner."
+    },
+    {
+      "id": "b2_partei",
+      "article": "die",
+      "de": "Partei",
+      "ar": "الحزب",
+      "example": "Die Partei hat ein neues Programm."
+    },
+    {
+      "id": "b2_lobbygruppe",
+      "article": "die",
+      "de": "Lobbygruppe",
+      "ar": "جماعة الضغط",
+      "example": "Die Lobbygruppe versucht, das Gesetz zu ändern."
+    },
+    {
+      "id": "b2_interessenverband",
+      "article": "der",
+      "de": "Interessenverband",
+      "ar": "جمعية المصالح",
+      "example": "Der Interessenverband unterstützt die Pläne."
+    },
+    {
+      "id": "b2_buergerinitiative",
+      "article": "die",
+      "de": "Bürgerinitiative",
+      "ar": "مبادرة المواطنين",
+      "example": "Die Bürgerinitiative sammelt Unterschriften."
+    },
+    {
+      "id": "b2_unterschriftensammlung",
+      "article": "die",
+      "de": "Unterschriftensammlung",
+      "ar": "جمع التوقيعات",
+      "example": "Die Unterschriftensammlung war erfolgreich."
+    },
+    {
+      "id": "b2_volksabstimmung",
+      "article": "die",
+      "de": "Volksabstimmung",
+      "ar": "الاستفتاء الشعبي",
+      "example": "Die Volksabstimmung entscheidet über das Projekt."
+    },
+    {
+      "id": "b2_rechtsstaat",
+      "article": "der",
+      "de": "Rechtsstaat",
+      "ar": "دولة القانون",
+      "example": "Deutschland ist ein Rechtsstaat."
+    },
+    {
+      "id": "b2_gewaltenteilung",
+      "article": "die",
+      "de": "Gewaltenteilung",
+      "ar": "الفصل بين السلطات",
+      "example": "Die Gewaltenteilung schützt vor Machtmissbrauch."
+    },
+    {
+      "id": "b2_justiz",
+      "article": "die",
+      "de": "Justiz",
+      "ar": "القضاء",
+      "example": "Die Justiz arbeitet unabhängig."
+    },
+    {
+      "id": "b2_richter",
+      "article": "der",
+      "de": "Richter",
+      "ar": "القاضي",
+      "example": "Der Richter verkündet das Urteil."
+    },
+    {
+      "id": "b2_urteil",
+      "article": "das",
+      "de": "Urteil",
+      "ar": "الحكم القضائي",
+      "example": "Das Urteil wurde heute gesprochen."
+    },
+    {
+      "id": "b2_klage",
+      "article": "die",
+      "de": "Klage",
+      "ar": "الدعوى",
+      "example": "Die Klage wurde eingereicht."
+    },
+    {
+      "id": "b2_menschenrechte",
+      "article": "die",
+      "de": "Menschenrechte",
+      "ar": "حقوق الإنسان",
+      "example": "Die Menschenrechte gelten für alle."
+    },
+    {
+      "id": "b2_teilhabe",
+      "article": "die",
+      "de": "Teilhabe",
+      "ar": "المشاركة",
+      "example": "Die politische Teilhabe ist wichtig."
+    },
+    {
+      "id": "b2_zivilgesellschaft",
+      "article": "die",
+      "de": "Zivilgesellschaft",
+      "ar": "المجتمع المدني",
+      "example": "Die Zivilgesellschaft spielt eine große Rolle."
+    },
+    {
+      "id": "b2_protestbewegung",
+      "article": "die",
+      "de": "Protestbewegung",
+      "ar": "حركة الاحتجاج",
+      "example": "Die Protestbewegung wächst jeden Monat."
+    },
+    {
+      "id": "b2_korruption",
+      "article": "die",
+      "de": "Korruption",
+      "ar": "الفساد",
+      "example": "Die Korruption wird bekämpft."
+    },
+    {
+      "id": "b2_populismus",
+      "article": "der",
+      "de": "Populismus",
+      "ar": "الشعبوية",
+      "example": "Der Populismus fordert einfache Lösungen."
+    },
+    {
+      "id": "b2_staatsbuergerschaft",
+      "article": "die",
+      "de": "Staatsbürgerschaft",
+      "ar": "الجنسية",
+      "example": "Die Staatsbürgerschaft bringt Pflichten mit sich."
+    },
+    {
+      "id": "b2_abstimmen",
+      "de": "abstimmen",
+      "ar": "يصوّت",
+      "example": "Wir stimmen am Freitag ab."
+    },
+    {
+      "id": "b2_beschliessen",
+      "de": "beschließen",
+      "ar": "يقرر / يصدّق",
+      "example": "Der Rat beschließt das neue Gesetz."
+    },
+    {
+      "id": "b2_verabschieden",
+      "de": "verabschieden",
+      "ar": "يقرّ (قانون)",
+      "example": "Das Parlament verabschiedet das Gesetz."
+    },
+    {
+      "id": "b2_mitbestimmen",
+      "de": "mitbestimmen",
+      "ar": "يشارك في القرار",
+      "example": "Die Bürger können mitbestimmen."
+    },
+    {
+      "id": "b2_sich_engagieren",
+      "de": "sich engagieren",
+      "ar": "يتطوع / ينشط",
+      "example": "Sie engagiert sich in der Politik."
+    },
+    {
+      "id": "b2_vertreten",
+      "de": "vertreten",
+      "ar": "يمثّل",
+      "example": "Der Abgeordnete vertritt seine Region."
+    },
+    {
+      "id": "b2_durchsetzen",
+      "de": "durchsetzen",
+      "ar": "يفرض / ينجح في تطبيق",
+      "example": "Die Regierung hat ihre Pläne durchgesetzt."
+    },
+    {
+      "id": "b2_wahlurne",
+      "article": "die",
+      "de": "Wahlurne",
+      "ar": "صندوق الانتخاب",
+      "example": "Die Wahlurne steht im Rathaus."
+    },
+    {
+      "id": "b2_stimme",
+      "article": "die",
+      "de": "Stimme",
+      "ar": "الصوت الانتخابي",
+      "example": "Jede Stimme zählt."
+    },
+    {
+      "id": "b2_stimmabgabe",
+      "article": "die",
+      "de": "Stimmabgabe",
+      "ar": "الإدلاء بالصوت",
+      "example": "Die Stimmabgabe war am Sonntag."
+    },
+    {
+      "id": "b2_stadtrat",
+      "article": "der",
+      "de": "Stadtrat",
+      "ar": "المجلس البلدي",
+      "example": "Der Stadtrat tagt jeden Monat."
+    },
+    {
+      "id": "b2_buergermeister",
+      "article": "der",
+      "de": "Bürgermeister",
+      "ar": "عمدة المدينة",
+      "example": "Der Bürgermeister hält eine Rede."
+    },
+    {
+      "id": "b2_regierungskoalition",
+      "article": "die",
+      "de": "Regierungskoalition",
+      "ar": "ائتلاف الحكومة",
+      "example": "Die Regierungskoalition hält zusammen."
+    },
+    {
+      "id": "b2_ausschuss",
+      "article": "der",
+      "de": "Ausschuss",
+      "ar": "اللجنة",
+      "example": "Der Ausschuss prüft den Vorschlag."
+    },
+    {
+      "id": "b2_verordnung",
+      "article": "die",
+      "de": "Verordnung",
+      "ar": "اللائحة",
+      "example": "Die Verordnung gilt ab Montag."
+    },
+    {
+      "id": "b2_grundgesetz",
+      "article": "das",
+      "de": "Grundgesetz",
+      "ar": "القانون الأساسي",
+      "example": "Das Grundgesetz ist die Verfassung."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Indirekte Rede mit Konjunktiv I (الكلام المنقول بالتفصيل)",
+      "explain_ar": "في الكلام المنقول الرسمي (الأخبار والمقالات) بنستخدم Konjunktiv I. صيغة المفرد هي الأساس: ich sei، du sei(e)st، er sei، ich habe، er habe، er komme، er werde. لو الشكل بيساوي الـ Indikativ (زي wir kommen)، بنستخدم Konjunktiv II بدل منه.",
+      "examples": [
+        {
+          "de": "Der Minister sagt, die Reform sei notwendig.",
+          "ar": "الوزير بيقول إن الإصلاح ضروري."
+        },
+        {
+          "de": "Sie erklärte, sie habe den Entwurf gelesen.",
+          "ar": "هي وضحت إنها قرأت المشروع."
+        },
+        {
+          "de": "Die Sprecherin meinte, man werde bald entscheiden.",
+          "ar": "المتحدثة قالت إنهم هيقرروا قريب."
+        }
+      ],
+      "table": [
+        [
+          "الفعل",
+          "Indikativ",
+          "Konjunktiv I"
+        ],
+        [
+          "sein",
+          "er ist",
+          "er sei"
+        ],
+        [
+          "haben",
+          "er hat",
+          "er habe"
+        ],
+        [
+          "werden",
+          "er wird",
+          "er werde"
+        ],
+        [
+          "kommen",
+          "er kommt",
+          "er komme"
+        ]
+      ],
+      "tip_ar": "Konjunktiv I بيكون محايد في النقل، ولو عايز تقول إنك مش متأكد من الكلام، بيكون ده هو المقصود."
+    },
+    {
+      "title": "Infinitivkonstruktionen (ohne … zu، anstatt … zu، statt … zu)",
+      "explain_ar": "ohne … zu معناها \"من غير\"، وanstatt/statt … zu معناها \"بدل ما\". الفاعل في الجملة الرئيسية والفاعل في الـ Infinitiv لازم يكونوا نفس الشخص، وفي الحالة دي بنكتب الجملة بـ Infinitiv بدل جملة فرعية كاملة.",
+      "examples": [
+        {
+          "de": "Er kam, ohne sich zu entschuldigen.",
+          "ar": "هو جه من غير ما يعتذر."
+        },
+        {
+          "de": "Statt das Auto zu nehmen, fährt sie Rad.",
+          "ar": "بدل ما تاخد العربية، هي بتركب عجلة."
+        },
+        {
+          "de": "Man sollte Energie sparen, anstatt Geld zu verschwenden.",
+          "ar": "لازم نوفر طاقة بدل ما نبدد فلوس."
+        }
+      ],
+      "table": [
+        [
+          "الصيغة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "ohne … zu",
+          "من غير ما",
+          "Ohne zu zögern, unterschrieb er."
+        ],
+        [
+          "statt … zu",
+          "بدل ما",
+          "Statt zu warten, ging sie."
+        ],
+        [
+          "anstatt … zu",
+          "بدل ما (أقوى شوية)",
+          "Anstatt zu lügen, sagte er die Wahrheit."
+        ]
+      ],
+      "tip_ar": "لو الفاعلين مختلفين، استخدم جملة فرعية بـ ohne dass أو statt dass، مش Infinitiv."
+    }
+  ],
+  "reading": {
+    "title": "Der lange Weg eines Gesetzes",
+    "text": "Bevor ein Gesetz in Kraft tritt, durchläuft es in Deutschland mehrere Stationen. Meist beginnt der Prozess mit einem Entwurf, den ein Ministerium ausarbeitet. Dabei werden Verbände und Interessengruppen angehört, was zwar Zeit kostet, aber Fehler vermeiden helfen soll. Anschließend berät der Bundestag über die Vorlage, und die Abgeordneten stimmen darüber ab. Da viele Gesetze auch die Länder betreffen, muss zudem der Bundesrat zustimmen. Kritiker bemängeln, dass Lobbygruppen bei der Ausarbeitung oft bessere Zugänge haben als einfache Bürger. Befürworter entgegnen, dass gerade die Anhörung allen Betroffenen eine Stimme gebe. Nicht selten wird ein Vorschlag nach langen Verhandlungen so verändert, dass am Ende ein Kompromiss steht, mit dem die meisten Beteiligten leben können. Umstritten bleibt, ob dieses Verfahren den Willen der Wähler tatsächlich widerspiegelt. Zudem gibt es Ausschüsse, in denen Experten einzelne Passagen eines Entwurfs prüfen, bevor das Plenum darüber debattiert. Diese Arbeit findet meist hinter verschlossenen Türen statt und wird selten öffentlich diskutiert. Politikwissenschaftler fordern deshalb mehr Transparenz, damit Bürger die Entscheidungen besser nachvollziehen können.",
+    "questions": [
+      {
+        "q": "Wer schreibt den ersten Entwurf eines Gesetzes?",
+        "options": [
+          "Ein Ministerium arbeitet den Entwurf aus.",
+          "Der Bundesrat formuliert zuerst einen Text.",
+          "Die Bürger reichen direkt einen Entwurf im Bundestag ein."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum ist die Anhörung von Verbänden wichtig?",
+        "options": [
+          "Sie beschleunigt das Verfahren erheblich.",
+          "Sie soll helfen, Fehler im Gesetz zu vermeiden.",
+          "Sie ersetzt die Abstimmung im Bundestag."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum muss auch der Bundesrat zustimmen?",
+        "options": [
+          "Der Bundesrat entscheidet über die Höhe der Steuern allein.",
+          "Der Bundesrat prüft die Wahlergebnisse.",
+          "Viele Gesetze betreffen die Bundesländer."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was kritisieren manche am Verfahren?",
+        "options": [
+          "Lobbygruppen haben bei der Ausarbeitung oft einen leichteren Zugang.",
+          "Die Anhörung dauert zu kurz, um Ergebnisse zu bringen.",
+          "Die Abgeordneten lesen die Gesetze nie vollständig."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was zeigt der Text über Kompromisse?",
+        "options": [
+          "Kompromisse werden meist ohne Verhandlungen beschlossen.",
+          "Vorschläge werden oft so verändert, dass die meisten Beteiligten zustimmen können.",
+          "Kompromisse verhindern jede weitere Diskussion im Parlament."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Der Minister sagt, die Reform ___ notwendig.",
+      "options": [
+        "sei",
+        "ist",
+        "war"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie erklärte, sie ___ den Entwurf gelesen.",
+      "options": [
+        "hat",
+        "habe",
+        "hätte"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er kam, ___ sich zu entschuldigen.",
+      "options": [
+        "statt",
+        "damit",
+        "ohne"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ zu warten, ging sie sofort.",
+      "options": [
+        "Statt",
+        "Ohne",
+        "Damit"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Demokratie lebt von der ___.",
+      "options": [
+        "teilhaben",
+        "Teilhabe",
+        "teilhabend"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Gesetz ___ im Januar beschlossen.",
+      "options": [
+        "worden",
+        "werden",
+        "wurde"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Regierung hat ihre Pläne ___.",
+      "options": [
+        "durchgesetzt",
+        "durchsetzen",
+        "durchsetzt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Richter verkündet das ___.",
+      "options": [
+        "Urteile",
+        "Urteil",
+        "urteilen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Abgeordnete ___ ihre Region.",
+      "options": [
+        "vertreten",
+        "vertrat",
+        "vertritt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Man sollte nicht ___, sondern handeln.",
+      "options": [
+        "zu reden",
+        "nur reden",
+        "reden nur"
+      ],
+      "answer": 1
+    }
+  ]
+}

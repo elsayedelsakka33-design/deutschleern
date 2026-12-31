@@ -1,0 +1,534 @@
+{
+  "id": "a2_wetter_natur",
+  "level": "A2",
+  "title": "Wetter, Jahreszeiten und Natur",
+  "source": "original",
+  "lessons": [
+    "Das Wetter beschreiben",
+    "Die Jahreszeiten",
+    "Natur und Umwelt"
+  ],
+  "words": [
+    {
+      "id": "a2_sturm",
+      "article": "der",
+      "de": "Sturm",
+      "ar": "العاصفة",
+      "example": "Heute gibt es einen starken Sturm."
+    },
+    {
+      "id": "a2_hagel",
+      "article": "der",
+      "de": "Hagel",
+      "ar": "البَرَد (حبيبات الثلج)",
+      "example": "Der Hagel ist sehr laut."
+    },
+    {
+      "id": "a2_frost",
+      "article": "der",
+      "de": "Frost",
+      "ar": "الصقيع",
+      "example": "Im Winter gibt es oft Frost."
+    },
+    {
+      "id": "a2_feuchtigkeit",
+      "article": "die",
+      "de": "Feuchtigkeit",
+      "ar": "الرطوبة",
+      "example": "Die Feuchtigkeit ist heute hoch."
+    },
+    {
+      "id": "a2_regenschirm",
+      "article": "der",
+      "de": "Regenschirm",
+      "ar": "الشمسية",
+      "example": "Ich nehme den Regenschirm mit."
+    },
+    {
+      "id": "a2_wettervorhersage",
+      "article": "die",
+      "de": "Wettervorhersage",
+      "ar": "توقعات الطقس",
+      "example": "Die Wettervorhersage sagt Regen."
+    },
+    {
+      "id": "a2_baum",
+      "article": "der",
+      "de": "Baum",
+      "ar": "الشجرة",
+      "example": "Der Baum ist sehr alt."
+    },
+    {
+      "id": "a2_blume",
+      "article": "die",
+      "de": "Blume",
+      "ar": "الزهرة",
+      "example": "Die Blume ist rosa."
+    },
+    {
+      "id": "a2_gras",
+      "article": "das",
+      "de": "Gras",
+      "ar": "العشب",
+      "example": "Das Gras ist grün."
+    },
+    {
+      "id": "a2_wald",
+      "article": "der",
+      "de": "Wald",
+      "ar": "الغابة",
+      "example": "Der Wald ist sehr groß."
+    },
+    {
+      "id": "a2_fluss",
+      "article": "der",
+      "de": "Fluss",
+      "ar": "النهر",
+      "example": "Der Fluss ist lang."
+    },
+    {
+      "id": "a2_see",
+      "article": "der",
+      "de": "See",
+      "ar": "البحيرة",
+      "example": "Der See ist ruhig."
+    },
+    {
+      "id": "a2_berg",
+      "article": "der",
+      "de": "Berg",
+      "ar": "الجبل",
+      "example": "Der Berg ist sehr hoch."
+    },
+    {
+      "id": "a2_wueste",
+      "article": "die",
+      "de": "Wüste",
+      "ar": "الصحراء",
+      "example": "Die Wüste ist sehr heiß."
+    },
+    {
+      "id": "a2_tier",
+      "article": "das",
+      "de": "Tier",
+      "ar": "الحيوان",
+      "example": "Das Tier schläft im Wald."
+    },
+    {
+      "id": "a2_vogel",
+      "article": "der",
+      "de": "Vogel",
+      "ar": "الطير",
+      "example": "Der Vogel singt am Morgen."
+    },
+    {
+      "id": "a2_umwelt",
+      "article": "die",
+      "de": "Umwelt",
+      "ar": "البيئة",
+      "example": "Wir müssen die Umwelt schützen."
+    },
+    {
+      "id": "a2_schuetzen",
+      "de": "schützen",
+      "ar": "يحمي",
+      "example": "Wir schützen die Natur."
+    },
+    {
+      "id": "a2_natur",
+      "article": "die",
+      "de": "Natur",
+      "ar": "الطبيعة",
+      "example": "Die Natur ist sehr schön."
+    },
+    {
+      "id": "a2_muell",
+      "article": "der",
+      "de": "Müll",
+      "ar": "الزبالة",
+      "example": "Der Müll liegt auf der Straße."
+    },
+    {
+      "id": "a2_recyceln",
+      "de": "recyceln",
+      "ar": "يعيد التدوير",
+      "example": "Plastik kann man recyceln."
+    },
+    {
+      "id": "a2_verschmutzen",
+      "de": "verschmutzen",
+      "ar": "يلوّث",
+      "example": "Die Fabriken verschmutzen die Luft."
+    },
+    {
+      "id": "a2_verschmutzung",
+      "article": "die",
+      "de": "Verschmutzung",
+      "ar": "التلوث",
+      "example": "Die Verschmutzung ist ein großes Problem."
+    },
+    {
+      "id": "a2_energie",
+      "article": "die",
+      "de": "Energie",
+      "ar": "الطاقة",
+      "example": "Sonnenenergie ist sauber."
+    },
+    {
+      "id": "a2_umweltfreundlich",
+      "de": "umweltfreundlich",
+      "ar": "صديق للبيئة",
+      "example": "Ein Fahrrad ist umweltfreundlich."
+    },
+    {
+      "id": "a2_klimawandel",
+      "article": "der",
+      "de": "Klimawandel",
+      "ar": "التغيّر المناخي",
+      "example": "Der Klimawandel ist sehr wichtig."
+    },
+    {
+      "id": "a2_steigen",
+      "de": "steigen",
+      "ar": "يرتفع",
+      "example": "Die Temperatur steigt im Sommer."
+    },
+    {
+      "id": "a2_fallen",
+      "de": "fallen",
+      "ar": "ينزل (الحرارة)",
+      "example": "Die Temperatur fällt in der Nacht."
+    },
+    {
+      "id": "a2_wachsen",
+      "de": "wachsen",
+      "ar": "ينمو",
+      "example": "Die Blumen wachsen im Frühling."
+    },
+    {
+      "id": "a2_bluehen",
+      "de": "blühen",
+      "ar": "يزهر",
+      "example": "Der Baum blüht im April."
+    },
+    {
+      "id": "a2_schatten",
+      "article": "der",
+      "de": "Schatten",
+      "ar": "الظل",
+      "example": "Im Schatten ist es kühl."
+    },
+    {
+      "id": "a2_feucht",
+      "de": "feucht",
+      "ar": "رطب",
+      "example": "Die Luft ist heute feucht."
+    },
+    {
+      "id": "a2_heiter",
+      "de": "heiter",
+      "ar": "صافي (الجو)",
+      "example": "Am Nachmittag wird es heiter."
+    },
+    {
+      "id": "a2_sonnenschein",
+      "article": "der",
+      "de": "Sonnenschein",
+      "ar": "ضوء الشمس",
+      "example": "Der Sonnenschein tut gut."
+    },
+    {
+      "id": "a2_hitze",
+      "article": "die",
+      "de": "Hitze",
+      "ar": "الحر",
+      "example": "Die Hitze im Sommer ist groß."
+    },
+    {
+      "id": "a2_kaelte",
+      "article": "die",
+      "de": "Kälte",
+      "ar": "البرد",
+      "example": "Die Kälte im Winter ist schlimm."
+    },
+    {
+      "id": "a2_giessen",
+      "de": "gießen",
+      "ar": "يسقي",
+      "example": "Ich gieße die Blumen jeden Tag."
+    },
+    {
+      "id": "a2_feuer",
+      "article": "das",
+      "de": "Feuer",
+      "ar": "النار",
+      "example": "Das Feuer im Wald ist gefährlich."
+    },
+    {
+      "id": "a2_blitz",
+      "article": "der",
+      "de": "Blitz",
+      "ar": "البرق",
+      "example": "Der Blitz ist sehr hell."
+    },
+    {
+      "id": "a2_donner",
+      "article": "der",
+      "de": "Donner",
+      "ar": "الرعد",
+      "example": "Der Donner ist laut."
+    },
+    {
+      "id": "a2_trocknen",
+      "de": "trocknen",
+      "ar": "يجف",
+      "example": "Die Wäsche trocknet in der Sonne."
+    },
+    {
+      "id": "a2_abfall",
+      "article": "der",
+      "de": "Abfall",
+      "ar": "الزبالة (عامة)",
+      "example": "Der Abfall gehört in die Tonne."
+    },
+    {
+      "id": "a2_schneeflocke",
+      "article": "die",
+      "de": "Schneeflocke",
+      "ar": "ندفة الثلج",
+      "example": "Die Schneeflocke ist weiß."
+    },
+    {
+      "id": "a2_regenbogen",
+      "article": "der",
+      "de": "Regenbogen",
+      "ar": "قوس قزح",
+      "example": "Nach dem Regen sehen wir einen Regenbogen."
+    },
+    {
+      "id": "a2_huegel",
+      "article": "der",
+      "de": "Hügel",
+      "ar": "التل",
+      "example": "Der Hügel ist grün."
+    },
+    {
+      "id": "a2_tal",
+      "article": "das",
+      "de": "Tal",
+      "ar": "الوادي",
+      "example": "Das Tal ist sehr tief."
+    },
+    {
+      "id": "a2_insel",
+      "article": "die",
+      "de": "Insel",
+      "ar": "الجزيرة",
+      "example": "Die Insel ist klein."
+    },
+    {
+      "id": "a2_pflanze",
+      "article": "die",
+      "de": "Pflanze",
+      "ar": "النبات",
+      "example": "Die Pflanze braucht Wasser."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nebensatz mit wenn (لما / إذا)",
+      "explain_ar": "wenn بتقدم شرط أو وقت متكرر. في الجملة الفرعية الفعل بيروح لآخر الجملة، والجملة الرئيسية بعد الفاصلة بتبدأ بالفعل مباشرة.",
+      "table": [
+        [
+          "النوع",
+          "مثال"
+        ],
+        [
+          "شرط (إذا)",
+          "Wenn es regnet, nehme ich den Schirm."
+        ],
+        [
+          "وقت متكرر (كل ما)",
+          "Wenn ich Zeit habe, lese ich."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wenn es kalt ist, trage ich eine Jacke.",
+          "ar": "لو الجو برد، بلبس جاكيت."
+        },
+        {
+          "de": "Wenn die Sonne scheint, gehen wir in den Park.",
+          "ar": "لما الشمس تطلع، بنروح الحديقة."
+        }
+      ],
+      "tip_ar": "الفعل في آخر جملة wenn، ولو wenn بدأت الجملة، الفعل الرئيسي بيبقى بعد الفاصلة مباشرة."
+    },
+    {
+      "title": "Wetterausdrücke mit es",
+      "explain_ar": "عشان نوصف الجو بنستخدم es من غير ما يكون لها معنى محدد: es regnet، es schneit، es ist kalt.",
+      "table": [
+        [
+          "التعبير",
+          "معناه"
+        ],
+        [
+          "Es regnet.",
+          "بيمطر"
+        ],
+        [
+          "Es schneit.",
+          "بيتلج"
+        ],
+        [
+          "Es ist kalt.",
+          "الجو برد"
+        ],
+        [
+          "Es ist windig.",
+          "فيه هوا"
+        ],
+        [
+          "Es gibt Nebel.",
+          "فيه ضباب"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wie ist das Wetter heute? Es ist sonnig.",
+          "ar": "الجو عامل إيه النهاردة؟ الجو مشمس."
+        },
+        {
+          "de": "Im Winter schneit es oft.",
+          "ar": "في الشتا بيتلج كتير."
+        }
+      ],
+      "tip_ar": "es هنا مش ليها معنى، وده بيتقال زي «بيمطر» في العربي."
+    }
+  ],
+  "reading": {
+    "title": "Das Wetter im Frühling",
+    "text": "Im Frühling wird das Wetter besser. Die Sonne scheint oft, und die Blumen wachsen im Park. Am Wochenende wollen wir in den Wald gehen. Die Wettervorhersage sagt aber Regen. Deshalb nehmen wir einen Regenschirm mit, wenn wir gehen.",
+    "questions": [
+      {
+        "q": "Wann wird das Wetter besser?",
+        "options": [
+          "im Winter",
+          "im Sommer",
+          "im Frühling"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wohin wollen die Personen am Wochenende?",
+        "options": [
+          "ans Meer",
+          "in den Wald",
+          "in die Stadt"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was sagt die Wettervorhersage?",
+        "options": [
+          "Schnee",
+          "Sonne",
+          "Regen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Es ___ heute.",
+      "options": [
+        "regnen",
+        "regnet",
+        "regne"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Im Winter ___ es oft.",
+      "options": [
+        "schneien",
+        "schnee",
+        "schneit"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ es regnet, nehme ich den Schirm.",
+      "options": [
+        "Denn",
+        "Wenn",
+        "Dann"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Baum ___ im April.",
+      "options": [
+        "blühen",
+        "blüht",
+        "blühe"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Temperatur ___ im Sommer.",
+      "options": [
+        "steigt",
+        "steigen",
+        "steige"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir müssen die Umwelt ___.",
+      "options": [
+        "schützt",
+        "schütze",
+        "schützen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Luft ist ___.",
+      "options": [
+        "verschmutzen",
+        "verschmutzt",
+        "verschmutze"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Im ___ ist es kühl.",
+      "options": [
+        "Schattens",
+        "Schatte",
+        "Schatten"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ein Fahrrad ist ___.",
+      "options": [
+        "umweltfreundlich",
+        "umweltfreundliche",
+        "umweltfreundlichen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Blumen ___ im Frühling.",
+      "options": [
+        "wachsen",
+        "wächst",
+        "wachse"
+      ],
+      "answer": 0
+    }
+  ]
+}

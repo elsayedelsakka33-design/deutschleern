@@ -1,0 +1,539 @@
+{
+  "id": "a2_wohnen_stadt",
+  "level": "A2",
+  "title": "Wohnen und Stadt",
+  "source": "original",
+  "lessons": [
+    "Eine Wohnung suchen",
+    "Probleme in der Wohnung",
+    "Umzug und Stadtteile"
+  ],
+  "words": [
+    {
+      "id": "a2_mietwohnung",
+      "article": "die",
+      "de": "Mietwohnung",
+      "ar": "الشقة المؤجرة",
+      "example": "Wir suchen eine Mietwohnung."
+    },
+    {
+      "id": "a2_mietvertrag",
+      "article": "der",
+      "de": "Mietvertrag",
+      "ar": "عقد الإيجار",
+      "example": "Der Mietvertrag ist unterschrieben."
+    },
+    {
+      "id": "a2_kaution",
+      "article": "die",
+      "de": "Kaution",
+      "ar": "التأمين (الإيجار)",
+      "example": "Die Kaution ist tausend Euro."
+    },
+    {
+      "id": "a2_vermieter",
+      "article": "der",
+      "de": "Vermieter",
+      "ar": "المؤجّر",
+      "example": "Der Vermieter wohnt im Haus."
+    },
+    {
+      "id": "a2_nebenkosten",
+      "article": "die",
+      "de": "Nebenkosten",
+      "ar": "المصاريف الإضافية",
+      "example": "Die Nebenkosten sind hoch."
+    },
+    {
+      "id": "a2_heizung",
+      "article": "die",
+      "de": "Heizung",
+      "ar": "التدفئة",
+      "example": "Die Heizung ist kaputt."
+    },
+    {
+      "id": "a2_kaputt",
+      "de": "kaputt",
+      "ar": "عطلان",
+      "example": "Der Herd ist kaputt."
+    },
+    {
+      "id": "a2_reparieren",
+      "de": "reparieren",
+      "ar": "يصلّح",
+      "example": "Der Mann repariert die Lampe."
+    },
+    {
+      "id": "a2_herd",
+      "article": "der",
+      "de": "Herd",
+      "ar": "البوتاجاز",
+      "example": "Der Herd ist neu."
+    },
+    {
+      "id": "a2_spuelmaschine",
+      "article": "die",
+      "de": "Spülmaschine",
+      "ar": "غسالة الأطباق",
+      "example": "Die Spülmaschine ist voll."
+    },
+    {
+      "id": "a2_waschmaschine",
+      "article": "die",
+      "de": "Waschmaschine",
+      "ar": "الغسالة",
+      "example": "Die Waschmaschine läuft."
+    },
+    {
+      "id": "a2_wohnzimmer",
+      "article": "das",
+      "de": "Wohnzimmer",
+      "ar": "الصالة",
+      "example": "Das Wohnzimmer ist groß."
+    },
+    {
+      "id": "a2_schlafzimmer",
+      "article": "das",
+      "de": "Schlafzimmer",
+      "ar": "أوضة النوم",
+      "example": "Das Schlafzimmer ist hell."
+    },
+    {
+      "id": "a2_keller",
+      "article": "der",
+      "de": "Keller",
+      "ar": "القبو",
+      "example": "Im Keller ist es kalt."
+    },
+    {
+      "id": "a2_gegend",
+      "article": "die",
+      "de": "Gegend",
+      "ar": "المنطقة",
+      "example": "Die Gegend ist sehr schön."
+    },
+    {
+      "id": "a2_ruhig",
+      "de": "ruhig",
+      "ar": "هادي",
+      "example": "Die Straße ist ruhig."
+    },
+    {
+      "id": "a2_laut",
+      "de": "laut",
+      "ar": "عالي / مزعج",
+      "example": "Die Stadt ist sehr laut."
+    },
+    {
+      "id": "a2_innenstadt",
+      "article": "die",
+      "de": "Innenstadt",
+      "ar": "وسط البلد",
+      "example": "Die Innenstadt ist immer voll."
+    },
+    {
+      "id": "a2_zentrum",
+      "article": "das",
+      "de": "Zentrum",
+      "ar": "المركز",
+      "example": "Das Zentrum ist weit weg."
+    },
+    {
+      "id": "a2_vorort",
+      "article": "der",
+      "de": "Vorort",
+      "ar": "الضاحية",
+      "example": "Wir wohnen in einem Vorort."
+    },
+    {
+      "id": "a2_post",
+      "article": "die",
+      "de": "Post",
+      "ar": "مكتب البريد",
+      "example": "Die Post ist neben der Bank."
+    },
+    {
+      "id": "a2_rathaus",
+      "article": "das",
+      "de": "Rathaus",
+      "ar": "البلدية",
+      "example": "Das Rathaus ist sehr alt."
+    },
+    {
+      "id": "a2_marktplatz",
+      "article": "der",
+      "de": "Marktplatz",
+      "ar": "ميدان السوق",
+      "example": "Der Marktplatz ist schön."
+    },
+    {
+      "id": "a2_ecke",
+      "article": "die",
+      "de": "Ecke",
+      "ar": "الركن / الناصية",
+      "example": "Das Café ist an der Ecke."
+    },
+    {
+      "id": "a2_gegenueber",
+      "de": "gegenüber",
+      "ar": "مقابل",
+      "example": "Die Bäckerei ist gegenüber vom Bahnhof."
+    },
+    {
+      "id": "a2_zwischen",
+      "de": "zwischen",
+      "ar": "بين",
+      "example": "Der Park liegt zwischen den Häusern."
+    },
+    {
+      "id": "a2_hinter",
+      "de": "hinter",
+      "ar": "ورا",
+      "example": "Der Parkplatz ist hinter dem Haus."
+    },
+    {
+      "id": "a2_ueber",
+      "de": "über",
+      "ar": "فوق",
+      "example": "Die Lampe hängt über dem Tisch."
+    },
+    {
+      "id": "a2_bild",
+      "article": "das",
+      "de": "Bild",
+      "ar": "الصورة / اللوحة",
+      "example": "Das Bild ist schön."
+    },
+    {
+      "id": "a2_haengen",
+      "de": "hängen",
+      "ar": "يعلّق",
+      "example": "Ich hänge das Bild an die Wand."
+    },
+    {
+      "id": "a2_stellen",
+      "de": "stellen",
+      "ar": "يحط (واقف)",
+      "example": "Ich stelle den Stuhl an den Tisch."
+    },
+    {
+      "id": "a2_legen",
+      "de": "legen",
+      "ar": "يحط (منبسط)",
+      "example": "Ich lege das Buch auf den Tisch."
+    },
+    {
+      "id": "a2_umziehen",
+      "de": "umziehen",
+      "ar": "يغيّر مكان السكن",
+      "example": "Wir ziehen im Juli um."
+    },
+    {
+      "id": "a2_einziehen",
+      "de": "einziehen",
+      "ar": "يدخل السكن الجديد",
+      "example": "Wir ziehen nächste Woche ein."
+    },
+    {
+      "id": "a2_umzug",
+      "article": "der",
+      "de": "Umzug",
+      "ar": "النقلة (تغيير السكن)",
+      "example": "Der Umzug war sehr anstrengend."
+    },
+    {
+      "id": "a2_moebel",
+      "article": "die",
+      "de": "Möbel",
+      "ar": "العفش",
+      "example": "Die Möbel sind sehr schwer."
+    },
+    {
+      "id": "a2_hof",
+      "article": "der",
+      "de": "Hof",
+      "ar": "الحوش",
+      "example": "Im Hof spielen die Kinder."
+    },
+    {
+      "id": "a2_wohnungssuche",
+      "article": "die",
+      "de": "Wohnungssuche",
+      "ar": "البحث عن شقة",
+      "example": "Die Wohnungssuche dauert lange."
+    },
+    {
+      "id": "a2_suchen",
+      "de": "suchen",
+      "ar": "يدوّر على",
+      "example": "Wir suchen eine Wohnung."
+    },
+    {
+      "id": "a2_makler",
+      "article": "der",
+      "de": "Makler",
+      "ar": "السمسار",
+      "example": "Der Makler zeigt uns die Wohnung."
+    },
+    {
+      "id": "a2_besichtigen",
+      "de": "besichtigen",
+      "ar": "يعاين",
+      "example": "Wir besichtigen die Wohnung am Samstag."
+    },
+    {
+      "id": "a2_steckdose",
+      "article": "die",
+      "de": "Steckdose",
+      "ar": "الفيشة / البريزة",
+      "example": "Die Steckdose ist neben dem Bett."
+    },
+    {
+      "id": "a2_wasserhahn",
+      "article": "der",
+      "de": "Wasserhahn",
+      "ar": "الحنفية",
+      "example": "Der Wasserhahn ist kaputt."
+    },
+    {
+      "id": "a2_schloss",
+      "article": "das",
+      "de": "Schloss",
+      "ar": "القفل",
+      "example": "Das Schloss an der Tür ist neu."
+    },
+    {
+      "id": "a2_abschliessen",
+      "de": "abschließen",
+      "ar": "يقفل بالمفتاح",
+      "example": "Ich schließe die Tür ab."
+    },
+    {
+      "id": "a2_aufschliessen",
+      "de": "aufschließen",
+      "ar": "يفتح بالمفتاح",
+      "example": "Ich schließe die Tür auf."
+    },
+    {
+      "id": "a2_stadtteil",
+      "article": "der",
+      "de": "Stadtteil",
+      "ar": "الحي",
+      "example": "Mein Stadtteil ist ruhig."
+    },
+    {
+      "id": "a2_haustuer",
+      "article": "die",
+      "de": "Haustür",
+      "ar": "باب العمارة",
+      "example": "Die Haustür ist immer zu."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Wechselpräpositionen بالتفصيل (wo؟ / wohin؟)",
+      "explain_ar": "الحروف دي بتاخد Dativ لو الكلام عن مكان ثابت (wo؟)، وبتاخد Akkusativ لو فيه حركة لمكان (wohin؟). الجدول يوضح الفرق بالأمثلة.",
+      "table": [
+        [
+          "الحرف",
+          "wo؟ (Dativ)",
+          "wohin؟ (Akkusativ)"
+        ],
+        [
+          "in",
+          "im Zimmer",
+          "ins Zimmer"
+        ],
+        [
+          "an",
+          "am Fenster",
+          "ans Fenster"
+        ],
+        [
+          "auf",
+          "auf dem Tisch",
+          "auf den Tisch"
+        ],
+        [
+          "unter",
+          "unter dem Bett",
+          "unter das Bett"
+        ],
+        [
+          "über",
+          "über dem Sofa",
+          "über das Sofa"
+        ],
+        [
+          "hinter",
+          "hinter dem Haus",
+          "hinter das Haus"
+        ],
+        [
+          "neben",
+          "neben der Tür",
+          "neben die Tür"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Die Katze liegt unter dem Bett.",
+          "ar": "القطة نايمة تحت السرير."
+        },
+        {
+          "de": "Die Katze geht unter das Bett.",
+          "ar": "القطة بتدخل تحت السرير."
+        }
+      ],
+      "tip_ar": "لو فيه حركة: Akkusativ. لو مفيش حركة: Dativ."
+    },
+    {
+      "title": "stellen / stehen، legen / liegen، hängen / hängen",
+      "explain_ar": "الفعل اللي فيه حركة بيكون متعدي (stellen، legen، hängen) وبياخد Akkusativ. الفعل اللي بيدل على الوضع الثابت (stehen، liegen، hängen) بياخد Dativ.",
+      "examples": [
+        {
+          "de": "Ich stelle die Vase auf den Tisch.",
+          "ar": "أنا بحط الفازة على الترابيزة."
+        },
+        {
+          "de": "Die Vase steht auf dem Tisch.",
+          "ar": "الفازة واقفة على الترابيزة."
+        },
+        {
+          "de": "Ich lege das Buch auf den Tisch.",
+          "ar": "أنا بحط الكتاب على الترابيزة."
+        },
+        {
+          "de": "Das Buch liegt auf dem Tisch.",
+          "ar": "الكتاب موجود على الترابيزة."
+        }
+      ],
+      "tip_ar": "stellen وlegen بتتعمل بإيدك، وstehen وliegen دي حالة الشيء بعد ما تحطه."
+    }
+  ],
+  "reading": {
+    "title": "Meine neue Wohnung",
+    "text": "Wir haben eine neue Mietwohnung im Zentrum gefunden. Die Wohnung ist hell, und das Wohnzimmer ist groß. Die Küche ist modern, aber der Herd ist kaputt. Der Vermieter repariert ihn nächste Woche. Die Gegend ist ruhig, und hinter dem Haus gibt es einen kleinen Garten.",
+    "questions": [
+      {
+        "q": "Wo ist die Wohnung?",
+        "options": [
+          "am Stadtrand",
+          "im Zentrum",
+          "im Dorf"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ist kaputt?",
+        "options": [
+          "die Waschmaschine",
+          "die Heizung",
+          "der Herd"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was gibt es hinter dem Haus?",
+        "options": [
+          "einen kleinen Garten",
+          "einen Parkplatz",
+          "einen Balkon"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das Bild hängt ___ der Wand.",
+      "options": [
+        "auf",
+        "an",
+        "in"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich stelle die Vase ___ den Tisch.",
+      "options": [
+        "auf",
+        "in",
+        "an"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Lampe hängt ___ dem Tisch.",
+      "options": [
+        "über den",
+        "über",
+        "über dem"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir ___ im Juli um.",
+      "options": [
+        "zieht",
+        "ziehen",
+        "zieh"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Bäckerei ist ___ vom Bahnhof.",
+      "options": [
+        "gegenüber",
+        "zwischen",
+        "hinter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ___ das Buch auf den Tisch.",
+      "options": [
+        "liege",
+        "lag",
+        "lege"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Umzug war sehr ___.",
+      "options": [
+        "anstrengend",
+        "anstrengende",
+        "anstrengendes"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Heizung ist ___.",
+      "options": [
+        "kaputter",
+        "kaputte",
+        "kaputt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der ___ repariert die Heizung.",
+      "options": [
+        "Keller",
+        "Vermieter",
+        "Herd"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Innenstadt ist sehr ___.",
+      "options": [
+        "lauter",
+        "laut",
+        "lautes"
+      ],
+      "answer": 1
+    }
+  ]
+}

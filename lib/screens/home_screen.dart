@@ -1,0 +1,200 @@
+import 'package:flutter/material.dart';
+
+import '../models/content.dart';
+import '../widgets/level_card.dart';
+import 'grammar_screen.dart';
+import 'level_units_screen.dart';
+import 'schreiben_screen.dart';
+import 'stories_screen.dart';
+
+const levels = [
+  Level('A1', 'Anfänger', 1.0),
+  Level('A2', 'Grundlagen', 0.45),
+  Level('B1', 'Selbständig', 0.10),
+  Level('B2', 'Fortgeschritten', 0.0),
+];
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  void _openLevel(BuildContext context, Level level) {
+    if (levelUnitIds.containsKey(level.code)) {
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (_) => LevelUnitsScreen(levelCode: level.code),
+        ),
+      );
+    } else {
+      _comingSoon(context);
+    }
+  }
+
+  void _comingSoon(BuildContext context) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Bald verfügbar')),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Dein Lernweg')),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          GridView.count(
+            crossAxisCount: 2,
+            shrinkWrap: true,
+            physics: const NeverScrollableScrollPhysics(),
+            crossAxisSpacing: 10,
+            mainAxisSpacing: 10,
+            childAspectRatio: 1.3,
+            children: levels
+                .map((l) => LevelCard(
+                      level: l,
+                      onTap: () => _openLevel(context, l),
+                    ))
+                .toList(),
+          ),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const GrammarScreen(level: 'A1'),
+                    ),
+                  ),
+                  child: const Text('Grammatik A1'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const GrammarScreen(level: 'A2'),
+                    ),
+                  ),
+                  child: const Text('Grammatik A2'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const GrammarScreen(level: 'B1'),
+                    ),
+                  ),
+                  child: const Text('Grammatik B1'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const GrammarScreen(level: 'B2'),
+                    ),
+                  ),
+                  child: const Text('Grammatik B2'),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Card(
+            child: ListTile(
+              leading: const Icon(Icons.auto_stories),
+              title: const Text('Geschichten'),
+              subtitle: const Text('Kurze Texte nach Level, mit Fragen'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const StoriesHomeScreen()),
+              ),
+            ),
+          ),
+          const SizedBox(height: 16),
+          _GoetheCard(
+            onSchreiben: () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (_) => const SchreibenScreen()),
+            ),
+            onOther: () => _comingSoon(context),
+          ),
+        ],
+      ),
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: 0,
+        destinations: const [
+          NavigationDestination(icon: Icon(Icons.home), label: 'Start'),
+          NavigationDestination(icon: Icon(Icons.style), label: 'Wörter'),
+          NavigationDestination(
+              icon: Icon(Icons.bar_chart), label: 'Fortschritt'),
+        ],
+      ),
+    );
+  }
+}
+
+class _GoetheCard extends StatelessWidget {
+  final VoidCallback onSchreiben;
+  final VoidCallback onOther;
+
+  const _GoetheCard({required this.onSchreiben, required this.onOther});
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Goethe-Zertifikat B2',
+                style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: 10),
+            GridView.count(
+              crossAxisCount: 2,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              crossAxisSpacing: 8,
+              mainAxisSpacing: 8,
+              childAspectRatio: 3.2,
+              children: [
+                OutlinedButton.icon(
+                  onPressed: onOther,
+                  icon: const Icon(Icons.menu_book),
+                  label: const Text('Lesen'),
+                ),
+                OutlinedButton.icon(
+                  onPressed: onOther,
+                  icon: const Icon(Icons.headphones),
+                  label: const Text('Hören'),
+                ),
+                OutlinedButton.icon(
+                  onPressed: onSchreiben,
+                  icon: const Icon(Icons.edit),
+                  label: const Text('Schreiben'),
+                ),
+                OutlinedButton.icon(
+                  onPressed: onOther,
+                  icon: const Icon(Icons.mic),
+                  label: const Text('Sprechen'),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

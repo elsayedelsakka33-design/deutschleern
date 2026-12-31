@@ -1,0 +1,1014 @@
+{
+  "level": "A2",
+  "note_ar": "دي كل قواعد A2 في مكان واحد، مرتبة حسب الموضوع. كل قاعدة ليها شرح بالعربي، أمثلة، ونصيحة. القواعد دي بتغطي الأزمنة والجمل الفرعية والأفعال والضمائر والصفات.",
+  "sections": [
+    {
+      "title": "الأزمنة (Zeitformen)",
+      "topics": [
+        {
+          "title": "Perfekt (مراجعة وتوسيع)",
+          "explain_ar": "الـ Perfekt = haben أو sein + Partizip II. الفعل المساعد بيتحط في المكان التاني، والـ Partizip II في الآخر. الأفعال المنتظمة: ge + جذر + t (gemacht). الأفعال غير المنتظمة: ge + جذر + en (gesehen). أفعال -ieren ملهاش ge (studiert). الأفعال المنفصلة بتاخد ge في النص (eingekauft)، والأفعال اللي فيها be- وer- وver- بدون ge (besucht، verstanden).",
+          "examples": [
+            {
+              "de": "Ich habe gestern gekocht.",
+              "ar": "أنا طبخت امبارح."
+            },
+            {
+              "de": "Wir sind nach Hause gegangen.",
+              "ar": "رجعنا البيت."
+            },
+            {
+              "de": "Hast du den Film schon gesehen?",
+              "ar": "شوفت الفيلم ده؟"
+            }
+          ],
+          "tip_ar": "حط haben أو sein في المكان التاني، والـ Partizip II في الآخر.",
+          "table": [
+            [
+              "الفعل",
+              "Partizip II",
+              "مثال"
+            ],
+            [
+              "machen",
+              "gemacht",
+              "Ich habe Brot gemacht."
+            ],
+            [
+              "einkaufen",
+              "eingekauft",
+              "Wir haben eingekauft."
+            ],
+            [
+              "besuchen",
+              "besucht",
+              "Er hat uns besucht."
+            ],
+            [
+              "studieren",
+              "studiert",
+              "Sie hat Medizin studiert."
+            ]
+          ]
+        },
+        {
+          "title": "Präteritum (الماضي البسيط)",
+          "explain_ar": "بنستخدم Präteritum في الكتابة والقصص والأخبار. الأفعال المنتظمة: جذر + te + النهاية (machte، lernte، wohnte). الأفعال غير المنتظمة الشائعة لازم تتحفظ: ging، kam، sah، fuhr، fand، wusste، dachte، brachte. وsein وhaben والأفعال المساعدة بتتقال بالـ Präteritum حتى في الكلام.",
+          "examples": [
+            {
+              "de": "Gestern lernte ich Deutsch.",
+              "ar": "امبارح اتعلمت ألماني."
+            },
+            {
+              "de": "Er ging um acht Uhr in die Schule.",
+              "ar": "راح المدرسة الساعة ٨."
+            },
+            {
+              "de": "Sie wusste die Antwort nicht.",
+              "ar": "هي ماكانتش عارفة الإجابة."
+            }
+          ],
+          "tip_ar": "في الكلام اليومي غالبًا بنستخدم Perfekt، بس sein وhaben والأفعال المساعدة بنقولها بالـ Präteritum دايمًا تقريبًا.",
+          "table": [
+            [
+              "الفعل",
+              "ich / er",
+              "wir / sie"
+            ],
+            [
+              "machen",
+              "machte",
+              "machten"
+            ],
+            [
+              "lernen",
+              "lernte",
+              "lernten"
+            ],
+            [
+              "gehen",
+              "ging",
+              "gingen"
+            ],
+            [
+              "sehen",
+              "sah",
+              "sahen"
+            ]
+          ]
+        },
+        {
+          "title": "Futur I (المستقبل بـ werden)",
+          "explain_ar": "المستقبل بنعمله بـ werden + Infinitiv، والـ Infinitiv بيتحط في آخر الجملة. بس في الكلام اليومي غالبًا بنستخدم المضارع مع كلمة زمن واضحة: Morgen fahre ich nach Berlin.",
+          "examples": [
+            {
+              "de": "Ich werde bald Deutsch sprechen.",
+              "ar": "هتكلم ألماني قريب."
+            },
+            {
+              "de": "Es wird morgen regnen.",
+              "ar": "بكرة هيمطر."
+            },
+            {
+              "de": "Wir werden im Sommer reisen.",
+              "ar": "هنسافر الصيف."
+            }
+          ],
+          "tip_ar": "werden بيتحط في المكان التاني، والفعل الأساسي في الآخر.",
+          "table": [
+            [
+              "الضمير",
+              "werden",
+              "مثال"
+            ],
+            [
+              "ich",
+              "werde",
+              "Ich werde Deutsch lernen."
+            ],
+            [
+              "du",
+              "wirst",
+              "Du wirst bald Arzt."
+            ],
+            [
+              "er / sie / es",
+              "wird",
+              "Es wird morgen regnen."
+            ],
+            [
+              "wir / sie",
+              "werden",
+              "Wir werden reisen."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجمل الفرعية والربط (Nebensätze)",
+      "topics": [
+        {
+          "title": "Nebensatz mit weil (عشان / لأن)",
+          "explain_ar": "weil بتجاوب على سؤال warum. الفعل المصرّف بيروح لآخر الجملة الفرعية. ممكن الجملة الفرعية تكون في الأول أو في الآخر، والفاصلة بتفصل بينهم.",
+          "examples": [
+            {
+              "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+              "ar": "بتعلم ألماني عشان عايز أشتغل في ألمانيا."
+            },
+            {
+              "de": "Weil es regnet, bleibe ich zu Hause.",
+              "ar": "عشان بيمطر، أنا قاعد في البيت."
+            },
+            {
+              "de": "Ich bleibe zu Hause, weil es regnet.",
+              "ar": "أنا قاعد في البيت عشان بيمطر."
+            }
+          ],
+          "tip_ar": "لما الجملة تبدأ بـ weil، الفعل بيروح لآخر الجملة الفرعية والجملة الرئيسية تبدأ بالفعل بعد الفاصلة."
+        },
+        {
+          "title": "Nebensatz mit dass (إن)",
+          "explain_ar": "dass بتربط جملة رأي أو معلومة بالجملة الرئيسية. الفعل بيروح لآخر الجملة الفرعية. بنستخدمها بعد أفعال زي denken، glauben، meinen، finden، hoffen، wissen، sagen.",
+          "examples": [
+            {
+              "de": "Ich weiß, dass er Arzt ist.",
+              "ar": "أنا عارف إنه دكتور."
+            },
+            {
+              "de": "Er sagt, dass er müde ist.",
+              "ar": "بيقول إنه تعبان."
+            },
+            {
+              "de": "Ich hoffe, dass du kommst.",
+              "ar": "أنا بأمل إنك تيجي."
+            }
+          ],
+          "tip_ar": "dass بتتكتب بـ ss، والفعل بيتحط في الآخر."
+        },
+        {
+          "title": "wenn و ob و als (لو / إذا / لما)",
+          "explain_ar": "wenn = لو أو لما (شرط أو حاجة بتتكرر). ob = إذا / هل في السؤال غير المباشر (ومالهاش معنى مستقل). als = لما (حدث واحد في الماضي). الفعل في الآخر في الجمل الثلاثة.",
+          "examples": [
+            {
+              "de": "Wenn ich Zeit habe, lerne ich.",
+              "ar": "لو عندي وقت، بتعلم."
+            },
+            {
+              "de": "Ich weiß nicht, ob er kommt.",
+              "ar": "مش عارف هل هو جاي ولا لا."
+            },
+            {
+              "de": "Als ich ein Kind war, wohnte ich in Kairo.",
+              "ar": "لما كنت طفل كنت ساكن في القاهرة."
+            }
+          ],
+          "tip_ar": "wenn بتجيب حاجة بتتكرر في الماضي: Wenn ich früher Zeit hatte, ging ich ins Kino."
+        },
+        {
+          "title": "Konnektoren (deshalb، trotzdem، sondern، entweder … oder)",
+          "explain_ar": "أدوات ربط بتوصل الأفكار. deshalb وtrotzdem وaußerdem بتيجي بعدها الفعل في المكان التاني (الجملة الرئيسية الجديدة تبدأ بالفعل). sondern بتصحح النفي (nicht … sondern = مش … لكن). entweder … oder = إما … أو، وsowohl … als auch = كل من … و.",
+          "examples": [
+            {
+              "de": "Es regnet, deshalb bleibe ich zu Hause.",
+              "ar": "بيمطر، عشان كده أنا قاعد في البيت."
+            },
+            {
+              "de": "Ich trinke keinen Kaffee, sondern Tee.",
+              "ar": "أنا مش بشرب قهوة، لكن شاي."
+            },
+            {
+              "de": "Sie spricht sowohl Deutsch als auch Englisch.",
+              "ar": "هي بتتكلم ألماني وإنجليزي."
+            }
+          ],
+          "tip_ar": "بعد deshalb وtrotzdem الفعل بيكون في المكان التاني، زي 'Es regnet, deshalb bleibe ich'.",
+          "table": [
+            [
+              "الأداة",
+              "المعنى",
+              "مثال"
+            ],
+            [
+              "deshalb / deswegen",
+              "عشان كده",
+              "Es regnet, deshalb bleibe ich zu Hause."
+            ],
+            [
+              "trotzdem",
+              "رغم ذلك",
+              "Es regnet, trotzdem gehe ich raus."
+            ],
+            [
+              "außerdem",
+              "بالإضافة لكده",
+              "Das Hotel ist billig und außerdem sauber."
+            ],
+            [
+              "sondern",
+              "بل",
+              "Ich trinke keinen Tee, sondern Kaffee."
+            ],
+            [
+              "entweder … oder",
+              "إما … أو",
+              "Wir fahren entweder nach Berlin oder nach München."
+            ],
+            [
+              "sowohl … als auch",
+              "كل من … و",
+              "Sie spricht sowohl Deutsch als auch Englisch."
+            ]
+          ]
+        },
+        {
+          "title": "Infinitiv mit zu (المصدر مع zu)",
+          "explain_ar": "بعد أفعال زي versuchen، anfangen، vergessen، vorhaben، hoffen، lernen بنحط zu قبل المصدر: Ich versuche, Deutsch zu sprechen. مع الأفعال المنفصلة zu بيتحط في النص: aufzuhören، mitzukommen. لو عايز تقول الهدف: um … zu (عشان). ولو عايز تقول 'من غير': ohne … zu.",
+          "examples": [
+            {
+              "de": "Ich habe vor, nächstes Jahr zu reisen.",
+              "ar": "عندي نية أسافر السنة الجاية."
+            },
+            {
+              "de": "Ich lerne, um in Deutschland zu arbeiten.",
+              "ar": "بتعلم عشان أشتغل في ألمانيا."
+            },
+            {
+              "de": "Er geht, ohne etwas zu sagen.",
+              "ar": "بيمشي من غير ما يقول حاجة."
+            }
+          ],
+          "tip_ar": "مع الأفعال المنفصلة الـ zu بيتحط بين الجزئين: anzufangen، aufzuhören."
+        }
+      ]
+    },
+    {
+      "title": "الأفعال (Verben)",
+      "topics": [
+        {
+          "title": "Modalverben في الماضي والـ Konjunktiv II",
+          "explain_ar": "Präteritum للأفعال المساعدة: konnte، musste، wollte، durfte، sollte. Konjunktiv II بنستخدمه للأماني والشروط والطلب المهذب. أغلب الأفعال بنعملها بـ würde + Infinitiv، لكن sein وhaben وkönnen وmüssen ليها صيغ خاصة: wäre، hätte، könnte، müsste.",
+          "examples": [
+            {
+              "de": "Wenn ich Geld hätte, würde ich reisen.",
+              "ar": "لو كان عندي فلوس، كنت هسافر."
+            },
+            {
+              "de": "Könnten Sie mir bitte helfen?",
+              "ar": "ممكن تساعدني من فضلك؟"
+            },
+            {
+              "de": "Du solltest mehr schlafen.",
+              "ar": "المفروض تنام أكتر."
+            }
+          ],
+          "tip_ar": "للطلب المهذب قول: Könnten Sie…؟ / Würden Sie…؟ / Ich hätte gern…",
+          "table": [
+            [
+              "الفعل (Präsens)",
+              "Konjunktiv II",
+              "مثال"
+            ],
+            [
+              "sein",
+              "wäre",
+              "Ich wäre gern im Urlaub."
+            ],
+            [
+              "haben",
+              "hätte",
+              "Ich hätte gern Zeit."
+            ],
+            [
+              "können",
+              "könnte",
+              "Könntest du mir helfen?"
+            ],
+            [
+              "müssen",
+              "müsste",
+              "Ich müsste mehr lernen."
+            ],
+            [
+              "werden",
+              "würde",
+              "Ich würde gern kommen."
+            ]
+          ]
+        },
+        {
+          "title": "Verben mit Präpositionen (warten auf، denken an، sich interessieren für)",
+          "explain_ar": "بعض الأفعال لازم تتستخدم مع حرف جر معين، والحرف ده جزء من الفعل ولازم يتحفظ معاه. في السؤال بنستخدم worauf / woran / wofür / worüber، وفي الجواب بنستخدم darauf / daran / dafür / darüber.",
+          "examples": [
+            {
+              "de": "Worauf wartest du?",
+              "ar": "مستني إيه؟"
+            },
+            {
+              "de": "Ich warte darauf.",
+              "ar": "أنا مستنيه."
+            },
+            {
+              "de": "Wofür interessierst du dich?",
+              "ar": "بتهتم بإيه؟"
+            }
+          ],
+          "tip_ar": "احفظ الفعل مع حرف الجر كأنه كلمة واحدة، ولو الجواب شيء بنستخدم da- + حرف الجر.",
+          "table": [
+            [
+              "الفعل",
+              "حرف الجر",
+              "الحالة",
+              "مثال"
+            ],
+            [
+              "warten auf",
+              "auf",
+              "Akkusativ",
+              "Ich warte auf dich."
+            ],
+            [
+              "denken an",
+              "an",
+              "Akkusativ",
+              "Ich denke an meine Familie."
+            ],
+            [
+              "sich interessieren für",
+              "für",
+              "Akkusativ",
+              "Sie interessiert sich für Musik."
+            ],
+            [
+              "sich freuen über",
+              "über",
+              "Akkusativ",
+              "Wir freuen uns über den Besuch."
+            ],
+            [
+              "teilnehmen an",
+              "an",
+              "Dativ",
+              "Er nimmt an dem Kurs teil."
+            ]
+          ]
+        },
+        {
+          "title": "Verben mit Akkusativ und Dativ (geben، schenken، zeigen، erklären)",
+          "explain_ar": "بعض الأفعال بتاخد شخصين: الـ Dativ = اللي بيستلم أو بيتأثر (لمين؟)، والـ Akkusativ = الحاجة (إيه؟). لو الاتنين أسماء: Dativ الأول. لو الاتنين ضمائر: Akkusativ الأول.",
+          "examples": [
+            {
+              "de": "Ich gebe dem Kind ein Buch.",
+              "ar": "بديت الطفل كتاب."
+            },
+            {
+              "de": "Ich gebe es ihm.",
+              "ar": "أنا بديهولُه."
+            },
+            {
+              "de": "Ich schenke sie ihr.",
+              "ar": "أنا بهديهالها."
+            }
+          ],
+          "tip_ar": "الترتيب في الضمائر: Akkusativ قبل Dativ، زي 'Ich gebe es ihm'.",
+          "table": [
+            [
+              "الفعل",
+              "Dativ (لمين؟)",
+              "Akkusativ (إيه؟)"
+            ],
+            [
+              "geben",
+              "dem Kind",
+              "das Buch"
+            ],
+            [
+              "schenken",
+              "meiner Frau",
+              "einen Ring"
+            ],
+            [
+              "zeigen",
+              "dem Gast",
+              "die Stadt"
+            ],
+            [
+              "erklären",
+              "dem Lehrer",
+              "die Aufgabe"
+            ]
+          ]
+        },
+        {
+          "title": "Imperativ (الأمر) مراجعة كاملة",
+          "explain_ar": "للـ du: الفعل من غير نهاية (Mach!)، والأفعال اللي فيها e → i بتغيّر: sprich، lies، gib. للـ ihr: بنضيف t (Macht!). للـ Sie: الضمير بعد الفعل (Machen Sie!). sein: Sei! / Seid! / Seien Sie!. ولو عايز تقول 'يلا نعمل': Lasst uns gehen!",
+          "examples": [
+            {
+              "de": "Sprich bitte langsamer!",
+              "ar": "اتكلم أبطأ من فضلك."
+            },
+            {
+              "de": "Machen Sie bitte das Fenster zu!",
+              "ar": "اقفل الشباك من فضلك."
+            },
+            {
+              "de": "Seid bitte pünktlich!",
+              "ar": "كونوا في المعاد من فضلكم."
+            }
+          ],
+          "tip_ar": "الأمر مع الأفعال المنفصلة بيروح الجزء المنفصل لآخر الجملة: Mach die Tür auf!",
+          "table": [
+            [
+              "الفعل",
+              "du",
+              "ihr",
+              "Sie"
+            ],
+            [
+              "machen",
+              "Mach!",
+              "Macht!",
+              "Machen Sie!"
+            ],
+            [
+              "sprechen",
+              "Sprich!",
+              "Sprecht!",
+              "Sprechen Sie!"
+            ],
+            [
+              "aufmachen",
+              "Mach auf!",
+              "Macht auf!",
+              "Machen Sie auf!"
+            ],
+            [
+              "sein",
+              "Sei!",
+              "Seid!",
+              "Seien Sie!"
+            ]
+          ]
+        },
+        {
+          "title": "Passiv Präsens (البداية)",
+          "explain_ar": "Passiv = werden + Partizip II، والـ Partizip II بيتحط في الآخر. بنستخدمه لما الفعل نفسه هو المهم، مش اللي عمله. Das Haus wird gebaut. ولو عايز تذكر اللي عمل الفعل: von + الاسم (Das Buch wird von Ali geschrieben).",
+          "examples": [
+            {
+              "de": "Das Haus wird gebaut.",
+              "ar": "البيت بيتبني."
+            },
+            {
+              "de": "Hier wird Deutsch gesprochen.",
+              "ar": "هنا بيتكلم ألماني."
+            },
+            {
+              "de": "Das Buch wird von vielen Menschen gelesen.",
+              "ar": "الكتاب ده بيتقري من ناس كتير."
+            }
+          ],
+          "tip_ar": "الفرق بين werden في المستقبل وفي الـ Passiv: لو فيه Partizip II في الآخر ومعاه wird، يبقى Passiv."
+        }
+      ]
+    },
+    {
+      "title": "الأسماء والضمائر والمحددات",
+      "topics": [
+        {
+          "title": "Genitiv (الملكية) وأحرف الجر مع Genitiv",
+          "explain_ar": "Genitiv بيوضح الملكية: das Auto meines Vaters (عربية أبويا). مع المذكر والمحايد بنضيف -s أو -es للاسم (des Vaters، des Kindes). مع المؤنث والجمع بنستخدم der. أحرف الجر اللي بتاخد Genitiv: wegen، trotz، während، statt، außerhalb.",
+          "examples": [
+            {
+              "de": "Wegen des Regens bleiben wir zu Hause.",
+              "ar": "عشان المطر، إحنا قاعدين في البيت."
+            },
+            {
+              "de": "Trotz der Hitze laufen wir.",
+              "ar": "رغم الحر، إحنا بنجري."
+            },
+            {
+              "de": "Während des Urlaubs habe ich viel gelesen.",
+              "ar": "أثناء الإجازة قريت كتير."
+            }
+          ],
+          "tip_ar": "اسم العلم مع Genitiv بيتكتب بـ s مباشرة: Alis Auto (عربية علي).",
+          "table": [
+            [
+              "الجنس",
+              "Artikel",
+              "مثال"
+            ],
+            [
+              "maskulin",
+              "des (+s)",
+              "das Auto des Vaters"
+            ],
+            [
+              "neutrum",
+              "des (+s)",
+              "der Name des Kindes"
+            ],
+            [
+              "feminin",
+              "der",
+              "die Farbe der Tasche"
+            ],
+            [
+              "Plural",
+              "der",
+              "die Namen der Kinder"
+            ]
+          ]
+        },
+        {
+          "title": "Relativsätze (الجملة الموصولة) كاملة",
+          "explain_ar": "الـ Relativpronomen بيتبع الاسم اللي قبله في الجنس والجمع، لكن الحالة بتتحدد من دوره في الجملة الموصولة. الفعل بيتحط في الآخر. الـ denen بتستخدم في الجمع مع Dativ.",
+          "examples": [
+            {
+              "de": "Der Mann, der dort steht, ist mein Onkel.",
+              "ar": "الراجل اللي واقف هناك ده عمّي."
+            },
+            {
+              "de": "Das Buch, das ich lese, ist spannend.",
+              "ar": "الكتاب اللي بقراه ممتع."
+            },
+            {
+              "de": "Die Frau, der ich geholfen habe, war dankbar.",
+              "ar": "الست اللي ساعدتها كانت ممتنة."
+            }
+          ],
+          "tip_ar": "الحالة بتتحدد من الفعل في الجملة الموصولة: لو الفعل بياخد Akkusativ، الـ Relativpronomen بيتغير لـ den للمذكر.",
+          "table": [
+            [
+              "الحالة",
+              "maskulin",
+              "feminin",
+              "neutrum",
+              "Plural"
+            ],
+            [
+              "Nominativ",
+              "der",
+              "die",
+              "das",
+              "die"
+            ],
+            [
+              "Akkusativ",
+              "den",
+              "die",
+              "das",
+              "die"
+            ],
+            [
+              "Dativ",
+              "dem",
+              "der",
+              "dem",
+              "denen"
+            ]
+          ]
+        },
+        {
+          "title": "Dativ-Pronomen (mir، dir، ihm…) والترتيب",
+          "explain_ar": "الضمائر في الـ Dativ: mir، dir، ihm، ihr، uns، euch، ihnen، Ihnen. ولما يبقى فيه ضميرين في الجملة، Akkusativ-Pronomen بيتحط قبل Dativ-Pronomen.",
+          "examples": [
+            {
+              "de": "Kannst du mir helfen?",
+              "ar": "ممكن تساعدني؟"
+            },
+            {
+              "de": "Ich schenke ihr Blumen.",
+              "ar": "أنا بهديها ورد."
+            },
+            {
+              "de": "Ich schenke sie ihr.",
+              "ar": "أنا بهديهالها."
+            }
+          ],
+          "tip_ar": "الضمير في Akkusativ بيتحط قبل الـ Dativ: Ich gebe es dir.",
+          "table": [
+            [
+              "الشخص",
+              "Akkusativ",
+              "Dativ"
+            ],
+            [
+              "ich",
+              "mich",
+              "mir"
+            ],
+            [
+              "du",
+              "dich",
+              "dir"
+            ],
+            [
+              "er / es",
+              "ihn / es",
+              "ihm"
+            ],
+            [
+              "sie",
+              "sie",
+              "ihr"
+            ],
+            [
+              "wir",
+              "uns",
+              "uns"
+            ],
+            [
+              "ihr",
+              "euch",
+              "euch"
+            ],
+            [
+              "sie / Sie",
+              "sie / Sie",
+              "ihnen / Ihnen"
+            ]
+          ]
+        },
+        {
+          "title": "Indefinitpronomen (man، jemand، niemand، etwas، nichts)",
+          "explain_ar": "man = الناس أو حد بشكل عام. jemand = حد، niemand = محدش، etwas = حاجة، nichts = مفيش حاجة. بعد etwas وnichts الصفة بتاخد -es وبتبقى بحرف كبير.",
+          "examples": [
+            {
+              "de": "Man muss pünktlich sein.",
+              "ar": "لازم الواحد يكون في معاده."
+            },
+            {
+              "de": "Ist jemand da?",
+              "ar": "فيه حد هنا؟"
+            },
+            {
+              "de": "Ich habe etwas Interessantes gelernt.",
+              "ar": "اتعلمت حاجة مهمة."
+            }
+          ],
+          "tip_ar": "بعد etwas وnichts: etwas Neues، nichts Wichtiges."
+        },
+        {
+          "title": "Possessivartikel (mein، dein…) في كل الحالات",
+          "explain_ar": "بيتصرف زي ein وkein: الاسم المذكر والمحايد والمؤنث والجمع ليهم شكل مختلف في كل حالة. والجمع في الـ Dativ بيضيف n: meinen Eltern.",
+          "examples": [
+            {
+              "de": "Das ist mein Vater.",
+              "ar": "ده أبويا."
+            },
+            {
+              "de": "Ich helfe meinem Bruder.",
+              "ar": "أنا بساعد أخويا."
+            },
+            {
+              "de": "Wir wohnen bei unseren Eltern.",
+              "ar": "إحنا ساكنين عند أهلنا."
+            }
+          ],
+          "tip_ar": "احفظ الجدول ده مرة، والقاعدة بتتكرر مع dein، sein، ihr، unser، euer، Ihr.",
+          "table": [
+            [
+              "الحالة",
+              "maskulin",
+              "feminin",
+              "neutrum",
+              "Plural"
+            ],
+            [
+              "Nominativ",
+              "mein",
+              "meine",
+              "mein",
+              "meine"
+            ],
+            [
+              "Akkusativ",
+              "meinen",
+              "meine",
+              "mein",
+              "meine"
+            ],
+            [
+              "Dativ",
+              "meinem",
+              "meiner",
+              "meinem",
+              "meinen"
+            ]
+          ]
+        },
+        {
+          "title": "Adjektivdeklination (الصفة بعد الـ Artikel)",
+          "explain_ar": "بعد der/die/das والجمع: الصفة بتاخد -e في Nominativ وAkkusativ (للمفرد)، و-en في باقي الحالات. بعد ein وkein وmein: الصفة بتاخد -er/-e/-es في Nominativ، و-en في باقي الحالات، والشكل بيعتمد على الاسم والحالة.",
+          "examples": [
+            {
+              "de": "Der gute Mann wohnt hier.",
+              "ar": "الراجل الطيب ساكن هنا."
+            },
+            {
+              "de": "Ich sehe den guten Mann.",
+              "ar": "أنا شايف الراجل الطيب."
+            },
+            {
+              "de": "Ein guter Mann hilft mir.",
+              "ar": "راجل طيب بيساعدني."
+            }
+          ],
+          "tip_ar": "لو فيه أداة قبل الصفة، احفظ القاعدة دي: -e أو -en بس، ومع ein بس بيتغير الشكل.",
+          "table": [
+            [
+              "الحالة + الأداة",
+              "maskulin",
+              "feminin",
+              "neutrum",
+              "Plural"
+            ],
+            [
+              "Nominativ + der",
+              "der gute Mann",
+              "die gute Frau",
+              "das gute Kind",
+              "die guten Kinder"
+            ],
+            [
+              "Akkusativ + den",
+              "den guten Mann",
+              "die gute Frau",
+              "das gute Kind",
+              "die guten Kinder"
+            ],
+            [
+              "Dativ + dem",
+              "dem guten Mann",
+              "der guten Frau",
+              "dem guten Kind",
+              "den guten Kindern"
+            ],
+            [
+              "Nominativ + ein",
+              "ein guter Mann",
+              "eine gute Frau",
+              "ein gutes Kind",
+              "–"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الصفات والمقارنة والأرقام والوقت",
+      "topics": [
+        {
+          "title": "Komparativ و Superlativ (تفصيل)",
+          "explain_ar": "Komparativ = جذر + er (größer، schneller). Superlativ = am + جذر + sten (am größten). مقارنة: so … wie (زي)، و als (من). وفيه صفات شاذة: gut → besser → am besten، viel → mehr → am meisten، gern → lieber → am liebsten.",
+          "examples": [
+            {
+              "de": "Berlin ist größer als Bremen.",
+              "ar": "برلين أكبر من برمن."
+            },
+            {
+              "de": "Das ist so schön wie das Meer.",
+              "ar": "ده حلو زي البحر."
+            },
+            {
+              "de": "Er ist der beste Schüler.",
+              "ar": "هو أحسن طالب."
+            }
+          ],
+          "tip_ar": "الصفة اللي فيها a أو o أو u غالبًا بتتغير: alt → älter، groß → größer.",
+          "table": [
+            [
+              "الصفة",
+              "Komparativ",
+              "Superlativ"
+            ],
+            [
+              "schnell",
+              "schneller",
+              "am schnellsten"
+            ],
+            [
+              "groß",
+              "größer",
+              "am größten"
+            ],
+            [
+              "gut",
+              "besser",
+              "am besten"
+            ],
+            [
+              "viel",
+              "mehr",
+              "am meisten"
+            ]
+          ]
+        },
+        {
+          "title": "Ordinalzahlen (الأرقام الترتيبية)",
+          "explain_ar": "من 1 لـ 19 بنضيف -te أو -ste حسب الرقم: der erste، der zweite، der dritte، der siebte. من 20 بنضيف -ste: der zwanzigste. ولما نقول التاريخ مع am بنستخدم -en: am ersten Mai.",
+          "examples": [
+            {
+              "de": "Heute ist der erste Mai.",
+              "ar": "النهارده أول مايو."
+            },
+            {
+              "de": "Das ist mein dritter Besuch.",
+              "ar": "دي تالت زيارة ليا."
+            },
+            {
+              "de": "Am zwanzigsten Juli fliege ich.",
+              "ar": "يوم ٢٠ يوليو هسافر."
+            }
+          ],
+          "tip_ar": "في التاريخ بعد am بيتكتب الترتيبي بـ -en: am ersten، am dritten.",
+          "table": [
+            [
+              "العدد",
+              "الترتيبي",
+              "مثال"
+            ],
+            [
+              "1",
+              "der erste",
+              "Heute ist der erste Mai."
+            ],
+            [
+              "3",
+              "der dritte",
+              "Das ist mein dritter Besuch."
+            ],
+            [
+              "7",
+              "der siebte",
+              "Am siebten Tag ruhen wir."
+            ],
+            [
+              "20",
+              "der zwanzigste",
+              "Am zwanzigsten Juli."
+            ]
+          ]
+        },
+        {
+          "title": "Zeitangaben (vor، seit، bis، für، während)",
+          "explain_ar": "vor + Dativ = من … (زمن فات): vor zwei Jahren. seit + Dativ = من … لحد دلوقتي: seit 2020. bis = لحد. für + Akkusativ = لمدة: für drei Tage. während + Genitiv = أثناء.",
+          "examples": [
+            {
+              "de": "Ich wohne seit 2020 hier.",
+              "ar": "أنا ساكن هنا من ٢٠٢٠."
+            },
+            {
+              "de": "Vor zwei Jahren war ich in Kairo.",
+              "ar": "من سنتين كنت في القاهرة."
+            },
+            {
+              "de": "Wir bleiben für drei Tage.",
+              "ar": "هنفضل تلات أيام."
+            }
+          ],
+          "tip_ar": "seit للحاجة اللي لسه مستمرة، وvor للحاجة اللي خلصت.",
+          "table": [
+            [
+              "الأداة",
+              "المعنى",
+              "مثال"
+            ],
+            [
+              "vor + Dativ",
+              "من … (زمن فات)",
+              "vor zwei Jahren"
+            ],
+            [
+              "seit + Dativ",
+              "من … لحد دلوقتي",
+              "Ich wohne seit 2020 hier."
+            ],
+            [
+              "bis",
+              "لحد",
+              "Bis morgen!"
+            ],
+            [
+              "für + Akkusativ",
+              "لمدة",
+              "Ich bleibe für drei Tage."
+            ],
+            [
+              "während + Genitiv",
+              "أثناء",
+              "Während des Urlaubs…"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ترتيب الجملة والأسئلة",
+      "topics": [
+        {
+          "title": "ترتيب الكلمات: TeKaMoLo (الظروف)",
+          "explain_ar": "لما نضيف ظروف في الجملة، الترتيب: Temporal (الزمن) ← Kausal (السبب) ← Modal (الطريقة) ← Lokal (المكان). وفي الجملة اللي بتبدأ بظرف، الفعل بيكون في المكان التاني والفاعل بعده (Inversion).",
+          "examples": [
+            {
+              "de": "Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.",
+              "ar": "بسافر بكرة عشان الشغل بالقطار لبرلين."
+            },
+            {
+              "de": "Morgen fahre ich nach Berlin.",
+              "ar": "بكرة أنا مسافر برلين."
+            }
+          ],
+          "tip_ar": "افتكر: الزمن قبل السبب، والسبب قبل الطريقة، والطريقة قبل المكان."
+        },
+        {
+          "title": "أسئلة بحرف جر (Womit، Worauf، Mit wem)",
+          "explain_ar": "لو السؤال عن شيء: wo + حرف الجر (womit، worauf، wofür). لو السؤال عن شخص: حرف الجر + wen/wem (mit wem، für wen). وفي الجواب عن شيء بنستخدم da + حرف الجر (damit، darauf).",
+          "examples": [
+            {
+              "de": "Womit schreibst du?",
+              "ar": "بتكتب بإيه؟"
+            },
+            {
+              "de": "Damit schreibe ich.",
+              "ar": "بكتب بيه."
+            },
+            {
+              "de": "Mit wem gehst du ins Kino?",
+              "ar": "بتروح السينما مع مين؟"
+            }
+          ],
+          "tip_ar": "الشيء: wo- / da-. الشخص: حرف الجر + wen أو wem.",
+          "table": [
+            [
+              "السؤال",
+              "الجواب",
+              "مثال"
+            ],
+            [
+              "Worauf wartest du?",
+              "darauf",
+              "Ich warte darauf."
+            ],
+            [
+              "Womit schreibst du?",
+              "damit",
+              "Ich schreibe damit."
+            ],
+            [
+              "Mit wem gehst du?",
+              "mit meinem Freund",
+              "Mit meinem Freund."
+            ],
+            [
+              "Wofür interessierst du dich?",
+              "dafür",
+              "Ich interessiere mich dafür."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

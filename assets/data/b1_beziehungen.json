@@ -1,0 +1,533 @@
+{
+  "id": "b1_beziehungen",
+  "level": "B1",
+  "title": "Beziehungen und Freundschaft",
+  "source": "original",
+  "lessons": [
+    "Freunde und Familie",
+    "Gefühle ausdrücken",
+    "Konflikte lösen"
+  ],
+  "words": [
+    {
+      "id": "b1_freundschaft",
+      "article": "die",
+      "de": "Freundschaft",
+      "ar": "الصداقة",
+      "example": "Freundschaft ist wertvoll."
+    },
+    {
+      "id": "b1_lieben",
+      "de": "lieben",
+      "ar": "يحب",
+      "example": "Ich liebe meine Familie."
+    },
+    {
+      "id": "b1_sich_verlieben",
+      "de": "sich verlieben",
+      "ar": "يقع في الحب",
+      "example": "Sie hat sich in ihn verliebt."
+    },
+    {
+      "id": "b1_sich_versoehnen",
+      "de": "sich versöhnen",
+      "ar": "يتصالح",
+      "example": "Die Freunde haben sich versöhnt."
+    },
+    {
+      "id": "b1_gegenseitig",
+      "de": "gegenseitig",
+      "ar": "متبادل",
+      "example": "Wir helfen uns gegenseitig."
+    },
+    {
+      "id": "b1_ehrlichkeit",
+      "article": "die",
+      "de": "Ehrlichkeit",
+      "ar": "الصدق",
+      "example": "Ehrlichkeit ist das Wichtigste."
+    },
+    {
+      "id": "b1_treue",
+      "article": "die",
+      "de": "Treue",
+      "ar": "الوفاء",
+      "example": "Treue ist eine Tugend."
+    },
+    {
+      "id": "b1_gefuehl",
+      "article": "das",
+      "de": "Gefühl",
+      "ar": "الإحساس / الشعور",
+      "example": "Das Gefühl war schön."
+    },
+    {
+      "id": "b1_enttaeuschung",
+      "article": "die",
+      "de": "Enttäuschung",
+      "ar": "الخيبة",
+      "example": "Die Enttäuschung war groß."
+    },
+    {
+      "id": "b1_enttaeuscht",
+      "de": "enttäuscht",
+      "ar": "محبط",
+      "example": "Ich bin von dir enttäuscht."
+    },
+    {
+      "id": "b1_einsamkeit",
+      "article": "die",
+      "de": "Einsamkeit",
+      "ar": "الوحدة",
+      "example": "Einsamkeit ist ein Problem."
+    },
+    {
+      "id": "b1_zusammenhalt",
+      "article": "der",
+      "de": "Zusammenhalt",
+      "ar": "التماسك",
+      "example": "Der Zusammenhalt in der Familie ist stark."
+    },
+    {
+      "id": "b1_geduld",
+      "article": "die",
+      "de": "Geduld",
+      "ar": "الصبر",
+      "example": "Geduld ist wichtig."
+    },
+    {
+      "id": "b1_eifersucht",
+      "article": "die",
+      "de": "Eifersucht",
+      "ar": "الغيرة",
+      "example": "Eifersucht zerstört Beziehungen."
+    },
+    {
+      "id": "b1_naehe",
+      "article": "die",
+      "de": "Nähe",
+      "ar": "القرب",
+      "example": "Die Nähe tut gut."
+    },
+    {
+      "id": "b1_abstand",
+      "article": "der",
+      "de": "Abstand",
+      "ar": "المسافة",
+      "example": "Ich brauche etwas Abstand."
+    },
+    {
+      "id": "b1_sich_trennen",
+      "de": "sich trennen",
+      "ar": "يفترق",
+      "example": "Sie haben sich getrennt."
+    },
+    {
+      "id": "b1_trennung",
+      "article": "die",
+      "de": "Trennung",
+      "ar": "الانفصال",
+      "example": "Die Trennung war schwer."
+    },
+    {
+      "id": "b1_bekanntschaft",
+      "article": "die",
+      "de": "Bekanntschaft",
+      "ar": "المعرفة (شخص)",
+      "example": "Die Bekanntschaft war sehr nett."
+    },
+    {
+      "id": "b1_bekannte",
+      "article": "der",
+      "de": "Bekannte",
+      "ar": "المعارف",
+      "example": "Ein Bekannter hat mir geholfen."
+    },
+    {
+      "id": "b1_kumpel",
+      "article": "der",
+      "de": "Kumpel",
+      "ar": "الصاحب (عامية)",
+      "example": "Mein Kumpel wohnt nebenan."
+    },
+    {
+      "id": "b1_familienfeier",
+      "article": "die",
+      "de": "Familienfeier",
+      "ar": "الحفلة العائلية",
+      "example": "Die Familienfeier war schön."
+    },
+    {
+      "id": "b1_sich_entschuldigen",
+      "de": "sich entschuldigen",
+      "ar": "يعتذر",
+      "example": "Er hat sich entschuldigt."
+    },
+    {
+      "id": "b1_zuhoeren",
+      "de": "zuhören",
+      "ar": "يسمع (بتركيز)",
+      "example": "Er hört mir immer zu."
+    },
+    {
+      "id": "b1_sich_merken",
+      "de": "sich merken",
+      "ar": "يفتكر",
+      "example": "Ich merke mir den Namen."
+    },
+    {
+      "id": "b1_aergern",
+      "de": "ärgern",
+      "ar": "يزعل / يضايق",
+      "example": "Das ärgert mich sehr."
+    },
+    {
+      "id": "b1_dankbarkeit",
+      "article": "die",
+      "de": "Dankbarkeit",
+      "ar": "الامتنان",
+      "example": "Ich habe große Dankbarkeit."
+    },
+    {
+      "id": "b1_schwiegermutter",
+      "article": "die",
+      "de": "Schwiegermutter",
+      "ar": "حماة الزوج / الزوجة",
+      "example": "Meine Schwiegermutter kocht gern."
+    },
+    {
+      "id": "b1_scheidung",
+      "article": "die",
+      "de": "Scheidung",
+      "ar": "الطلاق",
+      "example": "Die Scheidung war schwer."
+    },
+    {
+      "id": "b1_neid",
+      "article": "der",
+      "de": "Neid",
+      "ar": "الحسد",
+      "example": "Neid macht unglücklich."
+    },
+    {
+      "id": "b1_bindung",
+      "article": "die",
+      "de": "Bindung",
+      "ar": "الارتباط",
+      "example": "Die Bindung zu den Eltern ist stark."
+    },
+    {
+      "id": "b1_mitgefuehl",
+      "article": "das",
+      "de": "Mitgefühl",
+      "ar": "التعاطف",
+      "example": "Sie zeigte viel Mitgefühl."
+    },
+    {
+      "id": "b1_sehnsucht",
+      "article": "die",
+      "de": "Sehnsucht",
+      "ar": "الشوق",
+      "example": "Ich habe Sehnsucht nach meiner Familie."
+    },
+    {
+      "id": "b1_vorwurf",
+      "article": "der",
+      "de": "Vorwurf",
+      "ar": "اللوم / الاتهام",
+      "example": "Der Vorwurf war unfair."
+    },
+    {
+      "id": "b1_lob",
+      "article": "das",
+      "de": "Lob",
+      "ar": "المديح",
+      "example": "Das Lob hat mich gefreut."
+    },
+    {
+      "id": "b1_mitbewohner",
+      "article": "der",
+      "de": "Mitbewohner",
+      "ar": "شريك السكن",
+      "example": "Mein Mitbewohner ist sehr ordentlich."
+    },
+    {
+      "id": "b1_gemeinsamkeit",
+      "article": "die",
+      "de": "Gemeinsamkeit",
+      "ar": "القاسم المشترك",
+      "example": "Wir haben viele Gemeinsamkeiten."
+    },
+    {
+      "id": "b1_unterstuetzung",
+      "article": "die",
+      "de": "Unterstützung",
+      "ar": "الدعم",
+      "example": "Ihre Unterstützung war wichtig."
+    },
+    {
+      "id": "b1_anerkennung",
+      "article": "die",
+      "de": "Anerkennung",
+      "ar": "التقدير",
+      "example": "Die Anerkennung kam spät."
+    },
+    {
+      "id": "b1_vertrauensverhaeltnis",
+      "article": "das",
+      "de": "Vertrauensverhältnis",
+      "ar": "علاقة الثقة",
+      "example": "Das Vertrauensverhältnis ist gut."
+    },
+    {
+      "id": "b1_streitpunkt",
+      "article": "der",
+      "de": "Streitpunkt",
+      "ar": "نقطة الخلاف",
+      "example": "Der Streitpunkt war das Geld."
+    },
+    {
+      "id": "b1_versoehnung",
+      "article": "die",
+      "de": "Versöhnung",
+      "ar": "المصالحة",
+      "example": "Die Versöhnung dauerte lange."
+    },
+    {
+      "id": "b1_sympathie",
+      "article": "die",
+      "de": "Sympathie",
+      "ar": "الود / الإعجاب",
+      "example": "Ich habe Sympathie für ihn."
+    },
+    {
+      "id": "b1_kontakt",
+      "article": "der",
+      "de": "Kontakt",
+      "ar": "التواصل",
+      "example": "Wir haben keinen Kontakt mehr."
+    },
+    {
+      "id": "b1_verbundenheit",
+      "article": "die",
+      "de": "Verbundenheit",
+      "ar": "الترابط",
+      "example": "Die Verbundenheit war spürbar."
+    },
+    {
+      "id": "b1_wertschaetzung",
+      "article": "die",
+      "de": "Wertschätzung",
+      "ar": "التقدير والاحترام",
+      "example": "Wertschätzung tut gut."
+    },
+    {
+      "id": "b1_vergebung",
+      "article": "die",
+      "de": "Vergebung",
+      "ar": "الغفران",
+      "example": "Vergebung braucht Mut."
+    },
+    {
+      "id": "b1_kindheit",
+      "article": "die",
+      "de": "Kindheit",
+      "ar": "الطفولة",
+      "example": "Meine Kindheit war schön."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Reflexivpronomen im Dativ (sich die Hände waschen)",
+      "explain_ar": "لما الفعل الانعكاسي عنده مفعول به تاني، الـ sich بيتحول لـ Dativ: Ich wasche mich → Ich wasche mir die Hände. الجدول فيه الضمايز.",
+      "table": [
+        [
+          "الضمير",
+          "Akkusativ",
+          "Dativ"
+        ],
+        [
+          "ich",
+          "mich",
+          "mir"
+        ],
+        [
+          "du",
+          "dich",
+          "dir"
+        ],
+        [
+          "er / sie / es",
+          "sich",
+          "sich"
+        ],
+        [
+          "wir",
+          "uns",
+          "uns"
+        ],
+        [
+          "ihr",
+          "euch",
+          "euch"
+        ],
+        [
+          "sie / Sie",
+          "sich",
+          "sich"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich wasche mir die Hände.",
+          "ar": "أنا بغسل إيديّا."
+        },
+        {
+          "de": "Sie kauft sich ein neues Kleid.",
+          "ar": "هي بتشتري لنفسها فستان جديد."
+        }
+      ],
+      "tip_ar": "لو فيه مفعول به تاني بعد الفعل الانعكاسي، الـ sich بيبقى Dativ."
+    },
+    {
+      "title": "Modalverben في الماضي (hat gekonnt / Infinitiv)",
+      "explain_ar": "في الـ Perfekt مع Modalverb لو فيه فعل تاني في الجملة، الـ Modalverb بياخد صيغة الـ Infinitiv مش Partizip II: Ich habe ihn nicht besuchen können. ده اسمه Ersatzinfinitiv.",
+      "examples": [
+        {
+          "de": "Er hat früh gehen müssen.",
+          "ar": "هو اضطر يمشي بدري."
+        },
+        {
+          "de": "Ich habe ihn leider nicht besuchen können.",
+          "ar": "للأسف ماقدرتش أزوره."
+        }
+      ],
+      "tip_ar": "لو الـ Modalverb في الآخر مع فعل تاني، استخدم الـ Infinitiv بدل الـ Partizip II."
+    }
+  ],
+  "reading": {
+    "title": "Meine beste Freundin",
+    "text": "Meine beste Freundin heißt Nour. Wir kennen uns seit der Schule. Wir helfen uns gegenseitig und verstehen uns gut. Letzte Woche habe ich ihr sehr geholfen, weil sie krank war. Ich habe mir den Termin gemerkt und bin sofort zu ihr gegangen.",
+    "questions": [
+      {
+        "q": "Wie lange kennen sich die beiden?",
+        "options": [
+          "seit einem Jahr",
+          "seit der Arbeit",
+          "seit der Schule"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum hat die Person geholfen?",
+        "options": [
+          "weil Nour krank war",
+          "weil Nour Geld hatte",
+          "weil es Urlaub war"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was hat die Person sich gemerkt?",
+        "options": [
+          "den Namen",
+          "den Termin",
+          "die Adresse"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich wasche ___ die Hände.",
+      "options": [
+        "mir",
+        "mich",
+        "dir"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie kauft ___ ein neues Kleid.",
+      "options": [
+        "ihr",
+        "sich",
+        "sie"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir merken ___ den Termin.",
+      "options": [
+        "dich",
+        "euch",
+        "uns"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich habe ihn nicht besuchen ___.",
+      "options": [
+        "können",
+        "konnte",
+        "gekonnt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er hat früh gehen ___.",
+      "options": [
+        "gemusst",
+        "müssen",
+        "musste"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Kind hat ___ die Zähne geputzt.",
+      "options": [
+        "ihm",
+        "ihr",
+        "sich"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir haben uns ___ verstanden.",
+      "options": [
+        "gut",
+        "gute",
+        "guter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich habe mich ___ über das Geschenk gefreut.",
+      "options": [
+        "sehrs",
+        "sehr",
+        "sehrer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Freundschaft ___ auf Vertrauen.",
+      "options": [
+        "basieren",
+        "basiert sich",
+        "basiert"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er erinnert sich nicht mehr ___ seinen Freund.",
+      "options": [
+        "für",
+        "an",
+        "auf"
+      ],
+      "answer": 1
+    }
+  ]
+}

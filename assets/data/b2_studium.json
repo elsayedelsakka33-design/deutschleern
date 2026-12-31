@@ -1,0 +1,662 @@
+{
+  "id": "b2_studium",
+  "level": "B2",
+  "title": "Studium und Bildung",
+  "source": "original",
+  "lessons": [
+    "Studienwahl und Zulassung",
+    "Vorlesung und Prüfung",
+    "Lernen und Bildungschancen"
+  ],
+  "words": [
+    {
+      "id": "b2_studiengang",
+      "article": "der",
+      "de": "Studiengang",
+      "ar": "التخصص الجامعي",
+      "example": "Welcher Studiengang passt zu dir?"
+    },
+    {
+      "id": "b2_studienwahl",
+      "article": "die",
+      "de": "Studienwahl",
+      "ar": "اختيار التخصص",
+      "example": "Die Studienwahl ist eine wichtige Entscheidung."
+    },
+    {
+      "id": "b2_studienplatz",
+      "article": "der",
+      "de": "Studienplatz",
+      "ar": "مقعد دراسي",
+      "example": "Der Studienplatz war sehr begehrt."
+    },
+    {
+      "id": "b2_zulassung",
+      "article": "die",
+      "de": "Zulassung",
+      "ar": "القبول الجامعي",
+      "example": "Die Zulassung kommt im Sommer."
+    },
+    {
+      "id": "b2_immatrikulation",
+      "article": "die",
+      "de": "Immatrikulation",
+      "ar": "التسجيل الجامعي",
+      "example": "Die Immatrikulation erfolgt online."
+    },
+    {
+      "id": "b2_pruefungsordnung",
+      "article": "die",
+      "de": "Prüfungsordnung",
+      "ar": "لائحة الامتحانات",
+      "example": "Die Prüfungsordnung ist sehr streng."
+    },
+    {
+      "id": "b2_leistungspunkt",
+      "article": "das",
+      "de": "Leistungspunkt",
+      "ar": "نقطة الأداء الدراسي",
+      "example": "Das Modul bringt sechs Leistungspunkte."
+    },
+    {
+      "id": "b2_fachhochschule",
+      "article": "die",
+      "de": "Fachhochschule",
+      "ar": "الكلية التطبيقية",
+      "example": "Die Fachhochschule bietet praxisnahe Kurse an."
+    },
+    {
+      "id": "b2_studiengebuehr",
+      "article": "die",
+      "de": "Studiengebühr",
+      "ar": "الرسوم الدراسية",
+      "example": "Die Studiengebühr ist in Deutschland gering."
+    },
+    {
+      "id": "b2_bafoeg",
+      "article": "das",
+      "de": "Bafög",
+      "ar": "الدعم الحكومي للطلاب",
+      "example": "Viele Studenten erhalten Bafög."
+    },
+    {
+      "id": "b2_wohnheim",
+      "article": "das",
+      "de": "Wohnheim",
+      "ar": "السكن الجامعي",
+      "example": "Das Wohnheim liegt nah am Campus."
+    },
+    {
+      "id": "b2_campus",
+      "article": "der",
+      "de": "Campus",
+      "ar": "الحرم الجامعي",
+      "example": "Der Campus ist sehr grün."
+    },
+    {
+      "id": "b2_hoersaal",
+      "article": "der",
+      "de": "Hörsaal",
+      "ar": "قاعة المحاضرات",
+      "example": "Der Hörsaal war voll besetzt."
+    },
+    {
+      "id": "b2_professor",
+      "article": "der",
+      "de": "Professor",
+      "ar": "الأستاذ الجامعي",
+      "example": "Der Professor hält einen Vortrag."
+    },
+    {
+      "id": "b2_studienberater",
+      "article": "der",
+      "de": "Studienberater",
+      "ar": "المستشار الدراسي",
+      "example": "Der Studienberater hilft bei der Wahl."
+    },
+    {
+      "id": "b2_exkursion",
+      "article": "die",
+      "de": "Exkursion",
+      "ar": "الرحلة الدراسية",
+      "example": "Die Exkursion führte zu einer Fabrik."
+    },
+    {
+      "id": "b2_lernziel",
+      "article": "das",
+      "de": "Lernziel",
+      "ar": "هدف التعلم",
+      "example": "Das Lernziel ist klar definiert."
+    },
+    {
+      "id": "b2_lerntempo",
+      "article": "das",
+      "de": "Lerntempo",
+      "ar": "سرعة التعلم",
+      "example": "Jeder hat ein eigenes Lerntempo."
+    },
+    {
+      "id": "b2_lernumgebung",
+      "article": "die",
+      "de": "Lernumgebung",
+      "ar": "بيئة التعلم",
+      "example": "Eine gute Lernumgebung ist wichtig."
+    },
+    {
+      "id": "b2_fernstudium",
+      "article": "das",
+      "de": "Fernstudium",
+      "ar": "الدراسة عن بُعد",
+      "example": "Das Fernstudium passt gut zum Beruf."
+    },
+    {
+      "id": "b2_akademie",
+      "article": "die",
+      "de": "Akademie",
+      "ar": "الأكاديمية",
+      "example": "Die Akademie bietet Kurse für Erwachsene."
+    },
+    {
+      "id": "b2_hochschulreife",
+      "article": "die",
+      "de": "Hochschulreife",
+      "ar": "شهادة الثانوية المؤهلة للجامعة",
+      "example": "Die Hochschulreife ist Voraussetzung für das Studium."
+    },
+    {
+      "id": "b2_benotung",
+      "article": "die",
+      "de": "Benotung",
+      "ar": "التقييم بالدرجات",
+      "example": "Die Benotung erfolgt nach einheitlichen Kriterien."
+    },
+    {
+      "id": "b2_leistung",
+      "article": "die",
+      "de": "Leistung",
+      "ar": "الأداء",
+      "example": "Die Leistung der Studenten war beeindruckend."
+    },
+    {
+      "id": "b2_konzentration",
+      "article": "die",
+      "de": "Konzentration",
+      "ar": "التركيز",
+      "example": "Die Konzentration lässt bei Lärm nach."
+    },
+    {
+      "id": "b2_lernerfolg",
+      "article": "der",
+      "de": "Lernerfolg",
+      "ar": "النجاح التعليمي",
+      "example": "Der Lernerfolg hängt von der Übung ab."
+    },
+    {
+      "id": "b2_wissensvermittlung",
+      "article": "die",
+      "de": "Wissensvermittlung",
+      "ar": "نقل المعرفة",
+      "example": "Die Wissensvermittlung ist das Ziel der Schule."
+    },
+    {
+      "id": "b2_bildungschance",
+      "article": "die",
+      "de": "Bildungschance",
+      "ar": "فرصة تعليمية",
+      "example": "Jedes Kind hat das Recht auf Bildungschancen."
+    },
+    {
+      "id": "b2_bildungsgerechtigkeit",
+      "article": "die",
+      "de": "Bildungsgerechtigkeit",
+      "ar": "العدالة التعليمية",
+      "example": "Bildungsgerechtigkeit ist ein großes Thema."
+    },
+    {
+      "id": "b2_bildungssystem",
+      "article": "das",
+      "de": "Bildungssystem",
+      "ar": "النظام التعليمي",
+      "example": "Das Bildungssystem wird reformiert."
+    },
+    {
+      "id": "b2_sich_einschreiben",
+      "de": "sich einschreiben",
+      "ar": "يسجل في الجامعة",
+      "example": "Ich schreibe mich für das Seminar ein."
+    },
+    {
+      "id": "b2_promovieren",
+      "de": "promovieren",
+      "ar": "يحصل على الدكتوراه",
+      "example": "Er promoviert in Physik."
+    },
+    {
+      "id": "b2_exmatrikulation",
+      "article": "die",
+      "de": "Exmatrikulation",
+      "ar": "شطب القيد الجامعي",
+      "example": "Die Exmatrikulation erfolgt nach dem Abschluss."
+    },
+    {
+      "id": "b2_studienabbruch",
+      "article": "der",
+      "de": "Studienabbruch",
+      "ar": "ترك الدراسة",
+      "example": "Der Studienabbruch ist kein Versagen."
+    },
+    {
+      "id": "b2_hochschulpolitik",
+      "article": "die",
+      "de": "Hochschulpolitik",
+      "ar": "سياسة التعليم العالي",
+      "example": "Die Hochschulpolitik wird heftig diskutiert."
+    },
+    {
+      "id": "b2_dissertation",
+      "article": "die",
+      "de": "Dissertation",
+      "ar": "الأطروحة",
+      "example": "Die Dissertation umfasst dreihundert Seiten."
+    },
+    {
+      "id": "b2_habilitation",
+      "article": "die",
+      "de": "Habilitation",
+      "ar": "مؤهل التدريس الجامعي العالي",
+      "example": "Die Habilitation ist eine zweite große Arbeit."
+    },
+    {
+      "id": "b2_kolloquium",
+      "article": "das",
+      "de": "Kolloquium",
+      "ar": "الحلقة النقاشية",
+      "example": "Das Kolloquium war sehr anspruchsvoll."
+    },
+    {
+      "id": "b2_referat",
+      "article": "das",
+      "de": "Referat",
+      "ar": "العرض الشفهي",
+      "example": "Das Referat dauerte fünfzehn Minuten."
+    },
+    {
+      "id": "b2_bachelorarbeit",
+      "article": "die",
+      "de": "Bachelorarbeit",
+      "ar": "بحث البكالوريوس",
+      "example": "Die Bachelorarbeit muss termingerecht abgegeben werden."
+    },
+    {
+      "id": "b2_masterarbeit",
+      "article": "die",
+      "de": "Masterarbeit",
+      "ar": "بحث الماجستير",
+      "example": "Die Masterarbeit hat einen Umfang von achtzig Seiten."
+    },
+    {
+      "id": "b2_abgabefrist",
+      "article": "die",
+      "de": "Abgabefrist",
+      "ar": "موعد التسليم",
+      "example": "Die Abgabefrist wurde verlängert."
+    },
+    {
+      "id": "b2_studienordnung",
+      "article": "die",
+      "de": "Studienordnung",
+      "ar": "اللائحة الدراسية",
+      "example": "Die Studienordnung regelt die Module."
+    },
+    {
+      "id": "b2_lehrveranstaltung",
+      "article": "die",
+      "de": "Lehrveranstaltung",
+      "ar": "المقرر الدراسي",
+      "example": "Die Lehrveranstaltung findet im Hörsaal statt."
+    },
+    {
+      "id": "b2_fachbereich",
+      "article": "der",
+      "de": "Fachbereich",
+      "ar": "القسم الأكاديمي",
+      "example": "Der Fachbereich Informatik ist sehr beliebt."
+    },
+    {
+      "id": "b2_studentenwerk",
+      "article": "das",
+      "de": "Studentenwerk",
+      "ar": "هيئة رعاية الطلاب",
+      "example": "Das Studentenwerk bietet Beratung an."
+    },
+    {
+      "id": "b2_anwesenheitspflicht",
+      "article": "die",
+      "de": "Anwesenheitspflicht",
+      "ar": "الإلزام بالحضور",
+      "example": "Die Anwesenheitspflicht gilt für Seminare."
+    },
+    {
+      "id": "b2_teilnahmeschein",
+      "article": "der",
+      "de": "Teilnahmeschein",
+      "ar": "شهادة المشاركة",
+      "example": "Den Teilnahmeschein bekommt man am Ende."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Futur II für Vermutungen (Vergangenheit vermuten)",
+      "explain_ar": "لما نخمن عن حاجة حصلت في الماضي وإحنا مش متأكدين منها، بنستخدم Futur II: werden + Partizip II + haben أو sein. ده بيوصل إحساس \"غالبًا\" أو \"أكيد\".",
+      "examples": [
+        {
+          "de": "Er wird die Prüfung bestanden haben.",
+          "ar": "غالبًا هو نجح في الامتحان."
+        },
+        {
+          "de": "Sie wird sich bei der Uni angemeldet haben.",
+          "ar": "أكيد هي سجلت في الجامعة."
+        },
+        {
+          "de": "Das wird wohl ein Fehler gewesen sein.",
+          "ar": "ده غالبًا كان غلطة."
+        }
+      ],
+      "table": [
+        [
+          "الفاعل",
+          "werden",
+          "Partizip II",
+          "haben / sein"
+        ],
+        [
+          "er",
+          "wird",
+          "bestanden",
+          "haben"
+        ],
+        [
+          "sie",
+          "wird",
+          "angemeldet",
+          "haben"
+        ],
+        [
+          "das",
+          "wird",
+          "gewesen",
+          "sein"
+        ]
+      ],
+      "tip_ar": "Futur II للتخمين ده بيقابل بالعربي \"غالبًا\" أو \"أكيد\"، وبيكون مختلف عن Futur II اللي بنستخدمه للمستقبل المنتهي."
+    },
+    {
+      "title": "Infinitiv Perfekt (gesehen haben، gekommen sein)",
+      "explain_ar": "لو عايز تتكلم عن حدث حصل قبل الفعل الرئيسي، بنستخدم Infinitiv Perfekt: Partizip II + haben أو sein. بيتستخدم غالبًا مع scheinen وbehaupten وvermuten وأفعال زي dürfen وmüssen.",
+      "examples": [
+        {
+          "de": "Er scheint die Prüfung bestanden zu haben.",
+          "ar": "يبان إنه نجح في الامتحان."
+        },
+        {
+          "de": "Sie behauptet, das Buch gelesen zu haben.",
+          "ar": "هي بتدّعي إنها قرأت الكتاب."
+        },
+        {
+          "de": "Es scheint früh geregnet zu haben.",
+          "ar": "يبان إن الدنيا كانت بتمطر بدري."
+        }
+      ],
+      "table": [
+        [
+          "الفعل الرئيسي",
+          "الشكل",
+          "مثال"
+        ],
+        [
+          "scheinen",
+          "…zu haben / sein",
+          "scheint gelernt zu haben"
+        ],
+        [
+          "behaupten",
+          "…zu haben",
+          "behauptet gewesen zu sein"
+        ]
+      ],
+      "tip_ar": "ده بيحصل لما الحدث في الجملة الفرعية حصل قبل الفعل الرئيسي، وبيتكتب بـ zu في الآخر."
+    }
+  ],
+  "reading": {
+    "title": "Zulassung, Praktikum und Alltag an der Uni",
+    "text": "Wer in Deutschland studieren möchte, muss sich frühzeitig über die Zulassungsbedingungen informieren. Viele Studiengänge verlangen ein bestimmtes Abitur oder eine Eignungsprüfung, andere sind zulassungsfrei, doch auch dort gibt es häufig einen Numerus clausus für einzelne Fächer. Die Hochschulen betonen, dass nicht nur gute Noten zählen, sondern auch Motivation, Sprachkenntnisse und praktische Erfahrungen. Ein Praktikum vor dem Studium kann deshalb ein sinnvoller Schritt sein, um die eigene Wahl zu überprüfen, bevor man viel Zeit und Geld investiert. Während des Studiums arbeiten viele Studierende nebenbei, was die Zeit für Lerngruppen und Seminare knapp macht. Die Studentenwerke bieten deshalb Beratung zu Finanzierung, Wohnen und Gesundheit an. Viele Hochschulen haben außerdem Lernzentren eingerichtet, in denen man Unterstützung bei Referaten und Hausarbeiten bekommt. Kritiker meinen, dass der Übergang von der Schule zur Hochschule für viele zu abrupt sei, weil niemand den Studienalltag richtig vorbereitet. Ein Studienberater erklärt, dass gerade Anfänger oft unterschätzen, wie selbstständig sie arbeiten müssen. Vorlesungen sind selten verpflichtend, und niemand kontrolliert, ob man die Literatur tatsächlich liest. Wer sich früh an Ansprechpartner wendet, kann viele Probleme vermeiden, bevor sie wachsen. Der Berater rät deshalb, schon im ersten Semester einen festen Wochenplan zu erstellen.",
+    "questions": [
+      {
+        "q": "Was sollten Studieninteressierte früh tun?",
+        "options": [
+          "Sich über die Zulassungsbedingungen informieren.",
+          "Sofort eine Wohnung in der Nähe der Uni mieten.",
+          "Alle Prüfungen vor dem Abitur ablegen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was zählt laut Hochschulen neben den Noten?",
+        "options": [
+          "Körpergröße und Alter der Bewerber.",
+          "Motivation, Sprachkenntnisse und praktische Erfahrungen.",
+          "Die Herkunft der Eltern."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum kann ein Praktikum sinnvoll sein?",
+        "options": [
+          "Man bekommt sofort einen Studienplatz.",
+          "Man muss keine Eignungsprüfung mehr ablegen.",
+          "Man kann die eigene Studienwahl überprüfen, bevor man viel investiert."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was macht das Studium für viele schwierig?",
+        "options": [
+          "Sie arbeiten nebenbei und haben wenig Zeit für Lerngruppen.",
+          "Die Universitäten bieten keine Lernzentren an.",
+          "Die Seminare finden nur am Wochenende statt."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was sagt der Studienberater über Anfänger?",
+        "options": [
+          "Sie brauchen gar keine Unterstützung.",
+          "Sie unterschätzen, wie selbstständig sie arbeiten müssen.",
+          "Der Übergang von der Schule verläuft meist problemlos."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Er ___ die Prüfung bestanden haben.",
+      "options": [
+        "wird",
+        "hat",
+        "würde"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie ___ sich bei der Uni angemeldet haben.",
+      "options": [
+        "hat",
+        "wird",
+        "ist"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er scheint die Prüfung bestanden ___ haben.",
+      "options": [
+        "um",
+        "zum",
+        "zu"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sie behauptet, das Buch ___ zu haben.",
+      "options": [
+        "gelesen",
+        "lesen",
+        "gelesene"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Vorlesung ___ um acht Uhr.",
+      "options": [
+        "beginnen",
+        "beginnt",
+        "beginnst"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sie ___ sich auf die Prüfung vor.",
+      "options": [
+        "bereiten",
+        "bereitete",
+        "bereitet"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er ist bei der Klausur ___.",
+      "options": [
+        "durchgefallen",
+        "durchfallen",
+        "durchgefällt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Studium ___ meistens sechs Semester.",
+      "options": [
+        "dauern",
+        "dauert",
+        "dauerst"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die ___ war sehr gut.",
+      "options": [
+        "benoten",
+        "benotet",
+        "Note"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er ___ Medizin in Berlin.",
+      "options": [
+        "studieren",
+        "studiert",
+        "studierte"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Beratung: Studienwahl mit Praktikum",
+    "type": "Dialog",
+    "segments": [
+      {
+        "s": "Frau Krämer",
+        "t": "Guten Tag, Herr Aziz. Sie wollten mit mir über Ihre Studienwahl sprechen. Was beschäftigt Sie?"
+      },
+      {
+        "s": "Tarek Aziz",
+        "t": "Guten Tag, Frau Krämer. Ich möchte Maschinenbau studieren, aber ich bin mir nicht sicher, ob ich die Zulassung schaffe. Mein Abitur ist nicht ganz so gut."
+      },
+      {
+        "s": "Frau Krämer",
+        "t": "Das verstehe ich. Bei uns zählen neben der Note auch ein Motivationsschreiben und praktische Erfahrungen. Haben Sie schon ein Praktikum gemacht?"
+      },
+      {
+        "s": "Tarek Aziz",
+        "t": "Nein, bisher nicht. Ich hatte gedacht, dass ich das erst nach dem Studium machen kann."
+      },
+      {
+        "s": "Frau Krämer",
+        "t": "Das würde ich Ihnen nicht empfehlen. Ein Praktikum in einem Betrieb zeigt, ob Ihnen die Arbeit wirklich liegt. Außerdem verbessert es Ihre Bewerbung. Bei uns ist eine Eignungsprüfung im Frühjahr möglich, dafür müssen Sie sich aber bis Ende Januar anmelden."
+      },
+      {
+        "s": "Tarek Aziz",
+        "t": "Und wie finanziere ich das Studium? Ich muss nebenbei arbeiten."
+      },
+      {
+        "s": "Frau Krämer",
+        "t": "Dafür gibt es das Studentenwerk. Dort können Sie einen Termin für eine Finanzberatung buchen. Und ein Tipp: Viele Studierende arbeiten am Anfang weniger, als sie denken, weil die Vorlesungen mehr Zeit brauchen."
+      },
+      {
+        "s": "Tarek Aziz",
+        "t": "Gut, dann schreibe ich mir die Fristen auf und melde mich für das Praktikum an. Vielen Dank für Ihre Hilfe."
+      },
+      {
+        "s": "Frau Krämer",
+        "t": "Gern geschehen. Melden Sie sich, wenn Sie Fragen zum Motivationsschreiben haben."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Warum ist Tarek unsicher?",
+        "options": [
+          "Seine Abiturnote ist nicht besonders gut.",
+          "Er kennt keinen Studiengang in Maschinenbau.",
+          "Er möchte nicht umziehen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was rät Frau Krämer zum Praktikum?",
+        "options": [
+          "Es ist nur nach dem Studium sinnvoll.",
+          "Es ist für Maschinenbau nicht erlaubt.",
+          "Es hilft, die Eignung zu prüfen, und verbessert die Bewerbung."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wann muss sich Tarek für die Eignungsprüfung anmelden?",
+        "options": [
+          "Im Frühjahr, direkt vor der Prüfung.",
+          "Bis Ende Januar.",
+          "Erst nach dem ersten Semester."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wo kann Tarek Hilfe bei der Finanzierung bekommen?",
+        "options": [
+          "Bei der Studienberaterin im Büro.",
+          "Beim Arbeitgeber seines Vaters.",
+          "Beim Studentenwerk."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was sagt Frau Krämer über das Arbeiten neben dem Studium?",
+        "options": [
+          "Man sollte am Anfang möglichst viel arbeiten.",
+          "Viele arbeiten am Anfang weniger, als sie denken, weil das Studium viel Zeit braucht.",
+          "Nebenjobs sind an Hochschulen verboten."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

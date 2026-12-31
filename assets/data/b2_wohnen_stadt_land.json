@@ -1,0 +1,648 @@
+{
+  "id": "b2_wohnen_stadt_land",
+  "level": "B2",
+  "title": "Wohnen in Stadt und Land",
+  "source": "original",
+  "lessons": [
+    "Miete und Vertrag",
+    "Stadt und Land",
+    "Umziehen und Renovieren"
+  ],
+  "words": [
+    {
+      "id": "b2_wohnflaeche",
+      "article": "die",
+      "de": "Wohnfläche",
+      "ar": "المساحة السكنية",
+      "example": "Die Wohnfläche beträgt achtzig Quadratmeter."
+    },
+    {
+      "id": "b2_mietpreis",
+      "article": "der",
+      "de": "Mietpreis",
+      "ar": "سعر الإيجار",
+      "example": "Der Mietpreis ist in den letzten Jahren gestiegen."
+    },
+    {
+      "id": "b2_mietpreisbremse",
+      "article": "die",
+      "de": "Mietpreisbremse",
+      "ar": "سقف الإيجار",
+      "example": "Die Mietpreisbremse soll die Preise begrenzen."
+    },
+    {
+      "id": "b2_vermieterin",
+      "article": "die",
+      "de": "Vermieterin",
+      "ar": "المؤجرة",
+      "example": "Die Vermieterin wohnt im Erdgeschoss."
+    },
+    {
+      "id": "b2_mieter",
+      "article": "der",
+      "de": "Mieter",
+      "ar": "المستأجر",
+      "example": "Der Mieter zahlt pünktlich."
+    },
+    {
+      "id": "b2_einfamilienhaus",
+      "article": "das",
+      "de": "Einfamilienhaus",
+      "ar": "منزل عائلي مستقل",
+      "example": "Das Einfamilienhaus hat einen großen Garten."
+    },
+    {
+      "id": "b2_reihenhaus",
+      "article": "das",
+      "de": "Reihenhaus",
+      "ar": "البيت المتصل",
+      "example": "Das Reihenhaus steht in einer ruhigen Straße."
+    },
+    {
+      "id": "b2_wohngemeinschaft",
+      "article": "die",
+      "de": "Wohngemeinschaft",
+      "ar": "شقة مشتركة",
+      "example": "Die Wohngemeinschaft ist sehr lebendig."
+    },
+    {
+      "id": "b2_quartier",
+      "article": "das",
+      "de": "Quartier",
+      "ar": "الحي",
+      "example": "Das Quartier wurde neu gestaltet."
+    },
+    {
+      "id": "b2_stadtrand",
+      "article": "der",
+      "de": "Stadtrand",
+      "ar": "أطراف المدينة",
+      "example": "Am Stadtrand gibt es viel Grün."
+    },
+    {
+      "id": "b2_nahversorgung",
+      "article": "die",
+      "de": "Nahversorgung",
+      "ar": "التموين القريب",
+      "example": "Die Nahversorgung im Dorf ist gut."
+    },
+    {
+      "id": "b2_anbindung",
+      "article": "die",
+      "de": "Anbindung",
+      "ar": "الربط بالمواصلات",
+      "example": "Die Anbindung an den Bahnhof ist wichtig."
+    },
+    {
+      "id": "b2_leerstand",
+      "article": "der",
+      "de": "Leerstand",
+      "ar": "الشقق الفارغة",
+      "example": "Der Leerstand in der Stadt nimmt zu."
+    },
+    {
+      "id": "b2_sanierung",
+      "article": "die",
+      "de": "Sanierung",
+      "ar": "الترميم",
+      "example": "Die Sanierung des Gebäudes dauert ein Jahr."
+    },
+    {
+      "id": "b2_modernisierung",
+      "article": "die",
+      "de": "Modernisierung",
+      "ar": "التحديث",
+      "example": "Die Modernisierung der Wohnung war teuer."
+    },
+    {
+      "id": "b2_baugenehmigung",
+      "article": "die",
+      "de": "Baugenehmigung",
+      "ar": "تصريح البناء",
+      "example": "Die Baugenehmigung wurde erteilt."
+    },
+    {
+      "id": "b2_bauprojekt",
+      "article": "das",
+      "de": "Bauprojekt",
+      "ar": "مشروع بناء",
+      "example": "Das Bauprojekt bringt neue Wohnungen."
+    },
+    {
+      "id": "b2_wohnungsnot",
+      "article": "die",
+      "de": "Wohnungsnot",
+      "ar": "أزمة السكن",
+      "example": "Die Wohnungsnot betrifft junge Familien."
+    },
+    {
+      "id": "b2_gentrifizierung",
+      "article": "die",
+      "de": "Gentrifizierung",
+      "ar": "تحسين الأحياء وطرد السكان القدامى",
+      "example": "Die Gentrifizierung verändert ganze Viertel."
+    },
+    {
+      "id": "b2_gruenstreifen",
+      "article": "der",
+      "de": "Grünstreifen",
+      "ar": "شريط أخضر",
+      "example": "Der Grünstreifen trennt die Straße vom Radweg."
+    },
+    {
+      "id": "b2_spielplatz",
+      "article": "der",
+      "de": "Spielplatz",
+      "ar": "ملعب الأطفال",
+      "example": "Der Spielplatz ist neben dem Haus."
+    },
+    {
+      "id": "b2_nachbarschaftshilfe",
+      "article": "die",
+      "de": "Nachbarschaftshilfe",
+      "ar": "المساعدة بين الجيران",
+      "example": "Die Nachbarschaftshilfe ist im Dorf selbstverständlich."
+    },
+    {
+      "id": "b2_gemeinderat",
+      "article": "der",
+      "de": "Gemeinderat",
+      "ar": "مجلس القرية",
+      "example": "Der Gemeinderat tagt im Rathaus."
+    },
+    {
+      "id": "b2_gemeinde",
+      "article": "die",
+      "de": "Gemeinde",
+      "ar": "البلدية / الجماعة",
+      "example": "Die Gemeinde plant einen neuen Kindergarten."
+    },
+    {
+      "id": "b2_verkehrsanbindung",
+      "article": "die",
+      "de": "Verkehrsanbindung",
+      "ar": "ربط المواصلات",
+      "example": "Die Verkehrsanbindung ist ausgezeichnet."
+    },
+    {
+      "id": "b2_bushaltestelle",
+      "article": "die",
+      "de": "Bushaltestelle",
+      "ar": "موقف الأتوبيس",
+      "example": "Die Bushaltestelle ist fünf Minuten entfernt."
+    },
+    {
+      "id": "b2_pendelzeit",
+      "article": "die",
+      "de": "Pendelzeit",
+      "ar": "وقت التنقل اليومي",
+      "example": "Die Pendelzeit zur Arbeit beträgt eine Stunde."
+    },
+    {
+      "id": "b2_mietrecht",
+      "article": "das",
+      "de": "Mietrecht",
+      "ar": "قانون الإيجار",
+      "example": "Das Mietrecht schützt die Mieter."
+    },
+    {
+      "id": "b2_vermieten",
+      "de": "vermieten",
+      "ar": "يؤجر",
+      "example": "Sie vermietet ihre Wohnung an Studenten."
+    },
+    {
+      "id": "b2_mieten",
+      "de": "mieten",
+      "ar": "يستأجر",
+      "example": "Wir mieten eine Wohnung im Zentrum."
+    },
+    {
+      "id": "b2_renovieren",
+      "de": "renovieren",
+      "ar": "يجدد / يرمم",
+      "example": "Wir renovieren das Bad im Sommer."
+    },
+    {
+      "id": "b2_sich_niederlassen",
+      "de": "sich niederlassen",
+      "ar": "يستقر",
+      "example": "Er hat sich in der Stadt niedergelassen."
+    },
+    {
+      "id": "b2_verdraengen",
+      "de": "verdrängen",
+      "ar": "يُخرج / يطرد",
+      "example": "Die Mieten verdrängen alte Mieter."
+    },
+    {
+      "id": "b2_zahlen",
+      "de": "zahlen",
+      "ar": "يدفع",
+      "example": "Ich zahle die Miete am Ersten."
+    },
+    {
+      "id": "b2_wohnungsbaugesellschaft",
+      "article": "die",
+      "de": "Wohnungsbaugesellschaft",
+      "ar": "شركة بناء المساكن",
+      "example": "Die Wohnungsbaugesellschaft saniert alte Häuser."
+    },
+    {
+      "id": "b2_sozialwohnung",
+      "article": "die",
+      "de": "Sozialwohnung",
+      "ar": "شقة اجتماعية مدعومة",
+      "example": "Eine Sozialwohnung ist für Familien mit wenig Geld."
+    },
+    {
+      "id": "b2_wohnberechtigungsschein",
+      "article": "der",
+      "de": "Wohnberechtigungsschein",
+      "ar": "شهادة أحقية السكن",
+      "example": "Den Wohnberechtigungsschein beantragt man beim Amt."
+    },
+    {
+      "id": "b2_uebergabeprotokoll",
+      "article": "das",
+      "de": "Übergabeprotokoll",
+      "ar": "محضر تسليم الشقة",
+      "example": "Das Übergabeprotokoll wurde unterschrieben."
+    },
+    {
+      "id": "b2_schimmel",
+      "article": "der",
+      "de": "Schimmel",
+      "ar": "العفن",
+      "example": "Der Schimmel im Bad ist ein Problem."
+    },
+    {
+      "id": "b2_mietminderung",
+      "article": "die",
+      "de": "Mietminderung",
+      "ar": "تخفيض الإيجار",
+      "example": "Die Mietminderung wegen des Lärms wurde gefordert."
+    },
+    {
+      "id": "b2_hausverwaltung",
+      "article": "die",
+      "de": "Hausverwaltung",
+      "ar": "إدارة المبنى",
+      "example": "Die Hausverwaltung kümmert sich um Reparaturen."
+    },
+    {
+      "id": "b2_hausmeister",
+      "article": "der",
+      "de": "Hausmeister",
+      "ar": "حارس المبنى",
+      "example": "Der Hausmeister repariert den Aufzug."
+    },
+    {
+      "id": "b2_treppenhaus",
+      "article": "das",
+      "de": "Treppenhaus",
+      "ar": "سلم العمارة",
+      "example": "Das Treppenhaus ist sehr dunkel."
+    },
+    {
+      "id": "b2_hinterhof",
+      "article": "der",
+      "de": "Hinterhof",
+      "ar": "الفناء الخلفي",
+      "example": "Im Hinterhof spielen die Kinder."
+    },
+    {
+      "id": "b2_dachgeschoss",
+      "article": "das",
+      "de": "Dachgeschoss",
+      "ar": "الطابق الأخير تحت السقف",
+      "example": "Das Dachgeschoss hat eine große Terrasse."
+    },
+    {
+      "id": "b2_altbau",
+      "article": "der",
+      "de": "Altbau",
+      "ar": "بناية قديمة",
+      "example": "Der Altbau hat hohe Decken."
+    },
+    {
+      "id": "b2_neubau",
+      "article": "der",
+      "de": "Neubau",
+      "ar": "بناية جديدة",
+      "example": "Der Neubau ist energiesparend."
+    },
+    {
+      "id": "b2_bauernhof",
+      "article": "der",
+      "de": "Bauernhof",
+      "ar": "المزرعة",
+      "example": "Der Bauernhof liegt am Waldrand."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Präpositionen mit Genitiv für Behörden und Berichte (gemäß، laut، zufolge، entsprechend)",
+      "explain_ar": "في الكتابة الرسمية والأخبار بنستخدم كلمات زي gemäß (طبقًا لـ)، laut (حسب / وفق)، zufolge (حسب ما قال)، entsprechend (بناءً على). gemäß وentsprechend بتاخد Dativ أو Genitiv، وlaut وzufolge بياخدوا Dativ غالبًا.",
+      "examples": [
+        {
+          "de": "Gemäß dem Mietvertrag muss man vorher kündigen.",
+          "ar": "طبقًا لعقد الإيجار لازم تبلغ قبلها."
+        },
+        {
+          "de": "Laut der Zeitung steigen die Mieten weiter.",
+          "ar": "حسب الجريدة الإيجارات بتزيد."
+        },
+        {
+          "de": "Dem Bericht zufolge gibt es zu wenig Wohnungen.",
+          "ar": "حسب التقرير، فيه شقق قليلة."
+        }
+      ],
+      "table": [
+        [
+          "الكلمة",
+          "الحالة",
+          "مثال"
+        ],
+        [
+          "gemäß",
+          "Dativ / Genitiv",
+          "gemäß dem Gesetz"
+        ],
+        [
+          "laut",
+          "Dativ",
+          "laut Angaben"
+        ],
+        [
+          "zufolge",
+          "Dativ (بعد الاسم غالبًا)",
+          "dem Bericht zufolge"
+        ],
+        [
+          "entsprechend",
+          "Dativ",
+          "den Regeln entsprechend"
+        ]
+      ],
+      "tip_ar": "zufolge بتيجي بعد الاسم غالبًا، زي dem Bericht zufolge، وده شائع جدًا في الأخبار."
+    },
+    {
+      "title": "Korrelat es in Nebensätzen (es ist klar، dass …)",
+      "explain_ar": "لما نبدأ بجملة فرعية، ممكن نحط es في الجملة الرئيسية كأنه تمهيد: Es ist klar, dass … أو Es ist wichtig, dass …. ده بيخلي الكلام أوضح وأكثر رسمية، وبيتستخدم مع الصفات والأفعال.",
+      "examples": [
+        {
+          "de": "Es ist klar, dass die Mieten steigen werden.",
+          "ar": "من الواضح إن الإيجارات هتزيد."
+        },
+        {
+          "de": "Es fehlt an Wohnungen, besonders in großen Städten.",
+          "ar": "فيه نقص في الشقق، خصوصاً في المدن الكبيرة."
+        },
+        {
+          "de": "Es ist fraglich, ob das Problem bald gelöst wird.",
+          "ar": "مش واضح لو المشكلة هتتحل قريب."
+        }
+      ],
+      "table": [
+        [
+          "التركيب",
+          "مثال"
+        ],
+        [
+          "Es ist klar, dass …",
+          "Es ist klar, dass sie umzieht."
+        ],
+        [
+          "Es ist fraglich, ob …",
+          "Es ist fraglich, ob er bleibt."
+        ]
+      ],
+      "tip_ar": "es هنا مش ليها ترجمة واضحة في العربي، بس بتعمل تمهيد زي \"من الواضح إن…\"."
+    }
+  ],
+  "reading": {
+    "title": "Wohnen zwischen Stadt und Land",
+    "text": "In den großen Städten ist eine bezahlbare Wohnung inzwischen zur Ausnahme geworden. Wer neu zuzieht, muss oft mehrere Besichtigungen hinter sich bringen, bevor ein Vermieter den Vertrag unterschreibt, und manchmal entscheidet am Ende nicht die Höhe der Miete, sondern die Frage, wer die passenden Unterlagen am schnellsten vorlegen kann. Dabei spielen Nebenkosten eine große Rolle, die in manchen Mietverträgen erst nach dem Einzug genau beziffert werden. Auf dem Land sieht die Lage anders aus. Dort stehen oft leerstehende Höfe zur Verfügung, doch viele Familien scheuen den weiten Weg zur Arbeit und zur Schule, und der Bus fährt in manchen Dörfern nur zweimal am Tag. Die Gemeinden versuchen deshalb, mit Bussen, Radwegen und schnellem Internet die Anbindung zu verbessern. Eine Bürgermeisterin aus dem Harz berichtet, dass junge Familien vor allem wegen des Platzes und der Ruhe zurückkommen, sobald eine gute Internetverbindung vorhanden ist. Sie selbst hat jedoch erlebt, dass viele Zugezogene nach dem ersten Winter enttäuscht waren, weil es im Dorf kaum Freizeitangebote gab. Experten warnen deshalb, dass Umzüge aufs Land nur dann dauerhaft gelingen, wenn Arbeitsplätze, Kinderbetreuung und Einkaufsmöglichkeiten gleichzeitig vorhanden sind. Andernfalls ziehen viele Familien nach wenigen Jahren wieder in die Stadt zurück.",
+    "questions": [
+      {
+        "q": "Warum ist die Wohnungssuche in Großstädten schwierig?",
+        "options": [
+          "Bezahlbare Wohnungen sind selten geworden.",
+          "Die Vermieter verlangen keine Mietverträge.",
+          "Es gibt zu viele Wohnungen mit Balkon."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was kann bei den Nebenkosten problematisch sein?",
+        "options": [
+          "Sie sind in allen Verträgen gleich hoch.",
+          "Sie werden manchmal erst nach dem Einzug genau festgelegt.",
+          "Der Staat übernimmt sie vollständig."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum scheuen viele Familien das Leben auf dem Land?",
+        "options": [
+          "Dort gibt es kaum Häuser zu kaufen.",
+          "Die Ruhe ist für Kinder gefährlich.",
+          "Der Weg zu Arbeit und Schule ist weit."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was hat die Bürgermeisterin über Zugezogene beobachtet?",
+        "options": [
+          "Viele waren nach dem ersten Winter enttäuscht, weil es wenig Freizeitangebote gab.",
+          "Fast alle sind schon nach einer Woche zurückgekehrt.",
+          "Sie haben sofort eine Stelle in der Stadt gefunden."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was warnen Experten?",
+        "options": [
+          "Das Leben auf dem Land ist immer billiger.",
+          "Umzüge aufs Land gelingen nur, wenn Arbeit, Betreuung und Einkauf gleichzeitig vorhanden sind.",
+          "Familien sollten Städte grundsätzlich meiden."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "___ dem Mietvertrag muss man vorher kündigen.",
+      "options": [
+        "Gemäß",
+        "Laut",
+        "Zufolge"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Laut ___ Zeitung steigen die Mieten weiter.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dem Bericht ___ gibt es zu wenig Wohnungen.",
+      "options": [
+        "laut",
+        "gemäß",
+        "zufolge"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Es ist klar, ___ die Mieten steigen werden.",
+      "options": [
+        "dass",
+        "ob",
+        "wenn"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Es ist fraglich, ___ das Problem bald gelöst wird.",
+      "options": [
+        "dass",
+        "ob",
+        "weil"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sie ___ ihre Wohnung an Studenten.",
+      "options": [
+        "vermieten",
+        "vermietete",
+        "vermietet"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Heizung ___ nicht.",
+      "options": [
+        "funktioniert",
+        "funktionieren",
+        "funktioniere"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die ___ zur Arbeit beträgt eine Stunde.",
+      "options": [
+        "pendeln",
+        "Pendelzeit",
+        "gependelt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der ___ ist in den letzten Jahren gestiegen.",
+      "options": [
+        "mieten",
+        "gemietet",
+        "Mietpreis"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die ___ ist sehr angespannt.",
+      "options": [
+        "wohnen",
+        "Wohnungsmarkt",
+        "Wohnung"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Radiointerview: Zurück aufs Land",
+    "type": "Interview",
+    "segments": [
+      {
+        "s": "Moderatorin",
+        "t": "Herzlich willkommen zu unserer Sendung. Heute geht es um Familien, die von der Stadt aufs Land ziehen. Zu Gast ist Bürgermeisterin Heike Lange aus dem Harz. Frau Lange, warum kommen Familien zu Ihnen?"
+      },
+      {
+        "s": "Heike Lange",
+        "t": "Vor allem wegen des Platzes. Eine Familie findet hier ein Haus mit Garten für weniger Geld als eine kleine Wohnung in München. Die Kinder können draußen spielen, und die Eltern haben weniger Stress."
+      },
+      {
+        "s": "Moderatorin",
+        "t": "Klingt nach einem Traum. Gibt es auch Probleme?"
+      },
+      {
+        "s": "Heike Lange",
+        "t": "Ja, und die werden oft unterschätzt. Der Bus fährt nur wenige Male am Tag, und nach dem ersten Winter sind viele enttäuscht, weil es kaum Freizeitangebote gibt. Wir haben deshalb einen Familientreff eröffnet."
+      },
+      {
+        "s": "Moderatorin",
+        "t": "Und wie gut funktioniert das Internet?"
+      },
+      {
+        "s": "Heike Lange",
+        "t": "Das ist für viele der wichtigste Punkt. Seit dem letzten Jahr haben wir in den meisten Dörfern ein schnelles Glasfasernetz. Wer im Homeoffice arbeitet, kann so tatsächlich vom Land aus arbeiten."
+      },
+      {
+        "s": "Moderatorin",
+        "t": "Vielen Dank, Frau Lange. Wir hören nach der Musik mehr über die Kinderbetreuung im Harz."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Warum ziehen Familien laut Heike Lange aufs Land?",
+        "options": [
+          "Sie finden mehr Platz und einen Garten zu einem günstigeren Preis.",
+          "Die Schulen auf dem Land sind besser ausgestattet.",
+          "Die Stadt verbietet Gärten für Kinder."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was ist nach dem ersten Winter oft ein Problem?",
+        "options": [
+          "Die Häuser sind zu klein.",
+          "Die Heizkosten sind zu niedrig.",
+          "Es gibt kaum Freizeitangebote."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was hat die Gemeinde gegen das Problem unternommen?",
+        "options": [
+          "Sie hat alle Busse abgeschafft.",
+          "Sie hat einen Familientreff eröffnet.",
+          "Sie hat die Mieten erhöht."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was ist laut Interview für Homeoffice wichtig?",
+        "options": [
+          "Ein eigenes Büro im Haus.",
+          "Ein Arbeitsvertrag mit einer Firma in der Stadt.",
+          "Eine schnelle Internetverbindung."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was erfahren die Hörer nach der Musik?",
+        "options": [
+          "Die Preise für Wohnungen in München.",
+          "Mehr über die Kinderbetreuung im Harz.",
+          "Die Öffnungszeiten der Busse."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

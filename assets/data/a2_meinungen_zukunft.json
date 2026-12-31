@@ -1,0 +1,550 @@
+{
+  "id": "a2_meinungen_zukunft",
+  "level": "A2",
+  "title": "Meinungen und Zukunft",
+  "source": "original",
+  "lessons": [
+    "Meinungen äußern",
+    "Wünsche und Pläne",
+    "Zukunft und Umwelt"
+  ],
+  "words": [
+    {
+      "id": "a2_meinung",
+      "article": "die",
+      "de": "Meinung",
+      "ar": "الرأي",
+      "example": "Ich habe eine klare Meinung dazu."
+    },
+    {
+      "id": "a2_meinen",
+      "de": "meinen",
+      "ar": "يرى / يقصد",
+      "example": "Was meinst du dazu?"
+    },
+    {
+      "id": "a2_standpunkt",
+      "article": "der",
+      "de": "Standpunkt",
+      "ar": "وجهة النظر",
+      "example": "Jeder hat einen eigenen Standpunkt."
+    },
+    {
+      "id": "a2_zustimmen",
+      "de": "zustimmen",
+      "ar": "يوافق",
+      "example": "Ich stimme dir zu."
+    },
+    {
+      "id": "a2_ablehnen",
+      "de": "ablehnen",
+      "ar": "يرفض",
+      "example": "Der Chef lehnt den Vorschlag ab."
+    },
+    {
+      "id": "a2_bezweifeln",
+      "de": "bezweifeln",
+      "ar": "يشكك في",
+      "example": "Ich bezweifle, dass das stimmt."
+    },
+    {
+      "id": "a2_wuenschen",
+      "de": "wünschen",
+      "ar": "يتمنى",
+      "example": "Ich wünsche mir mehr Zeit."
+    },
+    {
+      "id": "a2_wunsch",
+      "article": "der",
+      "de": "Wunsch",
+      "ar": "الأمنية",
+      "example": "Mein größter Wunsch ist Gesundheit."
+    },
+    {
+      "id": "a2_plan",
+      "article": "der",
+      "de": "Plan",
+      "ar": "الخطة",
+      "example": "Der Plan ist sehr gut."
+    },
+    {
+      "id": "a2_vorschlag",
+      "article": "der",
+      "de": "Vorschlag",
+      "ar": "الاقتراح",
+      "example": "Ich habe einen guten Vorschlag."
+    },
+    {
+      "id": "a2_vorschlagen",
+      "de": "vorschlagen",
+      "ar": "يقترح",
+      "example": "Sie schlägt einen Spaziergang vor."
+    },
+    {
+      "id": "a2_vorteil",
+      "article": "der",
+      "de": "Vorteil",
+      "ar": "الميزة",
+      "example": "Der Vorteil ist der niedrige Preis."
+    },
+    {
+      "id": "a2_nachteil",
+      "article": "der",
+      "de": "Nachteil",
+      "ar": "العيب",
+      "example": "Der Nachteil ist die lange Fahrt."
+    },
+    {
+      "id": "a2_problem",
+      "article": "das",
+      "de": "Problem",
+      "ar": "المشكلة",
+      "example": "Das Problem ist schnell gelöst."
+    },
+    {
+      "id": "a2_loesung",
+      "article": "die",
+      "de": "Lösung",
+      "ar": "الحل",
+      "example": "Wir brauchen eine einfache Lösung."
+    },
+    {
+      "id": "a2_diskussion",
+      "article": "die",
+      "de": "Diskussion",
+      "ar": "النقاش",
+      "example": "Die Diskussion war sehr lang."
+    },
+    {
+      "id": "a2_argument",
+      "article": "das",
+      "de": "Argument",
+      "ar": "الحجة",
+      "example": "Sein Argument ist logisch."
+    },
+    {
+      "id": "a2_zukunft",
+      "article": "die",
+      "de": "Zukunft",
+      "ar": "المستقبل",
+      "example": "Die Zukunft der Erde liegt in unseren Händen."
+    },
+    {
+      "id": "a2_traum",
+      "article": "der",
+      "de": "Traum",
+      "ar": "الحلم",
+      "example": "Mein Traum ist ein eigenes Haus."
+    },
+    {
+      "id": "a2_traeumen",
+      "de": "träumen",
+      "ar": "يحلم",
+      "example": "Ich träume oft von Reisen."
+    },
+    {
+      "id": "a2_hoffnung",
+      "article": "die",
+      "de": "Hoffnung",
+      "ar": "الأمل",
+      "example": "Ich habe noch Hoffnung."
+    },
+    {
+      "id": "a2_umweltschutz",
+      "article": "der",
+      "de": "Umweltschutz",
+      "ar": "حماية البيئة",
+      "example": "Umweltschutz beginnt im Alltag."
+    },
+    {
+      "id": "a2_sparen",
+      "de": "sparen",
+      "ar": "يوفّر",
+      "example": "Wir sparen Strom und Wasser."
+    },
+    {
+      "id": "a2_sonnenenergie",
+      "article": "die",
+      "de": "Sonnenenergie",
+      "ar": "الطاقة الشمسية",
+      "example": "Sonnenenergie ist sauber."
+    },
+    {
+      "id": "a2_erfolg",
+      "article": "der",
+      "de": "Erfolg",
+      "ar": "النجاح",
+      "example": "Der Erfolg kommt mit Geduld."
+    },
+    {
+      "id": "a2_entscheidung",
+      "article": "die",
+      "de": "Entscheidung",
+      "ar": "القرار",
+      "example": "Die Entscheidung fällt morgen."
+    },
+    {
+      "id": "a2_entscheiden",
+      "de": "entscheiden",
+      "ar": "يقرر",
+      "example": "Ich entscheide mich für den Kurs."
+    },
+    {
+      "id": "a2_gesellschaft",
+      "article": "die",
+      "de": "Gesellschaft",
+      "ar": "المجتمع",
+      "example": "Die Gesellschaft verändert sich schnell."
+    },
+    {
+      "id": "a2_freiheit",
+      "article": "die",
+      "de": "Freiheit",
+      "ar": "الحرية",
+      "example": "Freiheit ist für mich sehr wichtig."
+    },
+    {
+      "id": "a2_sicherheit",
+      "article": "die",
+      "de": "Sicherheit",
+      "ar": "الأمان",
+      "example": "Sicherheit im Netz ist wichtig."
+    },
+    {
+      "id": "a2_technik",
+      "article": "die",
+      "de": "Technik",
+      "ar": "التكنولوجيا",
+      "example": "Die Technik hilft uns im Alltag."
+    },
+    {
+      "id": "a2_forschung",
+      "article": "die",
+      "de": "Forschung",
+      "ar": "البحث العلمي",
+      "example": "Die Forschung braucht viel Geld."
+    },
+    {
+      "id": "a2_roboter",
+      "article": "der",
+      "de": "Roboter",
+      "ar": "الروبوت",
+      "example": "Der Roboter arbeitet in der Fabrik."
+    },
+    {
+      "id": "a2_pflicht",
+      "article": "die",
+      "de": "Pflicht",
+      "ar": "الواجب",
+      "example": "Es ist meine Pflicht, pünktlich zu sein."
+    },
+    {
+      "id": "a2_vorbild",
+      "article": "das",
+      "de": "Vorbild",
+      "ar": "القدوة",
+      "example": "Mein Vater ist mein Vorbild."
+    },
+    {
+      "id": "a2_veraendern",
+      "de": "verändern",
+      "ar": "يغيّر",
+      "example": "Die Stadt hat sich sehr verändert."
+    },
+    {
+      "id": "a2_veraenderung",
+      "article": "die",
+      "de": "Veränderung",
+      "ar": "التغيير",
+      "example": "Diese Veränderung ist gut."
+    },
+    {
+      "id": "a2_fortschritt",
+      "article": "der",
+      "de": "Fortschritt",
+      "ar": "التقدم",
+      "example": "Der Fortschritt geht schnell."
+    },
+    {
+      "id": "a2_sich_verbessern",
+      "de": "sich verbessern",
+      "ar": "يتحسن",
+      "example": "Mein Deutsch verbessert sich jeden Tag."
+    },
+    {
+      "id": "a2_verbesserung",
+      "article": "die",
+      "de": "Verbesserung",
+      "ar": "التحسين",
+      "example": "Eine kleine Verbesserung hilft schon."
+    },
+    {
+      "id": "a2_vermeiden",
+      "de": "vermeiden",
+      "ar": "يتجنّب",
+      "example": "Man sollte Stress vermeiden."
+    },
+    {
+      "id": "a2_versprechen",
+      "de": "versprechen",
+      "ar": "يوعد",
+      "example": "Ich verspreche dir, pünktlich zu sein."
+    },
+    {
+      "id": "a2_idee",
+      "article": "die",
+      "de": "Idee",
+      "ar": "الفكرة الجديدة",
+      "example": "Das ist eine gute Idee."
+    },
+    {
+      "id": "a2_frieden",
+      "article": "der",
+      "de": "Frieden",
+      "ar": "السلام",
+      "example": "Frieden ist das wichtigste Ziel."
+    },
+    {
+      "id": "a2_bildung",
+      "article": "die",
+      "de": "Bildung",
+      "ar": "التعليم",
+      "example": "Bildung ist die Basis für die Zukunft."
+    },
+    {
+      "id": "a2_politik",
+      "article": "die",
+      "de": "Politik",
+      "ar": "السياسة",
+      "example": "Die Politik ist für viele ein wichtiges Thema."
+    },
+    {
+      "id": "a2_gesundheit",
+      "article": "die",
+      "de": "Gesundheit",
+      "ar": "الصحة",
+      "example": "Gesundheit ist wichtiger als Geld."
+    },
+    {
+      "id": "a2_gedanke",
+      "article": "der",
+      "de": "Gedanke",
+      "ar": "الفكرة",
+      "example": "Das ist ein interessanter Gedanke."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nebensatz mit dass (ich denke، dass ...)",
+      "explain_ar": "بعد أفعال الرأي والأمل زي denken وglauben وmeinen وfinden وhoffen، بنستخدم dass علشان نربط جملة الرأي بالجملة اللي بعدها. الفعل المساعد أو الرئيسي بيتحط في آخر الجملة اللي بعد dass، والفاعل بيتقدّم لحد الـ Verb.",
+      "table": [
+        [
+          "الجملة الرئيسية",
+          "dass",
+          "الفعل في الآخر"
+        ],
+        [
+          "Ich denke,",
+          "dass",
+          "Umweltschutz wichtig ist."
+        ],
+        [
+          "Ich glaube,",
+          "dass",
+          "er morgen kommt."
+        ],
+        [
+          "Ich hoffe,",
+          "dass",
+          "ich bald eine Arbeit finde."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich finde, dass wir mehr Rad fahren sollten.",
+          "ar": "أنا شايف إننا لازم نركب عجل أكتر."
+        },
+        {
+          "de": "Mein Bruder meint, dass er morgen kommt.",
+          "ar": "أخويا فاكر إنه جاي بكرة."
+        },
+        {
+          "de": "Ich hoffe, dass das Wetter schön wird.",
+          "ar": "أنا بأمل إن الجو يبقى حلو."
+        }
+      ],
+      "tip_ar": "بعد dass الفعل بيتحط في آخر الجملة. ولو الجملة الرئيسية الأول، الفعل بعد dass يكون في الآخر، والفعل في الجملة الرئيسية يفضل في المكان الثاني."
+    },
+    {
+      "title": "Konjunktiv II (würde، hätte، wäre، könnte)",
+      "explain_ar": "بنستخدم Konjunktiv II علشان نتكلم عن أمنيات أو حاجات مش حقيقية أو طلب مهذب. أغلب الأفعال بنعملها بـ würde + Infinitiv في آخر الجملة، لكن sein وhaben وkönnen وmüssen ليها صيغ خاصة زي wäre وhätte وkönnte وmüsste.",
+      "table": [
+        [
+          "الفعل",
+          "Konjunktiv II",
+          "مثال"
+        ],
+        [
+          "sein",
+          "wäre",
+          "Ich wäre gern Arzt."
+        ],
+        [
+          "haben",
+          "hätte",
+          "Ich hätte gern einen Tee."
+        ],
+        [
+          "können",
+          "könnte",
+          "Du könntest mir helfen."
+        ],
+        [
+          "reisen",
+          "würde reisen",
+          "Ich würde gern reisen."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wenn ich mehr Zeit hätte, würde ich Deutsch lernen.",
+          "ar": "لو كان عندي وقت أكتر كنت هتعلم ألماني."
+        },
+        {
+          "de": "Wenn es warm wäre, würden wir schwimmen.",
+          "ar": "لو كان الجو دافي كنا هنعوم."
+        },
+        {
+          "de": "Ich hätte gern einen Kaffee, bitte.",
+          "ar": "كان نفسي في قهوة لو سمحت."
+        }
+      ],
+      "tip_ar": "في الطلب المهذب قول hätte أو würde: Ich hätte gern... أحلى من Ich möchte لما تتكلم بأدب."
+    }
+  ],
+  "reading": {
+    "title": "Meine Zukunft",
+    "text": "Ich glaube, dass Umweltschutz sehr wichtig ist. Wenn ich mehr Geld hätte, würde ich ein Elektroauto kaufen. Meine Schwester meint, dass man weniger Plastik benutzen sollte. Sie würde gern in einer Stadt mit viel Grün wohnen. Ich hoffe, dass die Zukunft für alle besser wird.",
+    "questions": [
+      {
+        "q": "Was glaubt die Person?",
+        "options": [
+          "Autos sind billig.",
+          "Umweltschutz ist wichtig.",
+          "Geld ist nicht wichtig."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was würde die Person mit mehr Geld kaufen?",
+        "options": [
+          "ein Elektroauto",
+          "ein Haus",
+          "ein Fahrrad"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was meint die Schwester?",
+        "options": [
+          "Man sollte mehr Auto fahren.",
+          "Man sollte nicht arbeiten.",
+          "Man sollte weniger Plastik benutzen."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich glaube, dass Sport gesund ___.",
+      "options": [
+        "ist",
+        "sind",
+        "sein"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich finde, dass wir mehr Rad ___ sollten.",
+      "options": [
+        "fährt",
+        "fahren",
+        "gefahren"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ gern in Japan wohnen.",
+      "options": [
+        "wird",
+        "wurde",
+        "würde"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wenn ich Zeit ___, würde ich reisen.",
+      "options": [
+        "hätte",
+        "habe",
+        "haben"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wenn es warm ___, würden wir schwimmen.",
+      "options": [
+        "sein",
+        "wäre",
+        "war"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich hoffe, dass ich bald eine Arbeit ___.",
+      "options": [
+        "findet",
+        "fand",
+        "finde"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein Bruder meint, dass er morgen ___.",
+      "options": [
+        "kommt",
+        "kommen",
+        "komm"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wenn ich Geld hätte, ___ ich ein Auto kaufen.",
+      "options": [
+        "wird",
+        "würde",
+        "wurde"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ gern mehr Zeit mit meiner Familie.",
+      "options": [
+        "würde",
+        "wäre",
+        "hätte"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Könnten Sie mir ___?",
+      "options": [
+        "hilft",
+        "helfen",
+        "geholfen"
+      ],
+      "answer": 1
+    }
+  ]
+}

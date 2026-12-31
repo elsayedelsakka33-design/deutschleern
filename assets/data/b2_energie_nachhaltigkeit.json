@@ -1,0 +1,566 @@
+{
+  "id": "b2_energie_nachhaltigkeit",
+  "level": "B2",
+  "title": "Energie und Nachhaltigkeit",
+  "source": "original",
+  "lessons": [
+    "Energiewende und Strom",
+    "Müll und Verpackung",
+    "Klima und Umwelt"
+  ],
+  "words": [
+    {
+      "id": "b2_energiewende",
+      "article": "die",
+      "de": "Energiewende",
+      "ar": "تحول الطاقة",
+      "example": "Die Energiewende braucht viel Zeit."
+    },
+    {
+      "id": "b2_solarenergie",
+      "article": "die",
+      "de": "Solarenergie",
+      "ar": "الطاقة الشمسية",
+      "example": "Die Solarenergie wird immer billiger."
+    },
+    {
+      "id": "b2_atomkraft",
+      "article": "die",
+      "de": "Atomkraft",
+      "ar": "الطاقة النووية",
+      "example": "Die Atomkraft ist in vielen Ländern umstritten."
+    },
+    {
+      "id": "b2_kohle",
+      "article": "die",
+      "de": "Kohle",
+      "ar": "الفحم",
+      "example": "Die Kohle erzeugt viel CO2."
+    },
+    {
+      "id": "b2_emission",
+      "article": "die",
+      "de": "Emission",
+      "ar": "الانبعاث",
+      "example": "Die Emissionen müssen sinken."
+    },
+    {
+      "id": "b2_klimaschutz",
+      "article": "der",
+      "de": "Klimaschutz",
+      "ar": "حماية المناخ",
+      "example": "Der Klimaschutz betrifft uns alle."
+    },
+    {
+      "id": "b2_recycling",
+      "article": "das",
+      "de": "Recycling",
+      "ar": "إعادة التدوير",
+      "example": "Recycling schont die Rohstoffe."
+    },
+    {
+      "id": "b2_rohstoff",
+      "article": "der",
+      "de": "Rohstoff",
+      "ar": "المادة الخام",
+      "example": "Der Rohstoff kommt aus Afrika."
+    },
+    {
+      "id": "b2_verschwendung",
+      "article": "die",
+      "de": "Verschwendung",
+      "ar": "الإسراف",
+      "example": "Lebensmittelverschwendung ist ein großes Problem."
+    },
+    {
+      "id": "b2_stromverbrauch",
+      "article": "der",
+      "de": "Stromverbrauch",
+      "ar": "استهلاك الكهرباء",
+      "example": "Der Stromverbrauch steigt im Winter."
+    },
+    {
+      "id": "b2_daemmung",
+      "article": "die",
+      "de": "Dämmung",
+      "ar": "العزل الحراري",
+      "example": "Die Dämmung senkt die Heizkosten."
+    },
+    {
+      "id": "b2_heizkosten",
+      "article": "die",
+      "de": "Heizkosten",
+      "ar": "تكلفة التدفئة",
+      "example": "Die Heizkosten sind dieses Jahr sehr hoch."
+    },
+    {
+      "id": "b2_wirkungsgrad",
+      "article": "der",
+      "de": "Wirkungsgrad",
+      "ar": "كفاءة التشغيل",
+      "example": "Der Wirkungsgrad der Anlage ist gut."
+    },
+    {
+      "id": "b2_speicherung",
+      "article": "die",
+      "de": "Speicherung",
+      "ar": "التخزين",
+      "example": "Die Speicherung von Strom ist teuer."
+    },
+    {
+      "id": "b2_klimabilanz",
+      "article": "die",
+      "de": "Klimabilanz",
+      "ar": "الميزانية المناخية",
+      "example": "Die Klimabilanz des Autos ist schlecht."
+    },
+    {
+      "id": "b2_fussabdruck",
+      "article": "der",
+      "de": "Fußabdruck",
+      "ar": "البصمة (الكربونية)",
+      "example": "Mein ökologischer Fußabdruck ist klein."
+    },
+    {
+      "id": "b2_muellvermeidung",
+      "article": "die",
+      "de": "Müllvermeidung",
+      "ar": "تقليل النفايات",
+      "example": "Müllvermeidung beginnt im Einkauf."
+    },
+    {
+      "id": "b2_einwegartikel",
+      "article": "der",
+      "de": "Einwegartikel",
+      "ar": "منتج للاستخدام مرة واحدة",
+      "example": "Einwegartikel belasten die Umwelt."
+    },
+    {
+      "id": "b2_verpackungsmuell",
+      "article": "der",
+      "de": "Verpackungsmüll",
+      "ar": "نفايات التغليف",
+      "example": "Verpackungsmüll nimmt stark zu."
+    },
+    {
+      "id": "b2_genossenschaft",
+      "article": "die",
+      "de": "Genossenschaft",
+      "ar": "التعاونية",
+      "example": "Die Genossenschaft betreibt ein Windrad."
+    },
+    {
+      "id": "b2_buergerprojekt",
+      "article": "das",
+      "de": "Bürgerprojekt",
+      "ar": "مشروع المواطنين",
+      "example": "Das Bürgerprojekt plant Solarpanels auf dem Dach."
+    },
+    {
+      "id": "b2_umweltvertraeglichkeit",
+      "article": "die",
+      "de": "Umweltverträglichkeit",
+      "ar": "الملاءمة البيئية",
+      "example": "Die Umweltverträglichkeit wird geprüft."
+    },
+    {
+      "id": "b2_feinstaubbelastung",
+      "article": "die",
+      "de": "Feinstaubbelastung",
+      "ar": "تلوث الهواء بالجسيمات",
+      "example": "Die Feinstaubbelastung war gestern hoch."
+    },
+    {
+      "id": "b2_grenzwert",
+      "article": "der",
+      "de": "Grenzwert",
+      "ar": "الحد المسموح",
+      "example": "Der Grenzwert wurde überschritten."
+    },
+    {
+      "id": "b2_bodenerosion",
+      "article": "die",
+      "de": "Bodenerosion",
+      "ar": "تآكل التربة",
+      "example": "Die Bodenerosion nimmt zu."
+    },
+    {
+      "id": "b2_abwaerme",
+      "article": "die",
+      "de": "Abwärme",
+      "ar": "الحرارة المهدرة",
+      "example": "Die Abwärme kann man wieder nutzen."
+    },
+    {
+      "id": "b2_einsparen",
+      "de": "einsparen",
+      "ar": "يخفّض / يوفّر",
+      "example": "Die Firma will Kosten einsparen."
+    },
+    {
+      "id": "b2_reduzieren",
+      "de": "reduzieren",
+      "ar": "يقلل",
+      "example": "Wir müssen den Müll reduzieren."
+    },
+    {
+      "id": "b2_verzichten",
+      "de": "verzichten",
+      "ar": "يتنازل عن / يستغني",
+      "example": "Ich verzichte auf das Auto."
+    },
+    {
+      "id": "b2_nutzen",
+      "de": "nutzen",
+      "ar": "يستخدم",
+      "example": "Man kann die Wärme nutzen."
+    },
+    {
+      "id": "b2_entstehen",
+      "de": "entstehen",
+      "ar": "ينشأ",
+      "example": "Beim Verbrennen entsteht CO2."
+    },
+    {
+      "id": "b2_stromleitung",
+      "article": "die",
+      "de": "Stromleitung",
+      "ar": "خط الكهرباء",
+      "example": "Die Stromleitung wurde erneuert."
+    },
+    {
+      "id": "b2_kraftwerk",
+      "article": "das",
+      "de": "Kraftwerk",
+      "ar": "محطة الطاقة",
+      "example": "Das Kraftwerk läuft seit 1980."
+    },
+    {
+      "id": "b2_oekostrom",
+      "article": "der",
+      "de": "Ökostrom",
+      "ar": "الكهرباء الخضراء",
+      "example": "Ökostrom kommt aus Wind und Sonne."
+    },
+    {
+      "id": "b2_biomasse",
+      "article": "die",
+      "de": "Biomasse",
+      "ar": "الكتلة الحيوية",
+      "example": "Biomasse liefert Wärme."
+    },
+    {
+      "id": "b2_erdgas",
+      "article": "das",
+      "de": "Erdgas",
+      "ar": "الغاز الطبيعي",
+      "example": "Erdgas wird importiert."
+    },
+    {
+      "id": "b2_wasserkraft",
+      "article": "die",
+      "de": "Wasserkraft",
+      "ar": "الطاقة المائية",
+      "example": "Wasserkraft ist sauber."
+    },
+    {
+      "id": "b2_erderwaermung",
+      "article": "die",
+      "de": "Erderwärmung",
+      "ar": "الاحترار العالمي",
+      "example": "Die Erderwärmung ist messbar."
+    },
+    {
+      "id": "b2_treibhauseffekt",
+      "article": "der",
+      "de": "Treibhauseffekt",
+      "ar": "تأثير الدفيئة",
+      "example": "Der Treibhauseffekt wird stärker."
+    },
+    {
+      "id": "b2_biotonne",
+      "article": "die",
+      "de": "Biotonne",
+      "ar": "حاوية النفايات العضوية",
+      "example": "Die Biotonne ist braun."
+    },
+    {
+      "id": "b2_kreislauf",
+      "article": "der",
+      "de": "Kreislauf",
+      "ar": "الدورة",
+      "example": "Die Wirtschaft braucht einen Kreislauf."
+    },
+    {
+      "id": "b2_kreislaufwirtschaft",
+      "article": "die",
+      "de": "Kreislaufwirtschaft",
+      "ar": "الاقتصاد الدائري",
+      "example": "Die Kreislaufwirtschaft spart Rohstoffe."
+    },
+    {
+      "id": "b2_wasserstoff",
+      "article": "der",
+      "de": "Wasserstoff",
+      "ar": "الهيدروجين",
+      "example": "Wasserstoff gilt als Energie der Zukunft."
+    },
+    {
+      "id": "b2_brennstoffzelle",
+      "article": "die",
+      "de": "Brennstoffzelle",
+      "ar": "خلية الوقود",
+      "example": "Die Brennstoffzelle erzeugt Strom."
+    },
+    {
+      "id": "b2_elektromobilitaet",
+      "article": "die",
+      "de": "Elektromobilität",
+      "ar": "التنقل الكهربائي",
+      "example": "Die Elektromobilität nimmt zu."
+    },
+    {
+      "id": "b2_stromnetz",
+      "article": "das",
+      "de": "Stromnetz",
+      "ar": "شبكة الكهرباء",
+      "example": "Das Stromnetz muss ausgebaut werden."
+    },
+    {
+      "id": "b2_energieeffizienz",
+      "article": "die",
+      "de": "Energieeffizienz",
+      "ar": "كفاءة الطاقة",
+      "example": "Energieeffizienz spart Geld."
+    },
+    {
+      "id": "b2_stromrechnung",
+      "article": "die",
+      "de": "Stromrechnung",
+      "ar": "فاتورة الكهرباء",
+      "example": "Die Stromrechnung ist höher geworden."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Konzessivsätze mit obgleich، wenngleich، dennoch",
+      "explain_ar": "obgleich وwenngleich معناهم \"رغم إن\"، وهما زي obwohl بالظبط، وبيكون الفعل في الآخر. dennoch معناها \"ومع ذلك\" وبتيجي في الجملة الرئيسية مع ترتيب معكوس زي trotzdem.",
+      "examples": [
+        {
+          "de": "Obgleich die Sonne scheint, ist es kalt.",
+          "ar": "رغم إن الشمس طالعة، الجو برد."
+        },
+        {
+          "de": "Wenngleich die Kosten hoch sind, lohnt sich die Anlage.",
+          "ar": "مع إن التكاليف عالية، المحطة بتستاهل."
+        },
+        {
+          "de": "Die Solarenergie ist teuer, dennoch wird sie oft gewählt.",
+          "ar": "الطاقة الشمسية غالية، ومع ذلك بيختاروها كتير."
+        }
+      ],
+      "table": [
+        [
+          "الرابط",
+          "الموقع",
+          "مثال"
+        ],
+        [
+          "obgleich / wenngleich",
+          "جملة فرعية، الفعل في الآخر",
+          "Obgleich er müde war, …"
+        ],
+        [
+          "dennoch",
+          "جملة رئيسية، الفعل في الموضع الثاني",
+          "…, dennoch fuhr er los."
+        ]
+      ],
+      "tip_ar": "ده كله معناه \"رغم\"، بس الأسلوب الرسمي (زي الكتابة الأكاديمية) بيحب obgleich وdennoch أكتر."
+    },
+    {
+      "title": "Nominalisierung (تحويل الفعل لاسم)",
+      "explain_ar": "في الكتابة الرسمية بنحول الفعل لاسم: verbrauchen → der Verbrauch، entscheiden → die Entscheidung. الاسم بيكون مكتوب بحرف كبير وبـ Artikel، والنهايات الشائعة: -ung، -heit، -keit، -tion، -ment.",
+      "examples": [
+        {
+          "de": "Der Verbrauch an Energie sinkt.",
+          "ar": "استهلاك الطاقة بيقل."
+        },
+        {
+          "de": "Die Entscheidung der Regierung war wichtig.",
+          "ar": "قرار الحكومة كان مهم."
+        },
+        {
+          "de": "Die Sicherheit der Anlage wird geprüft.",
+          "ar": "أمان المحطة بيتفحص."
+        }
+      ],
+      "table": [
+        [
+          "الفعل",
+          "الاسم",
+          "النهاية"
+        ],
+        [
+          "entscheiden",
+          "die Entscheidung",
+          "-ung"
+        ],
+        [
+          "sicher sein",
+          "die Sicherheit",
+          "-heit"
+        ],
+        [
+          "möglich sein",
+          "die Möglichkeit",
+          "-keit"
+        ]
+      ],
+      "tip_ar": "الاسم المحول بيخلي الجملة أكثر رسمية وأقصر، وده مهم جدًا في امتحان Goethe B2 في الكتابة."
+    }
+  ],
+  "reading": {
+    "title": "Gemeinsam Strom erzeugen",
+    "text": "In einer kleinen Stadt im Norden haben Bürger eine Energiegenossenschaft gegründet. Die Idee entstand, weil viele Einwohner unzufrieden mit steigenden Strompreisen waren. Gemeinsam finanzierten die Mitglieder eine Windkraftanlage am Stadtrand, und die Schule installierte Solarpanele auf dem Dach. Obwohl die Anfangsinvestition beträchtlich war, rechnet sich das Projekt inzwischen, denn der erzeugte Ökostrom wird zu einem stabilen Preis an die Mitglieder verkauft. Überschüssige Energie wird in Batterien gespeichert, sodass auch an windstillen Tagen Strom zur Verfügung steht. Die Organisatoren betonen, dass der Erfolg vor allem auf die Bereitschaft der Mitglieder zurückzuführen sei, sich zu engagieren. Kritiker halten dagegen, dass Speicherlösungen noch zu teuer seien und die Netze ausgebaut werden müssten. Die Genossenschaft plant nun, den Energieverbrauch der Haushalte durch Dämmung und effiziente Geräte weiter zu senken. Außerdem beteiligt sich die Genossenschaft an einem regionalen Netz, das Überschüsse an Nachbarorte weitergibt. Die Mitglieder erhalten jährlich einen Bericht, in dem Erträge, Ausgaben und geplante Investitionen offen dargestellt werden. Viele Bewohner berichten, dass ihr Bewusstsein für den eigenen Verbrauch seitdem deutlich gestiegen sei.",
+    "questions": [
+      {
+        "q": "Warum wurde die Genossenschaft gegründet?",
+        "options": [
+          "Viele Einwohner waren mit den steigenden Strompreisen unzufrieden.",
+          "Die Stadt wollte neue Arbeitsplätze in der Energiebranche schaffen.",
+          "Eine Firma aus dem Süden hatte den Strom teurer gemacht."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie wurde das Projekt finanziert?",
+        "options": [
+          "Die Regierung hat die gesamte Anlage kostenlos gebaut.",
+          "Die Mitglieder haben die Anlagen gemeinsam bezahlt.",
+          "Ein Konzern hat die Anlage gekauft und vermietet."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was passiert mit überschüssiger Energie?",
+        "options": [
+          "Sie wird ins Ausland verkauft.",
+          "Sie wird ungenutzt ins Netz zurückgegeben.",
+          "Sie wird gespeichert, damit auch bei Flaute Strom vorhanden ist."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was meinen die Kritiker?",
+        "options": [
+          "Speichertechnik ist noch zu teuer und die Netze müssen ausgebaut werden.",
+          "Das Projekt ist ein Erfolg, aber die Mitglieder sind zu passiv.",
+          "Die Windkraftanlage produziert zu viel Lärm für die Schule."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was plant die Genossenschaft für die Zukunft?",
+        "options": [
+          "Sie will weitere Anlagen im Ausland errichten.",
+          "Sie will den Verbrauch der Haushalte durch Dämmung und effiziente Geräte senken.",
+          "Sie will den Strompreis für Mitglieder erhöhen."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "___ der Winter kalt ist, sparen wir Energie.",
+      "options": [
+        "Obgleich",
+        "Nachdem",
+        "Damit"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Anlage ist teuer, ___ lohnt sie sich.",
+      "options": [
+        "obgleich",
+        "dennoch",
+        "während"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der ___ an Strom ist im Sommer niedriger.",
+      "options": [
+        "verbrauchen",
+        "verbraucht",
+        "Verbrauch"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die ___ des Projekts wird geprüft.",
+      "options": [
+        "Umweltverträglichkeit",
+        "umweltverträglich",
+        "umweltverträglichen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Viele Menschen ___ auf das Auto.",
+      "options": [
+        "verzichtet",
+        "verzichten",
+        "verzichtend"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Beim Verbrennen ___ CO2.",
+      "options": [
+        "entstehen",
+        "entstand",
+        "entsteht"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Auf Flaschen gibt es ___.",
+      "options": [
+        "Pfand",
+        "Pfände",
+        "pfänden"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Firma will Kosten ___.",
+      "options": [
+        "einspart",
+        "einsparen",
+        "eingespart"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Haus wurde ___.",
+      "options": [
+        "dämmen",
+        "dämmt",
+        "gedämmt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die ___ der Anlage ist sehr gut.",
+      "options": [
+        "effizient",
+        "Effizienz",
+        "effizienter"
+      ],
+      "answer": 1
+    }
+  ]
+}

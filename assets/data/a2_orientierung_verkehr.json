@@ -1,0 +1,531 @@
+{
+  "id": "a2_orientierung_verkehr",
+  "level": "A2",
+  "title": "Orientierung und Verkehr",
+  "source": "original",
+  "lessons": [
+    "Den Weg fragen",
+    "Im Verkehr",
+    "Mit Bus und Bahn"
+  ],
+  "words": [
+    {
+      "id": "a2_tunnel",
+      "article": "der",
+      "de": "Tunnel",
+      "ar": "النفق",
+      "example": "Der Tunnel ist sehr lang."
+    },
+    {
+      "id": "a2_unterfuehrung",
+      "article": "die",
+      "de": "Unterführung",
+      "ar": "النفق تحت الأرض للمشاة",
+      "example": "Die Unterführung ist dunkel."
+    },
+    {
+      "id": "a2_buergersteig",
+      "article": "der",
+      "de": "Bürgersteig",
+      "ar": "الرصيف",
+      "example": "Der Bürgersteig ist sehr breit."
+    },
+    {
+      "id": "a2_fussgaenger",
+      "article": "der",
+      "de": "Fußgänger",
+      "ar": "الماشي على رجليه",
+      "example": "Der Fußgänger wartet an der Ampel."
+    },
+    {
+      "id": "a2_radweg",
+      "article": "der",
+      "de": "Radweg",
+      "ar": "مسار الدراجات",
+      "example": "Der Radweg ist neu."
+    },
+    {
+      "id": "a2_autobahn",
+      "article": "die",
+      "de": "Autobahn",
+      "ar": "الطريق السريع",
+      "example": "Die Autobahn ist heute voll."
+    },
+    {
+      "id": "a2_verkehr",
+      "article": "der",
+      "de": "Verkehr",
+      "ar": "المرور / الزحمة",
+      "example": "Der Verkehr ist heute schlimm."
+    },
+    {
+      "id": "a2_stau",
+      "article": "der",
+      "de": "Stau",
+      "ar": "الزحمة / الاختناق المروري",
+      "example": "Wir stehen im Stau."
+    },
+    {
+      "id": "a2_geschwindigkeit",
+      "article": "die",
+      "de": "Geschwindigkeit",
+      "ar": "السرعة",
+      "example": "Die Geschwindigkeit ist 50 Kilometer."
+    },
+    {
+      "id": "a2_fuehrerschein",
+      "article": "der",
+      "de": "Führerschein",
+      "ar": "رخصة القيادة",
+      "example": "Ich habe einen Führerschein."
+    },
+    {
+      "id": "a2_schild",
+      "article": "das",
+      "de": "Schild",
+      "ar": "اللافتة",
+      "example": "Das Schild zeigt zum Bahnhof."
+    },
+    {
+      "id": "a2_stadtplan",
+      "article": "der",
+      "de": "Stadtplan",
+      "ar": "خريطة المدينة",
+      "example": "Ich brauche einen Stadtplan."
+    },
+    {
+      "id": "a2_karte",
+      "article": "die",
+      "de": "Karte",
+      "ar": "الخريطة",
+      "example": "Die Karte ist sehr klein."
+    },
+    {
+      "id": "a2_abbiegen",
+      "de": "abbiegen",
+      "ar": "يلف (يتجه)",
+      "example": "Biegen Sie links ab!"
+    },
+    {
+      "id": "a2_folgen",
+      "de": "folgen",
+      "ar": "يتبع",
+      "example": "Folgen Sie der Straße."
+    },
+    {
+      "id": "a2_ueberqueren",
+      "de": "überqueren",
+      "ar": "يعدّي / يعبر",
+      "example": "Wir überqueren die Straße."
+    },
+    {
+      "id": "a2_sich_verfahren",
+      "de": "sich verfahren",
+      "ar": "يتوه في الطريق",
+      "example": "Ich habe mich verfahren."
+    },
+    {
+      "id": "a2_fragen",
+      "de": "fragen",
+      "ar": "يسأل",
+      "example": "Ich frage nach dem Weg."
+    },
+    {
+      "id": "a2_ausfahrt",
+      "article": "die",
+      "de": "Ausfahrt",
+      "ar": "المخرج (من الطريق السريع)",
+      "example": "Die Ausfahrt ist nach dem Tunnel."
+    },
+    {
+      "id": "a2_eingang",
+      "article": "der",
+      "de": "Eingang",
+      "ar": "المدخل",
+      "example": "Der Eingang ist hinten."
+    },
+    {
+      "id": "a2_ausgang",
+      "article": "der",
+      "de": "Ausgang",
+      "ar": "المخرج",
+      "example": "Der Ausgang ist dort."
+    },
+    {
+      "id": "a2_fahrkartenautomat",
+      "article": "der",
+      "de": "Fahrkartenautomat",
+      "ar": "ماكينة التذاكر",
+      "example": "Der Fahrkartenautomat ist am Bahnhof."
+    },
+    {
+      "id": "a2_fahrt",
+      "article": "die",
+      "de": "Fahrt",
+      "ar": "الرحلة / المشوار",
+      "example": "Die Fahrt dauert eine Stunde."
+    },
+    {
+      "id": "a2_dauern",
+      "de": "dauern",
+      "ar": "يستغرق (وقت)",
+      "example": "Die Fahrt dauert zwanzig Minuten."
+    },
+    {
+      "id": "a2_umsteigen",
+      "de": "umsteigen",
+      "ar": "يغيّر المواصلة",
+      "example": "Sie müssen am Hauptbahnhof umsteigen."
+    },
+    {
+      "id": "a2_hauptbahnhof",
+      "article": "der",
+      "de": "Hauptbahnhof",
+      "ar": "المحطة الرئيسية",
+      "example": "Der Hauptbahnhof ist sehr groß."
+    },
+    {
+      "id": "a2_linie",
+      "article": "die",
+      "de": "Linie",
+      "ar": "الخط (المواصلات)",
+      "example": "Welche Linie fährt zum Zentrum?"
+    },
+    {
+      "id": "a2_sitzplatz",
+      "article": "der",
+      "de": "Sitzplatz",
+      "ar": "مكان قعدة",
+      "example": "Gibt es hier noch einen Sitzplatz?"
+    },
+    {
+      "id": "a2_vorbei",
+      "de": "vorbei",
+      "ar": "عدّى",
+      "example": "Wir fahren am Park vorbei."
+    },
+    {
+      "id": "a2_entlang",
+      "de": "entlang",
+      "ar": "على طول",
+      "example": "Wir gehen die Straße entlang."
+    },
+    {
+      "id": "a2_durch",
+      "de": "durch",
+      "ar": "عبر / من خلال",
+      "example": "Der Bus fährt durch die Stadt."
+    },
+    {
+      "id": "a2_zu_fuss",
+      "de": "zu Fuß",
+      "ar": "مشيًا",
+      "example": "Ich gehe zu Fuß zur Arbeit."
+    },
+    {
+      "id": "a2_ende",
+      "article": "das",
+      "de": "Ende",
+      "ar": "النهاية",
+      "example": "Am Ende der Straße ist ein Park."
+    },
+    {
+      "id": "a2_sich_befinden",
+      "de": "sich befinden",
+      "ar": "يقع / يتواجد",
+      "example": "Das Hotel befindet sich am Bahnhof."
+    },
+    {
+      "id": "a2_halten",
+      "de": "halten",
+      "ar": "يقف (مواصلة)",
+      "example": "Der Bus hält an der Haltestelle."
+    },
+    {
+      "id": "a2_anhalten",
+      "de": "anhalten",
+      "ar": "يوقف",
+      "example": "Der Fahrer hält den Bus an."
+    },
+    {
+      "id": "a2_verbindung",
+      "article": "die",
+      "de": "Verbindung",
+      "ar": "الرحلة / التوصيل",
+      "example": "Die Verbindung nach Berlin ist gut."
+    },
+    {
+      "id": "a2_wechseln",
+      "de": "wechseln",
+      "ar": "يغيّر",
+      "example": "Ich wechsle die Linie."
+    },
+    {
+      "id": "a2_zielbahnhof",
+      "article": "der",
+      "de": "Zielbahnhof",
+      "ar": "محطة الوصول",
+      "example": "Der Zielbahnhof ist Köln."
+    },
+    {
+      "id": "a2_pendeln",
+      "de": "pendeln",
+      "ar": "يسافر يوميًا للشغل",
+      "example": "Ich pendle jeden Tag zur Arbeit."
+    },
+    {
+      "id": "a2_schalter",
+      "article": "der",
+      "de": "Schalter",
+      "ar": "شباك التذاكر",
+      "example": "Der Schalter ist geschlossen."
+    },
+    {
+      "id": "a2_warten",
+      "de": "warten",
+      "ar": "يستنى",
+      "example": "Ich warte am Bahnhof."
+    },
+    {
+      "id": "a2_strecke",
+      "article": "die",
+      "de": "Strecke",
+      "ar": "المسافة / الطريق",
+      "example": "Die Strecke ist zwanzig Kilometer lang."
+    },
+    {
+      "id": "a2_kilometer",
+      "article": "der",
+      "de": "Kilometer",
+      "ar": "كيلومتر",
+      "example": "Es sind drei Kilometer bis zur Post."
+    },
+    {
+      "id": "a2_abfahren",
+      "de": "abfahren",
+      "ar": "يتحرك (قطر / أتوبيس)",
+      "example": "Der Zug fährt um acht ab."
+    },
+    {
+      "id": "a2_verpassen",
+      "de": "verpassen",
+      "ar": "يفوّت",
+      "example": "Ich habe den Bus verpasst."
+    },
+    {
+      "id": "a2_gleis",
+      "article": "das",
+      "de": "Gleis",
+      "ar": "الرصيف (للقطر)",
+      "example": "Der Zug kommt auf Gleis drei."
+    },
+    {
+      "id": "a2_zugfuehrer",
+      "article": "der",
+      "de": "Zugführer",
+      "ar": "سواق القطر",
+      "example": "Der Zugführer begrüßt die Fahrgäste."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Präpositionen mit Akkusativ للحركة (durch، um، entlang)",
+      "explain_ar": "الحروف دي بتاخد Akkusativ، وبنستخدمها لما نوصف الطريق أو الحركة: durch يعني «عبر»، وum يعني «حوالين»، وentlang يعني «على طول».",
+      "table": [
+        [
+          "الحرف",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "durch",
+          "عبر",
+          "durch den Park"
+        ],
+        [
+          "um",
+          "حوالين",
+          "um die Ecke"
+        ],
+        [
+          "entlang",
+          "على طول",
+          "die Straße entlang"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wir gehen durch den Park.",
+          "ar": "إحنا ماشيين في الحديقة."
+        },
+        {
+          "de": "Die Bäckerei ist um die Ecke.",
+          "ar": "المخبز حوالين الناصية."
+        }
+      ],
+      "tip_ar": "الحروف دي بتطلب Akkusativ حتى لو مفيش حركة كبيرة. entlang بتيجي بعد الكلمة في الغالب."
+    },
+    {
+      "title": "Imperativ للاتجاهات (du وSie)",
+      "explain_ar": "عشان نقول تعليمات الطريق بنستخدم Imperativ. مع du بنحذف الضمير، ومع Sie بنحط Sie بعد الفعل.",
+      "table": [
+        [
+          "الفعل",
+          "du",
+          "Sie"
+        ],
+        [
+          "gehen",
+          "Geh geradeaus!",
+          "Gehen Sie geradeaus!"
+        ],
+        [
+          "abbiegen",
+          "Biege links ab!",
+          "Biegen Sie links ab!"
+        ],
+        [
+          "fahren",
+          "Fahr zum Bahnhof!",
+          "Fahren Sie zum Bahnhof!"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Gehen Sie bis zur Ampel.",
+          "ar": "امشي لحد الإشارة."
+        },
+        {
+          "de": "Nehmen Sie den Bus Nummer 5.",
+          "ar": "خد الأتوبيس رقم 5."
+        }
+      ],
+      "tip_ar": "مع Sie الفعل في الأول والـ Sie بعده. مع du الفعل بيكون قصير من غير ضمير."
+    }
+  ],
+  "reading": {
+    "title": "Der Weg zum Bahnhof",
+    "text": "Entschuldigung, wie komme ich zum Bahnhof? Gehen Sie hier geradeaus bis zur Ampel. Dann biegen Sie links ab und überqueren die Straße. Nach der Brücke sehen Sie den Bahnhof auf der rechten Seite. Zu Fuß dauert es zehn Minuten, mit dem Bus nur fünf.",
+    "questions": [
+      {
+        "q": "Wohin fragt die Person?",
+        "options": [
+          "zur Post",
+          "zum Flughafen",
+          "zum Bahnhof"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wo biegt man links ab?",
+        "options": [
+          "an der Ampel",
+          "an der Brücke",
+          "am Bahnhof"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie lange dauert es mit dem Bus?",
+        "options": [
+          "zehn Minuten",
+          "fünf Minuten",
+          "eine Stunde"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Wir gehen die Straße ___.",
+      "options": [
+        "entlang",
+        "durch",
+        "entlangen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Bus fährt ___ die Stadt.",
+      "options": [
+        "gegen",
+        "durch",
+        "zu"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ Sie links ab!",
+      "options": [
+        "Biege",
+        "Biegen",
+        "Biegt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe mich ___.",
+      "options": [
+        "verfahre",
+        "verfährt",
+        "verfahren"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir stehen im ___.",
+      "options": [
+        "Stau",
+        "Staus",
+        "Stauer"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie müssen am Hauptbahnhof ___.",
+      "options": [
+        "umsteigt",
+        "umsteige",
+        "umsteigen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich gehe ___ zur Arbeit.",
+      "options": [
+        "auf Fuß",
+        "mit Fuß",
+        "zu Fuß"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Fußgänger wartet an der ___.",
+      "options": [
+        "Ampeln",
+        "Ampel",
+        "Ampelt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die ___ ist nach dem Tunnel.",
+      "options": [
+        "Ausfahrt",
+        "Ausfahrten",
+        "Ausfahrte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wie komme ich zum ___?",
+      "options": [
+        "Hauptbahnhof",
+        "Hauptbahnhofs",
+        "Hauptbahnhöfe"
+      ],
+      "answer": 0
+    }
+  ]
+}

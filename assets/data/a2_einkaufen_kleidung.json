@@ -1,0 +1,536 @@
+{
+  "id": "a2_einkaufen_kleidung",
+  "level": "A2",
+  "title": "Einkaufen und Kleidung",
+  "source": "original",
+  "lessons": [
+    "Kleidung kaufen",
+    "Anprobieren und Größe",
+    "Bezahlen und Umtauschen"
+  ],
+  "words": [
+    {
+      "id": "a2_kleidung",
+      "article": "die",
+      "de": "Kleidung",
+      "ar": "الملابس",
+      "example": "Die Kleidung ist im zweiten Stock."
+    },
+    {
+      "id": "a2_kleid",
+      "article": "das",
+      "de": "Kleid",
+      "ar": "الفستان",
+      "example": "Das Kleid ist schön."
+    },
+    {
+      "id": "a2_rock",
+      "article": "der",
+      "de": "Rock",
+      "ar": "الجونلة",
+      "example": "Der Rock ist sehr kurz."
+    },
+    {
+      "id": "a2_hose",
+      "article": "die",
+      "de": "Hose",
+      "ar": "البنطلون",
+      "example": "Die Hose ist zu lang."
+    },
+    {
+      "id": "a2_hemd",
+      "article": "das",
+      "de": "Hemd",
+      "ar": "القميص",
+      "example": "Das Hemd ist weiß."
+    },
+    {
+      "id": "a2_bluse",
+      "article": "die",
+      "de": "Bluse",
+      "ar": "البلوزة",
+      "example": "Die Bluse passt gut."
+    },
+    {
+      "id": "a2_pullover",
+      "article": "der",
+      "de": "Pullover",
+      "ar": "البلوفر",
+      "example": "Der Pullover ist sehr warm."
+    },
+    {
+      "id": "a2_jacke",
+      "article": "die",
+      "de": "Jacke",
+      "ar": "الجاكيت",
+      "example": "Die Jacke ist neu."
+    },
+    {
+      "id": "a2_mantel",
+      "article": "der",
+      "de": "Mantel",
+      "ar": "المعطف",
+      "example": "Der Mantel ist teuer."
+    },
+    {
+      "id": "a2_schuh",
+      "article": "der",
+      "de": "Schuh",
+      "ar": "الجزمة / الحذاء",
+      "example": "Der Schuh ist bequem."
+    },
+    {
+      "id": "a2_socke",
+      "article": "die",
+      "de": "Socke",
+      "ar": "الشراب",
+      "example": "Die Socke ist grau."
+    },
+    {
+      "id": "a2_guertel",
+      "article": "der",
+      "de": "Gürtel",
+      "ar": "الحزام",
+      "example": "Der Gürtel ist schwarz."
+    },
+    {
+      "id": "a2_muetze",
+      "article": "die",
+      "de": "Mütze",
+      "ar": "الطاقية",
+      "example": "Die Mütze ist warm."
+    },
+    {
+      "id": "a2_groesse",
+      "article": "die",
+      "de": "Größe",
+      "ar": "المقاس",
+      "example": "Welche Größe haben Sie?"
+    },
+    {
+      "id": "a2_passen",
+      "de": "passen",
+      "ar": "يناسب",
+      "example": "Die Hose passt nicht."
+    },
+    {
+      "id": "a2_anprobieren",
+      "de": "anprobieren",
+      "ar": "يجرّب (لبس)",
+      "example": "Kann ich das anprobieren?"
+    },
+    {
+      "id": "a2_umkleidekabine",
+      "article": "die",
+      "de": "Umkleidekabine",
+      "ar": "غرفة القياس",
+      "example": "Die Umkleidekabine ist dort."
+    },
+    {
+      "id": "a2_rabatt",
+      "article": "der",
+      "de": "Rabatt",
+      "ar": "الخصم",
+      "example": "Es gibt einen Rabatt."
+    },
+    {
+      "id": "a2_angebot",
+      "article": "das",
+      "de": "Angebot",
+      "ar": "العرض",
+      "example": "Das Angebot ist sehr gut."
+    },
+    {
+      "id": "a2_ausverkauf",
+      "article": "der",
+      "de": "Ausverkauf",
+      "ar": "التخفيضات",
+      "example": "Der Ausverkauf beginnt morgen."
+    },
+    {
+      "id": "a2_zu_klein",
+      "de": "zu klein",
+      "ar": "صغير أوي",
+      "example": "Der Pullover ist zu klein."
+    },
+    {
+      "id": "a2_zu_gross",
+      "de": "zu groß",
+      "ar": "كبير أوي",
+      "example": "Die Schuhe sind zu groß."
+    },
+    {
+      "id": "a2_eng",
+      "de": "eng",
+      "ar": "ضيّق",
+      "example": "Die Hose ist eng."
+    },
+    {
+      "id": "a2_modisch",
+      "de": "modisch",
+      "ar": "موضة / شيك",
+      "example": "Der Stil ist sehr modisch."
+    },
+    {
+      "id": "a2_stil",
+      "article": "der",
+      "de": "Stil",
+      "ar": "الستايل",
+      "example": "Ihr Stil gefällt mir."
+    },
+    {
+      "id": "a2_farbe",
+      "article": "die",
+      "de": "Farbe",
+      "ar": "اللون",
+      "example": "Welche Farbe magst du?"
+    },
+    {
+      "id": "a2_gestreift",
+      "de": "gestreift",
+      "ar": "مخطط",
+      "example": "Das Hemd ist gestreift."
+    },
+    {
+      "id": "a2_kariert",
+      "de": "kariert",
+      "ar": "كاروهات",
+      "example": "Die Bluse ist kariert."
+    },
+    {
+      "id": "a2_einfarbig",
+      "de": "einfarbig",
+      "ar": "لون واحد / سادة",
+      "example": "Der Pullover ist einfarbig."
+    },
+    {
+      "id": "a2_quittung",
+      "article": "die",
+      "de": "Quittung",
+      "ar": "الإيصال",
+      "example": "Bitte geben Sie mir die Quittung."
+    },
+    {
+      "id": "a2_umtauschen",
+      "de": "umtauschen",
+      "ar": "يستبدل",
+      "example": "Ich möchte die Hose umtauschen."
+    },
+    {
+      "id": "a2_zurueckgeben",
+      "de": "zurückgeben",
+      "ar": "يرجّع",
+      "example": "Kann ich das Kleid zurückgeben?"
+    },
+    {
+      "id": "a2_garantie",
+      "article": "die",
+      "de": "Garantie",
+      "ar": "الضمان",
+      "example": "Das Gerät hat zwei Jahre Garantie."
+    },
+    {
+      "id": "a2_geldbeutel",
+      "article": "der",
+      "de": "Geldbeutel",
+      "ar": "المحفظة",
+      "example": "Mein Geldbeutel ist leer."
+    },
+    {
+      "id": "a2_auswahl",
+      "article": "die",
+      "de": "Auswahl",
+      "ar": "الاختيار / التشكيلة",
+      "example": "Die Auswahl ist sehr groß."
+    },
+    {
+      "id": "a2_anbieten",
+      "de": "anbieten",
+      "ar": "يقدّم / يعرض",
+      "example": "Der Verkäufer bietet Hilfe an."
+    },
+    {
+      "id": "a2_einkaufswagen",
+      "article": "der",
+      "de": "Einkaufswagen",
+      "ar": "عربية السوبرماركت",
+      "example": "Der Einkaufswagen ist voll."
+    },
+    {
+      "id": "a2_schaufenster",
+      "article": "das",
+      "de": "Schaufenster",
+      "ar": "الفاترينة",
+      "example": "Das Schaufenster ist schön dekoriert."
+    },
+    {
+      "id": "a2_verkaeuferin",
+      "article": "die",
+      "de": "Verkäuferin",
+      "ar": "البايعة",
+      "example": "Die Verkäuferin hilft mir."
+    },
+    {
+      "id": "a2_laden",
+      "article": "der",
+      "de": "Laden",
+      "ar": "المحل",
+      "example": "Der Laden ist klein."
+    },
+    {
+      "id": "a2_geschaeft",
+      "article": "das",
+      "de": "Geschäft",
+      "ar": "المحل / النشاط التجاري",
+      "example": "Das Geschäft ist geöffnet."
+    },
+    {
+      "id": "a2_geoeffnet",
+      "de": "geöffnet",
+      "ar": "مفتوح",
+      "example": "Das Geschäft ist bis acht geöffnet."
+    },
+    {
+      "id": "a2_sandale",
+      "article": "die",
+      "de": "Sandale",
+      "ar": "الصندل",
+      "example": "Im Sommer trage ich Sandalen."
+    },
+    {
+      "id": "a2_anzug",
+      "article": "der",
+      "de": "Anzug",
+      "ar": "البدلة",
+      "example": "Der Anzug ist schwarz."
+    },
+    {
+      "id": "a2_tshirt",
+      "article": "das",
+      "de": "T-Shirt",
+      "ar": "التيشيرت",
+      "example": "Das T-Shirt ist blau."
+    },
+    {
+      "id": "a2_handtasche",
+      "article": "die",
+      "de": "Handtasche",
+      "ar": "شنطة اليد",
+      "example": "Die Handtasche ist teuer."
+    },
+    {
+      "id": "a2_brille",
+      "article": "die",
+      "de": "Brille",
+      "ar": "النضارة",
+      "example": "Die Brille ist kaputt."
+    },
+    {
+      "id": "a2_ring",
+      "article": "der",
+      "de": "Ring",
+      "ar": "الخاتم",
+      "example": "Der Ring ist aus Gold."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Adjektivendungen nach dem bestimmten Artikel (der، die، das)",
+      "explain_ar": "لما الصفة تيجي بعد der أو die أو das، بتاخد -e في الغالب، ولو الحالة Akkusativ للمذكر بتاخد -en. وفي الجمع بتاخد -en.",
+      "table": [
+        [
+          "",
+          "مذكر",
+          "مؤنث",
+          "محايد",
+          "جمع"
+        ],
+        [
+          "Nominativ",
+          "der große Mann",
+          "die große Frau",
+          "das große Haus",
+          "die großen Schuhe"
+        ],
+        [
+          "Akkusativ",
+          "den großen Mann",
+          "die große Frau",
+          "das große Haus",
+          "die großen Schuhe"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Die schwarze Jacke ist warm.",
+          "ar": "الجاكيت السودا دي دافية."
+        },
+        {
+          "de": "Ich kaufe den neuen Mantel.",
+          "ar": "أنا بشتري المعطف الجديد."
+        }
+      ],
+      "tip_ar": "بعد der وdie وdas الصفة بتاخد -e أو -en، والقاعدة الأساسية: المذكر في Akkusativ بياخد -en."
+    },
+    {
+      "title": "Adjektivendungen nach ein / kein",
+      "explain_ar": "بعد ein وkein الصفة بتاخد نهايات مختلفة: المذكر -er، والمحايد -es، والمؤنث -e، وفي Akkusativ المذكر بياخد -en.",
+      "table": [
+        [
+          "",
+          "مذكر",
+          "مؤنث",
+          "محايد"
+        ],
+        [
+          "Nominativ",
+          "ein großer Mann",
+          "eine große Frau",
+          "ein großes Haus"
+        ],
+        [
+          "Akkusativ",
+          "einen großen Mann",
+          "eine große Frau",
+          "ein großes Haus"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich habe ein neues Kleid gekauft.",
+          "ar": "أنا اشتريت فستان جديد."
+        },
+        {
+          "de": "Das ist kein teurer Mantel.",
+          "ar": "ده مش معطف غالي."
+        }
+      ],
+      "tip_ar": "بعد ein الصفة بتقول لك الجنس: المذكر -er، المحايد -es، المؤنث -e."
+    }
+  ],
+  "reading": {
+    "title": "Einkaufen im Kaufhaus",
+    "text": "Am Samstag gehe ich ins Kaufhaus. Ich suche eine Jacke und eine Hose. Die Jacke im Schaufenster gefällt mir, aber sie ist zu teuer. Die Hose ist zu lang. Die Verkäuferin bietet mir eine kleinere Größe an. Ich probiere sie an und kaufe sie mit Rabatt.",
+    "questions": [
+      {
+        "q": "Was sucht die Person?",
+        "options": [
+          "eine Jacke und eine Hose",
+          "einen Pullover und einen Rock",
+          "ein Kleid und einen Mantel"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum kauft die Person die Jacke nicht?",
+        "options": [
+          "Sie ist zu klein.",
+          "Sie ist zu alt.",
+          "Sie ist zu teuer."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was ist mit der Hose?",
+        "options": [
+          "Sie ist zu lang.",
+          "Sie ist zu kurz.",
+          "Sie ist schmutzig."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich suche den ___ Mantel.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die ___ Jacke ist warm.",
+      "options": [
+        "schwarzer",
+        "schwarzes",
+        "schwarze"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich habe ein ___ Kleid gekauft.",
+      "options": [
+        "neuen",
+        "neues",
+        "neue"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Hose ist ___.",
+      "options": [
+        "zu enge",
+        "zu engen",
+        "zu eng"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Kann ich das ___?",
+      "options": [
+        "anprobiere",
+        "anprobieren",
+        "anprobierst"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich möchte die Hose ___.",
+      "options": [
+        "umtauschen",
+        "umtauscht",
+        "umtausche"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Pullover passt ___ gut.",
+      "options": [
+        "ich",
+        "mich",
+        "mir"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Laden ist ___.",
+      "options": [
+        "geöffnen",
+        "geöffnet",
+        "öffnet"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Schuhe sind ___ groß.",
+      "options": [
+        "zum",
+        "zu",
+        "zur"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich bezahle mit ___.",
+      "options": [
+        "Karten",
+        "kartes",
+        "Karte"
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "id": "a1_wohnung",
+  "level": "A1",
+  "title": "Wohnung und Haus",
+  "source": "original",
+  "lessons": [
+    "Mein Zuhause",
+    "Wo ist es?",
+    "Meine Möbel"
+  ],
+  "words": [
+    {
+      "id": "a1_haus",
+      "article": "das",
+      "de": "Haus",
+      "ar": "البيت",
+      "example": "Das Haus ist groß."
+    },
+    {
+      "id": "a1_wohnung_n",
+      "article": "die",
+      "de": "Wohnung",
+      "ar": "الشقة",
+      "example": "Die Wohnung ist klein, aber schön."
+    },
+    {
+      "id": "a1_zimmer",
+      "article": "das",
+      "de": "Zimmer",
+      "ar": "الغرفة",
+      "example": "Mein Zimmer ist hell."
+    },
+    {
+      "id": "a1_kueche",
+      "article": "die",
+      "de": "Küche",
+      "ar": "المطبخ",
+      "example": "In der Küche koche ich."
+    },
+    {
+      "id": "a1_bett",
+      "article": "das",
+      "de": "Bett",
+      "ar": "السرير",
+      "example": "Das Bett ist weich."
+    },
+    {
+      "id": "a1_tisch",
+      "article": "der",
+      "de": "Tisch",
+      "ar": "الطاولة",
+      "example": "Der Tisch ist braun."
+    },
+    {
+      "id": "a1_hier",
+      "de": "hier",
+      "ar": "هنا",
+      "example": "Ich wohne hier."
+    },
+    {
+      "id": "a1_gross",
+      "de": "groß",
+      "ar": "كبير",
+      "example": "Die Stadt ist groß."
+    },
+    {
+      "id": "a1_klein",
+      "de": "klein",
+      "ar": "صغير",
+      "example": "Mein Bruder ist klein."
+    },
+    {
+      "id": "a1_balkon",
+      "article": "der",
+      "de": "Balkon",
+      "ar": "البلكونة",
+      "example": "Der Balkon ist klein."
+    },
+    {
+      "id": "a1_badezimmer",
+      "article": "das",
+      "de": "Badezimmer",
+      "ar": "الحمام",
+      "example": "Das Badezimmer ist sauber."
+    },
+    {
+      "id": "a1_fenster",
+      "article": "das",
+      "de": "Fenster",
+      "ar": "الشباك",
+      "example": "Das Fenster ist offen."
+    },
+    {
+      "id": "a1_tur",
+      "article": "die",
+      "de": "Tür",
+      "ar": "الباب",
+      "example": "Die Tür ist zu."
+    },
+    {
+      "id": "a1_sofa",
+      "article": "das",
+      "de": "Sofa",
+      "ar": "الكنبة",
+      "example": "Das Sofa ist bequem."
+    },
+    {
+      "id": "a1_stuhl",
+      "article": "der",
+      "de": "Stuhl",
+      "ar": "الكرسي",
+      "example": "Der Stuhl ist neu."
+    },
+    {
+      "id": "a1_lampe",
+      "article": "die",
+      "de": "Lampe",
+      "ar": "اللمبة",
+      "example": "Die Lampe ist hell."
+    },
+    {
+      "id": "a1_schrank",
+      "article": "der",
+      "de": "Schrank",
+      "ar": "الدولاب",
+      "example": "Der Schrank ist groß."
+    },
+    {
+      "id": "a1_kuhlschrank",
+      "article": "der",
+      "de": "Kühlschrank",
+      "ar": "التلاجة",
+      "example": "Der Kühlschrank ist voll."
+    },
+    {
+      "id": "a1_garten",
+      "article": "der",
+      "de": "Garten",
+      "ar": "الجنينة",
+      "example": "Der Garten ist schön."
+    },
+    {
+      "id": "a1_miete",
+      "article": "die",
+      "de": "Miete",
+      "ar": "الإيجار",
+      "example": "Die Miete ist hoch."
+    },
+    {
+      "id": "a1_wand",
+      "article": "die",
+      "de": "Wand",
+      "ar": "الحيطة",
+      "example": "Die Wand ist weiß."
+    },
+    {
+      "id": "a1_boden",
+      "article": "der",
+      "de": "Boden",
+      "ar": "الأرض",
+      "example": "Der Boden ist sauber."
+    },
+    {
+      "id": "a1_neu",
+      "de": "neu",
+      "ar": "جديد",
+      "example": "Das Haus ist neu."
+    },
+    {
+      "id": "a1_hell",
+      "de": "hell",
+      "ar": "منور / فاتح",
+      "example": "Das Zimmer ist hell."
+    },
+    {
+      "id": "a1_dunkel",
+      "de": "dunkel",
+      "ar": "ضلمة / غامق",
+      "example": "Der Keller ist dunkel."
+    },
+    {
+      "id": "a1_schon",
+      "de": "schön",
+      "ar": "جميل",
+      "example": "Die Wohnung ist schön."
+    },
+    {
+      "id": "a1_bequem",
+      "de": "bequem",
+      "ar": "مريح",
+      "example": "Das Sofa ist bequem."
+    },
+    {
+      "id": "a1_offen",
+      "de": "offen",
+      "ar": "مفتوح",
+      "example": "Das Fenster ist offen."
+    },
+    {
+      "id": "a1_zu",
+      "de": "zu",
+      "ar": "مقفول",
+      "example": "Die Tür ist zu."
+    },
+    {
+      "id": "a1_in",
+      "de": "in",
+      "ar": "في / جوه",
+      "example": "Das Buch ist in der Tasche."
+    },
+    {
+      "id": "a1_auf",
+      "de": "auf",
+      "ar": "على",
+      "example": "Das Glas steht auf dem Tisch."
+    },
+    {
+      "id": "a1_unter",
+      "de": "unter",
+      "ar": "تحت",
+      "example": "Die Katze ist unter dem Bett."
+    },
+    {
+      "id": "a1_neben",
+      "de": "neben",
+      "ar": "جنب",
+      "example": "Das Bad ist neben der Küche."
+    },
+    {
+      "id": "a1_wo",
+      "de": "wo",
+      "ar": "فين",
+      "example": "Wo wohnst du?"
+    },
+    {
+      "id": "a1_sauber",
+      "de": "sauber",
+      "ar": "نضيف",
+      "example": "Die Küche ist sauber."
+    },
+    {
+      "id": "a1_toilette",
+      "article": "die",
+      "de": "Toilette",
+      "ar": "الحمام / الحمّام",
+      "example": "Die Toilette ist dort."
+    },
+    {
+      "id": "a1_flur",
+      "article": "der",
+      "de": "Flur",
+      "ar": "الممر",
+      "example": "Der Flur ist lang."
+    },
+    {
+      "id": "a1_treppe",
+      "article": "die",
+      "de": "Treppe",
+      "ar": "السلم",
+      "example": "Die Treppe ist alt."
+    },
+    {
+      "id": "a1_aufzug",
+      "article": "der",
+      "de": "Aufzug",
+      "ar": "الأسانسير",
+      "example": "Der Aufzug funktioniert."
+    },
+    {
+      "id": "a1_dach",
+      "article": "das",
+      "de": "Dach",
+      "ar": "السطح",
+      "example": "Das Dach ist rot."
+    },
+    {
+      "id": "a1_stockwerk",
+      "article": "das",
+      "de": "Stockwerk",
+      "ar": "الدور",
+      "example": "Wir wohnen im dritten Stockwerk."
+    },
+    {
+      "id": "a1_erdgeschoss",
+      "article": "das",
+      "de": "Erdgeschoss",
+      "ar": "الدور الأرضي",
+      "example": "Das Büro ist im Erdgeschoss."
+    },
+    {
+      "id": "a1_dorf",
+      "article": "das",
+      "de": "Dorf",
+      "ar": "القرية",
+      "example": "Das Dorf ist klein."
+    },
+    {
+      "id": "a1_lang",
+      "de": "lang",
+      "ar": "طويل",
+      "example": "Die Straße ist lang."
+    },
+    {
+      "id": "a1_kurz",
+      "de": "kurz",
+      "ar": "قصير",
+      "example": "Der Weg ist kurz."
+    },
+    {
+      "id": "a1_modern",
+      "de": "modern",
+      "ar": "حديث",
+      "example": "Die Küche ist modern."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "in + Ort",
+      "note_ar": "لما تتكلم عن مكان جوه حاجة بتستخدم in. ولو الكلمة مذكر أو محايد، in + dem بتتكتب im.",
+      "examples": [
+        "in der Küche",
+        "im Zimmer",
+        "im Haus"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Meine Wohnung",
+    "text": "Ich wohne in Kairo. Meine Wohnung ist klein, aber schön. Mein Zimmer ist hell. Die Küche ist nicht groß, aber gut. Mein Tisch ist braun.",
+    "questions": [
+      {
+        "q": "Wo wohnt die Person?",
+        "options": [
+          "in Berlin",
+          "in Kairo",
+          "in Wien"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie ist die Wohnung?",
+        "options": [
+          "groß und teuer",
+          "dunkel",
+          "klein, aber schön"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das ___ ist groß.",
+      "options": [
+        "Haus",
+        "Hause",
+        "Häuser"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich koche ___ Küche.",
+      "options": [
+        "im",
+        "in der",
+        "in"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Gegenteil von «groß» ist:",
+      "options": [
+        "schön",
+        "hier",
+        "klein"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Sofa ist ___.",
+      "options": [
+        "bequem",
+        "gesund",
+        "rot"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Glas steht ___ dem Tisch.",
+      "options": [
+        "unter",
+        "auf",
+        "in"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Küche ist ___ dem Badezimmer.",
+      "options": [
+        "neu",
+        "nett",
+        "neben"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Fenster ist ___.",
+      "options": [
+        "offen",
+        "offene",
+        "offener"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Gegenteil von «hell» ist ___.",
+      "options": [
+        "groß",
+        "dunkel",
+        "neu"
+      ],
+      "answer": 1
+    }
+  ]
+}

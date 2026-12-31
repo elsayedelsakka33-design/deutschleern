@@ -1,0 +1,548 @@
+{
+  "id": "a2_behoerden_dokumente",
+  "level": "A2",
+  "title": "Behörden und Dokumente",
+  "source": "original",
+  "lessons": [
+    "Ämter und Termine",
+    "Dokumente und Nachweise",
+    "Relativsätze und Genitiv"
+  ],
+  "words": [
+    {
+      "id": "a2_amt",
+      "article": "das",
+      "de": "Amt",
+      "ar": "المكتب الحكومي",
+      "example": "Das Amt ist heute geschlossen."
+    },
+    {
+      "id": "a2_behoerde",
+      "article": "die",
+      "de": "Behörde",
+      "ar": "الجهة الحكومية",
+      "example": "Die Behörde ist im ersten Stock."
+    },
+    {
+      "id": "a2_antrag",
+      "article": "der",
+      "de": "Antrag",
+      "ar": "الطلب الرسمي",
+      "example": "Ich stelle einen Antrag."
+    },
+    {
+      "id": "a2_beantragen",
+      "de": "beantragen",
+      "ar": "يقدّم طلب",
+      "example": "Ich beantrage einen neuen Ausweis."
+    },
+    {
+      "id": "a2_genehmigung",
+      "article": "die",
+      "de": "Genehmigung",
+      "ar": "الموافقة الرسمية",
+      "example": "Die Genehmigung kommt in zwei Wochen."
+    },
+    {
+      "id": "a2_ausweis",
+      "article": "der",
+      "de": "Ausweis",
+      "ar": "البطاقة الشخصية",
+      "example": "Mein Ausweis liegt im Schrank."
+    },
+    {
+      "id": "a2_personalausweis",
+      "article": "der",
+      "de": "Personalausweis",
+      "ar": "بطاقة الهوية",
+      "example": "Hier ist mein Personalausweis."
+    },
+    {
+      "id": "a2_geburtsurkunde",
+      "article": "die",
+      "de": "Geburtsurkunde",
+      "ar": "شهادة الميلاد",
+      "example": "Ich brauche eine Kopie der Geburtsurkunde."
+    },
+    {
+      "id": "a2_heiratsurkunde",
+      "article": "die",
+      "de": "Heiratsurkunde",
+      "ar": "عقد الجواز",
+      "example": "Die Heiratsurkunde ist im Ordner."
+    },
+    {
+      "id": "a2_bescheinigung",
+      "article": "die",
+      "de": "Bescheinigung",
+      "ar": "الشهادة الرسمية",
+      "example": "Ich brauche eine Bescheinigung vom Arzt."
+    },
+    {
+      "id": "a2_bescheinigen",
+      "de": "bescheinigen",
+      "ar": "يشهد رسميًا",
+      "example": "Der Arzt bescheinigt meine Krankheit."
+    },
+    {
+      "id": "a2_unterlage",
+      "article": "die",
+      "de": "Unterlage",
+      "ar": "المستند",
+      "example": "Bitte bringen Sie alle Unterlagen mit."
+    },
+    {
+      "id": "a2_formular",
+      "article": "das",
+      "de": "Formular",
+      "ar": "الاستمارة",
+      "example": "Das Formular muss ausgefüllt werden."
+    },
+    {
+      "id": "a2_ausfuellen",
+      "de": "ausfüllen",
+      "ar": "يملأ",
+      "example": "Füllen Sie bitte das Formular aus."
+    },
+    {
+      "id": "a2_unterschrift",
+      "article": "die",
+      "de": "Unterschrift",
+      "ar": "الإمضاء",
+      "example": "Die Unterschrift fehlt noch."
+    },
+    {
+      "id": "a2_vereinbaren",
+      "de": "vereinbaren",
+      "ar": "يحجز (موعد)",
+      "example": "Ich vereinbare einen Termin per Telefon."
+    },
+    {
+      "id": "a2_wartenummer",
+      "article": "die",
+      "de": "Wartenummer",
+      "ar": "رقم الانتظار",
+      "example": "Ich ziehe eine Wartenummer."
+    },
+    {
+      "id": "a2_gebuehr",
+      "article": "die",
+      "de": "Gebühr",
+      "ar": "الرسوم",
+      "example": "Die Gebühr beträgt zehn Euro."
+    },
+    {
+      "id": "a2_frist",
+      "article": "die",
+      "de": "Frist",
+      "ar": "المهلة",
+      "example": "Die Frist endet am Freitag."
+    },
+    {
+      "id": "a2_anmeldung",
+      "article": "die",
+      "de": "Anmeldung",
+      "ar": "تسجيل السكن",
+      "example": "Die Anmeldung dauert nicht lange."
+    },
+    {
+      "id": "a2_anmelden",
+      "de": "anmelden",
+      "ar": "يسجّل",
+      "example": "Ich melde mich in der neuen Stadt an."
+    },
+    {
+      "id": "a2_abmelden",
+      "de": "abmelden",
+      "ar": "يلغي التسجيل",
+      "example": "Man muss sich beim Umzug abmelden."
+    },
+    {
+      "id": "a2_wohnsitz",
+      "article": "der",
+      "de": "Wohnsitz",
+      "ar": "محل الإقامة",
+      "example": "Mein Wohnsitz ist in Berlin."
+    },
+    {
+      "id": "a2_steuer",
+      "article": "die",
+      "de": "Steuer",
+      "ar": "الضريبة",
+      "example": "Die Steuer zahle ich jeden Monat."
+    },
+    {
+      "id": "a2_steuerbescheid",
+      "article": "der",
+      "de": "Steuerbescheid",
+      "ar": "إشعار الضرائب",
+      "example": "Der Steuerbescheid kam mit der Post."
+    },
+    {
+      "id": "a2_kopie",
+      "article": "die",
+      "de": "Kopie",
+      "ar": "النسخة",
+      "example": "Bitte geben Sie mir eine Kopie."
+    },
+    {
+      "id": "a2_kopieren",
+      "de": "kopieren",
+      "ar": "ينسخ",
+      "example": "Ich kopiere das Dokument im Büro."
+    },
+    {
+      "id": "a2_gueltigkeit",
+      "article": "die",
+      "de": "Gültigkeit",
+      "ar": "الصلاحية",
+      "example": "Die Gültigkeit des Visums ist kurz."
+    },
+    {
+      "id": "a2_gueltig",
+      "de": "gültig",
+      "ar": "ساري (صالح)",
+      "example": "Der Pass ist noch gültig."
+    },
+    {
+      "id": "a2_ungueltig",
+      "de": "ungültig",
+      "ar": "غير صالح",
+      "example": "Der alte Ausweis ist ungültig."
+    },
+    {
+      "id": "a2_abgelaufen",
+      "de": "abgelaufen",
+      "ar": "منتهي الصلاحية",
+      "example": "Mein Visum ist abgelaufen."
+    },
+    {
+      "id": "a2_nachweis",
+      "article": "der",
+      "de": "Nachweis",
+      "ar": "الإثبات",
+      "example": "Bringen Sie einen Nachweis über Ihr Einkommen."
+    },
+    {
+      "id": "a2_nachweisen",
+      "de": "nachweisen",
+      "ar": "يثبت",
+      "example": "Ich muss meine Adresse nachweisen."
+    },
+    {
+      "id": "a2_bearbeitung",
+      "article": "die",
+      "de": "Bearbeitung",
+      "ar": "المعالجة (الإجراء)",
+      "example": "Die Bearbeitung dauert zwei Wochen."
+    },
+    {
+      "id": "a2_bestaetigung",
+      "article": "die",
+      "de": "Bestätigung",
+      "ar": "التأكيد",
+      "example": "Ich bekomme eine Bestätigung per E-Mail."
+    },
+    {
+      "id": "a2_vollmacht",
+      "article": "die",
+      "de": "Vollmacht",
+      "ar": "التوكيل",
+      "example": "Ich brauche eine Vollmacht für meinen Bruder."
+    },
+    {
+      "id": "a2_beamte",
+      "article": "der",
+      "de": "Beamte",
+      "ar": "الموظف الحكومي",
+      "example": "Der Beamte ist sehr freundlich."
+    },
+    {
+      "id": "a2_stempel",
+      "article": "der",
+      "de": "Stempel",
+      "ar": "الختم",
+      "example": "Auf dem Dokument ist ein Stempel."
+    },
+    {
+      "id": "a2_oeffnungszeiten",
+      "article": "die",
+      "de": "Öffnungszeiten",
+      "ar": "مواعيد العمل",
+      "example": "Die Öffnungszeiten stehen an der Tür."
+    },
+    {
+      "id": "a2_zettel",
+      "article": "der",
+      "de": "Zettel",
+      "ar": "الورقة الصغيرة",
+      "example": "Ich schreibe die Nummer auf einen Zettel."
+    },
+    {
+      "id": "a2_unterkunft",
+      "article": "die",
+      "de": "Unterkunft",
+      "ar": "السكن المؤقت",
+      "example": "Die Unterkunft ist für drei Monate."
+    },
+    {
+      "id": "a2_visum",
+      "article": "das",
+      "de": "Visum",
+      "ar": "التأشيرة",
+      "example": "Das Visum gilt für sechs Monate."
+    },
+    {
+      "id": "a2_aufenthaltserlaubnis",
+      "article": "die",
+      "de": "Aufenthaltserlaubnis",
+      "ar": "تصريح الإقامة",
+      "example": "Die Aufenthaltserlaubnis muss ich verlängern."
+    },
+    {
+      "id": "a2_mietbescheinigung",
+      "article": "die",
+      "de": "Mietbescheinigung",
+      "ar": "شهادة السكن (من المالك)",
+      "example": "Die Mietbescheinigung brauche ich für die Anmeldung."
+    },
+    {
+      "id": "a2_versicherungskarte",
+      "article": "die",
+      "de": "Versicherungskarte",
+      "ar": "كارت التأمين",
+      "example": "Ich zeige die Versicherungskarte am Schalter."
+    },
+    {
+      "id": "a2_anschrift",
+      "article": "die",
+      "de": "Anschrift",
+      "ar": "العنوان الرسمي",
+      "example": "Bitte geben Sie Ihre Anschrift an."
+    },
+    {
+      "id": "a2_auskunft",
+      "article": "die",
+      "de": "Auskunft",
+      "ar": "المعلومات الرسمية",
+      "example": "Am Schalter bekomme ich eine Auskunft."
+    },
+    {
+      "id": "a2_gebuehrenmarke",
+      "article": "die",
+      "de": "Gebührenmarke",
+      "ar": "طابع الرسوم",
+      "example": "Die Gebührenmarke kostet fünf Euro."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Relativsätze (der، die، das، den)",
+      "explain_ar": "الجملة الموصولة بتوصف اسم قبلها، وبتبدأ بـ der/die/das وبعدها الفعل في آخر الجملة. الـ Artikel بيتحدد من الاسم اللي قبلها (الجنس والجمع)، ودور الاسم جوه الجملة الموصولة بيحدد الحالة: Nominativ لو هو الفاعل، Akkusativ لو هو المفعول.",
+      "table": [
+        [
+          "الحالة",
+          "maskulin",
+          "feminin",
+          "neutrum",
+          "Plural"
+        ],
+        [
+          "Nominativ (فاعل)",
+          "der",
+          "die",
+          "das",
+          "die"
+        ],
+        [
+          "Akkusativ (مفعول)",
+          "den",
+          "die",
+          "das",
+          "die"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Das ist der Beamte, der mir geholfen hat.",
+          "ar": "ده الموظف اللي ساعدني."
+        },
+        {
+          "de": "Das ist der Antrag, den ich schreiben muss.",
+          "ar": "ده الطلب اللي لازم أكتبه."
+        },
+        {
+          "de": "Die Behörde, die im ersten Stock ist, ist geschlossen.",
+          "ar": "الجهة اللي في الدور الأول مقفولة."
+        }
+      ],
+      "tip_ar": "الفعل بيتحط في آخر الجملة الموصولة، والـ Artikel بيتبع الاسم اللي قبلها مش الاسم اللي بعدها."
+    },
+    {
+      "title": "Genitiv (des، der) وحروف الجر wegen، trotz، während",
+      "explain_ar": "الـ Genitiv بيوضح الملكية أو الانتماء (شهادة الميلاد بتاعة الطفل). مع المذكر والمحايد بنقول des واسم فيه -s أو -es، ومع المؤنث والجمع بنقول der. وwegen وtrotz وwährend بتاخد Genitiv.",
+      "table": [
+        [
+          "الجنس",
+          "Artikel",
+          "مثال"
+        ],
+        [
+          "maskulin / neutrum",
+          "des + ...s",
+          "der Termin des Arztes"
+        ],
+        [
+          "feminin",
+          "der",
+          "die Adresse der Behörde"
+        ],
+        [
+          "Plural",
+          "der",
+          "die Ausweise der Kinder"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Wegen des Termins komme ich später.",
+          "ar": "عشان الموعد هاجي متأخر."
+        },
+        {
+          "de": "Trotz der Hitze gehen wir zum Amt.",
+          "ar": "رغم الحر هنروح للمكتب."
+        },
+        {
+          "de": "Das ist die Adresse der Behörde.",
+          "ar": "دي عنوان الجهة الحكومية."
+        }
+      ],
+      "tip_ar": "wegen وtrotz وwährend بتطلب Genitiv، وفي المذكر والمحايد الاسم بياخد -s أو -es."
+    }
+  ],
+  "reading": {
+    "title": "Anmeldung beim Amt",
+    "text": "Gestern war ich bei der Meldebehörde. Wegen meines neuen Wohnsitzes musste ich mich anmelden. Ich hatte meinen Personalausweis und die Mietbescheinigung dabei, die mir mein Vermieter gegeben hat. Der Beamte, der am Schalter saß, war sehr freundlich. Die Gebühr war zehn Euro, und die neue Bescheinigung bekomme ich in zwei Wochen per Post.",
+    "questions": [
+      {
+        "q": "Wohin ist die Person gegangen?",
+        "options": [
+          "zur Krankenkasse",
+          "zur Meldebehörde",
+          "zur Bank"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was hatte die Person dabei?",
+        "options": [
+          "den Personalausweis und eine Mietbescheinigung",
+          "einen Reisepass",
+          "nur Geld"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wann bekommt die Person die Bescheinigung?",
+        "options": [
+          "heute",
+          "in einem Monat",
+          "in zwei Wochen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das ist der Beamte, ___ mir geholfen hat.",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ist der Antrag, ___ ich schreiben muss.",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Behörde, ___ im ersten Stock ist, ist geschlossen.",
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wegen ___ Termins komme ich später.",
+      "options": [
+        "des",
+        "dem",
+        "der"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Trotz ___ Hitze gehen wir zum Amt.",
+      "options": [
+        "des",
+        "der",
+        "den"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Ausweis, ___ abgelaufen ist, ist ungültig.",
+      "options": [
+        "die",
+        "das",
+        "der"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ist die Adresse ___ Behörde.",
+      "options": [
+        "der",
+        "des",
+        "dem"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Unterlagen, ___ ich brauche, liegen im Ordner.",
+      "options": [
+        "denen",
+        "die",
+        "den"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich brauche den Pass, ___ im Schrank liegt.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das Formular, ___ Sie unterschreiben müssen, liegt auf dem Tisch.",
+      "options": [
+        "dem",
+        "das",
+        "den"
+      ],
+      "answer": 1
+    }
+  ]
+}

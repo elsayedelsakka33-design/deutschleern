@@ -1,0 +1,554 @@
+{
+  "id": "a2_familie_beziehungen",
+  "level": "A2",
+  "title": "Familie und Beziehungen",
+  "source": "original",
+  "lessons": [
+    "Familie heute",
+    "Freunde und Nachbarn",
+    "Gefühle und Streit"
+  ],
+  "words": [
+    {
+      "id": "a2_beziehung",
+      "article": "die",
+      "de": "Beziehung",
+      "ar": "العلاقة",
+      "example": "Meine Beziehung zu meiner Schwester ist gut."
+    },
+    {
+      "id": "a2_partner",
+      "article": "der",
+      "de": "Partner",
+      "ar": "الشريك / الزوج",
+      "example": "Mein Partner kommt aus Berlin."
+    },
+    {
+      "id": "a2_partnerin",
+      "article": "die",
+      "de": "Partnerin",
+      "ar": "الشريكة / الزوجة",
+      "example": "Meine Partnerin arbeitet im Krankenhaus."
+    },
+    {
+      "id": "a2_heiraten",
+      "de": "heiraten",
+      "ar": "يتجوز",
+      "example": "Wir heiraten nächstes Jahr."
+    },
+    {
+      "id": "a2_hochzeit",
+      "article": "die",
+      "de": "Hochzeit",
+      "ar": "الفرح",
+      "example": "Die Hochzeit war sehr schön."
+    },
+    {
+      "id": "a2_sich_verloben",
+      "de": "sich verloben",
+      "ar": "يخطب",
+      "example": "Sie verloben sich im Sommer."
+    },
+    {
+      "id": "a2_sich_trennen",
+      "de": "sich trennen von",
+      "ar": "ينفصل عن",
+      "example": "Er hat sich von seiner Frau getrennt."
+    },
+    {
+      "id": "a2_sich_streiten",
+      "de": "sich streiten",
+      "ar": "يتخانق",
+      "example": "Die Geschwister streiten sich oft."
+    },
+    {
+      "id": "a2_sich_vertragen",
+      "de": "sich vertragen",
+      "ar": "يتصالح",
+      "example": "Nach dem Streit vertragen sie sich wieder."
+    },
+    {
+      "id": "a2_vermissen",
+      "de": "vermissen",
+      "ar": "يفتقد",
+      "example": "Ich vermisse meine Familie."
+    },
+    {
+      "id": "a2_sich_kuemmern",
+      "de": "sich kümmern um",
+      "ar": "يهتم بـ / يعتني بـ",
+      "example": "Meine Mutter kümmert sich um die Kinder."
+    },
+    {
+      "id": "a2_helfen",
+      "de": "helfen",
+      "ar": "يساعد",
+      "example": "Ich helfe meiner Mutter im Haushalt."
+    },
+    {
+      "id": "a2_nachbar",
+      "article": "der",
+      "de": "Nachbar",
+      "ar": "الجار",
+      "example": "Mein Nachbar ist sehr freundlich."
+    },
+    {
+      "id": "a2_nachbarin",
+      "article": "die",
+      "de": "Nachbarin",
+      "ar": "الجارة",
+      "example": "Die Nachbarin hat zwei Hunde."
+    },
+    {
+      "id": "a2_freundeskreis",
+      "article": "der",
+      "de": "Freundeskreis",
+      "ar": "دايرة الأصحاب",
+      "example": "Ich habe einen großen Freundeskreis."
+    },
+    {
+      "id": "a2_vertrauen",
+      "de": "vertrauen",
+      "ar": "يثق في",
+      "example": "Ich vertraue meinem Bruder."
+    },
+    {
+      "id": "a2_ehrlich",
+      "de": "ehrlich",
+      "ar": "صادق",
+      "example": "Mein Freund ist sehr ehrlich."
+    },
+    {
+      "id": "a2_treu",
+      "de": "treu",
+      "ar": "وفي / مخلص",
+      "example": "Sie ist eine treue Freundin."
+    },
+    {
+      "id": "a2_eifersuechtig",
+      "de": "eifersüchtig",
+      "ar": "غيران",
+      "example": "Er ist manchmal eifersüchtig."
+    },
+    {
+      "id": "a2_charakter",
+      "article": "der",
+      "de": "Charakter",
+      "ar": "الشخصية / الطبع",
+      "example": "Sein Charakter ist ruhig."
+    },
+    {
+      "id": "a2_geduldig",
+      "de": "geduldig",
+      "ar": "صبور",
+      "example": "Meine Oma ist sehr geduldig."
+    },
+    {
+      "id": "a2_hilfsbereit",
+      "de": "hilfsbereit",
+      "ar": "متعاون",
+      "example": "Meine Nachbarn sind hilfsbereit."
+    },
+    {
+      "id": "a2_sich_verstehen",
+      "de": "sich verstehen mit",
+      "ar": "يتفاهم مع",
+      "example": "Ich verstehe mich gut mit meiner Schwester."
+    },
+    {
+      "id": "a2_verhaeltnis",
+      "article": "das",
+      "de": "Verhältnis",
+      "ar": "العلاقة (بين شخصين)",
+      "example": "Das Verhältnis zu meinem Vater ist gut."
+    },
+    {
+      "id": "a2_generation",
+      "article": "die",
+      "de": "Generation",
+      "ar": "الجيل",
+      "example": "Die junge Generation nutzt das Handy oft."
+    },
+    {
+      "id": "a2_erwachsen",
+      "de": "erwachsen",
+      "ar": "كبير / بالغ",
+      "example": "Mein Sohn ist schon erwachsen."
+    },
+    {
+      "id": "a2_verwandtschaft",
+      "article": "die",
+      "de": "Verwandtschaft",
+      "ar": "الأقارب",
+      "example": "Die Verwandtschaft kommt am Sonntag."
+    },
+    {
+      "id": "a2_zusammenziehen",
+      "de": "zusammenziehen",
+      "ar": "يسكن مع بعض",
+      "example": "Wir ziehen zusammen."
+    },
+    {
+      "id": "a2_einsam",
+      "de": "einsam",
+      "ar": "وحيد",
+      "example": "Im Alter fühlt man sich manchmal einsam."
+    },
+    {
+      "id": "a2_sich_verlieben",
+      "de": "sich verlieben in",
+      "ar": "يتحب في / يقع في حب",
+      "example": "Ich habe mich in sie verliebt."
+    },
+    {
+      "id": "a2_liebe",
+      "article": "die",
+      "de": "Liebe",
+      "ar": "الحب",
+      "example": "Die Liebe ist wichtig."
+    },
+    {
+      "id": "a2_gratulieren",
+      "de": "gratulieren",
+      "ar": "يهنّئ",
+      "example": "Ich gratuliere dir zum Geburtstag."
+    },
+    {
+      "id": "a2_danken",
+      "de": "danken",
+      "ar": "يشكر",
+      "example": "Ich danke dir für die Hilfe."
+    },
+    {
+      "id": "a2_vorname",
+      "article": "der",
+      "de": "Vorname",
+      "ar": "الاسم الأول",
+      "example": "Mein Vorname ist Ali."
+    },
+    {
+      "id": "a2_nachname",
+      "article": "der",
+      "de": "Nachname",
+      "ar": "اسم العيلة",
+      "example": "Mein Nachname ist Hassan."
+    },
+    {
+      "id": "a2_geburtstag",
+      "article": "der",
+      "de": "Geburtstag",
+      "ar": "عيد الميلاد",
+      "example": "Mein Geburtstag ist im Mai."
+    },
+    {
+      "id": "a2_sichentschuldigenbei",
+      "de": "sich entschuldigen bei",
+      "ar": "يعتذر لـ",
+      "example": "Ich entschuldige mich bei dir."
+    },
+    {
+      "id": "a2_sichbedankenbei",
+      "de": "sich bedanken bei",
+      "ar": "يشكر",
+      "example": "Ich bedanke mich bei meinen Eltern."
+    },
+    {
+      "id": "a2_besuchen",
+      "de": "besuchen",
+      "ar": "يزور",
+      "example": "Ich besuche meine Großeltern."
+    },
+    {
+      "id": "a2_grosseltern",
+      "article": "die",
+      "de": "Großeltern",
+      "ar": "الجدين",
+      "example": "Meine Großeltern wohnen auf dem Land."
+    },
+    {
+      "id": "a2_schwiegervater",
+      "article": "der",
+      "de": "Schwiegervater",
+      "ar": "حمو / أبو الزوج",
+      "example": "Mein Schwiegervater ist sehr nett."
+    },
+    {
+      "id": "a2_freude",
+      "article": "die",
+      "de": "Freude",
+      "ar": "الفرحة",
+      "example": "Die Freude ist groß."
+    },
+    {
+      "id": "a2_sorge",
+      "article": "die",
+      "de": "Sorge",
+      "ar": "القلق",
+      "example": "Ich habe Sorgen um meinen Bruder."
+    },
+    {
+      "id": "a2_sichsorgenum",
+      "de": "sich sorgen um",
+      "ar": "يقلق على",
+      "example": "Meine Mutter sorgt sich um mich."
+    },
+    {
+      "id": "a2_stolz",
+      "de": "stolz",
+      "ar": "فخور",
+      "example": "Mein Vater ist stolz auf mich."
+    },
+    {
+      "id": "a2_glucklich",
+      "de": "glücklich",
+      "ar": "سعيد",
+      "example": "Wir sind sehr glücklich."
+    },
+    {
+      "id": "a2_traurig",
+      "de": "traurig",
+      "ar": "حزين",
+      "example": "Das Kind ist traurig."
+    },
+    {
+      "id": "a2_sichargernuber",
+      "de": "sich ärgern über",
+      "ar": "يزعل من",
+      "example": "Ich ärgere mich über den Lärm."
+    },
+    {
+      "id": "a2_larm",
+      "article": "der",
+      "de": "Lärm",
+      "ar": "الدوشة",
+      "example": "Der Lärm ist laut."
+    },
+    {
+      "id": "a2_respektieren",
+      "de": "respektieren",
+      "ar": "يحترم",
+      "example": "Ich respektiere meine Eltern."
+    },
+    {
+      "id": "a2_verzeihen",
+      "de": "verzeihen",
+      "ar": "يسامح",
+      "example": "Kannst du mir verzeihen?"
+    },
+    {
+      "id": "a2_geheimnis",
+      "article": "das",
+      "de": "Geheimnis",
+      "ar": "السر",
+      "example": "Das ist ein Geheimnis."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verben mit Präpositionen (an، auf، über، um، in)",
+      "explain_ar": "فيه أفعال بتاخد حرف جر معين بعدها، والحرف ده جزء من الفعل. والكلمة اللي بعد الحرف بتتصرف حسب الحرف، وأغلبها بياخد Akkusativ.",
+      "table": [
+        [
+          "الفعل",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "denken an",
+          "an + Akkusativ",
+          "Ich denke an dich."
+        ],
+        [
+          "warten auf",
+          "auf + Akkusativ",
+          "Wir warten auf den Bus."
+        ],
+        [
+          "sprechen über",
+          "über + Akkusativ",
+          "Sie spricht über ihre Familie."
+        ],
+        [
+          "sich kümmern um",
+          "um + Akkusativ",
+          "Er kümmert sich um die Kinder."
+        ],
+        [
+          "sich verlieben in",
+          "in + Akkusativ",
+          "Ich habe mich in ihn verliebt."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich denke oft an meine Familie.",
+          "ar": "أنا بفكر كتير في عيلتي."
+        },
+        {
+          "de": "Sie wartet auf ihren Partner.",
+          "ar": "هي مستنية جوزها / شريكها."
+        }
+      ],
+      "tip_ar": "احفظ الفعل مع حرف الجر بتاعه كأنه تعبير واحد، وده أسهل من إنك تحفظ الحرف لوحده."
+    },
+    {
+      "title": "Dativ مع أفعال الشخص (danken، helfen، gratulieren)",
+      "explain_ar": "الأفعال دي بتاخد الشخص في Dativ، وده معناه إن الضمائر بتتغير: mir، dir، ihm، ihr، uns، euch، ihnen.",
+      "examples": [
+        {
+          "de": "Ich danke dir.",
+          "ar": "أنا بشكرك."
+        },
+        {
+          "de": "Ich helfe dir.",
+          "ar": "أنا بساعدك."
+        },
+        {
+          "de": "Ich gratuliere dir zum Geburtstag.",
+          "ar": "أنا بهنيك بعيد ميلادك."
+        }
+      ],
+      "tip_ar": "الشخص اللي بيتعمله الفعل بياخد Dativ، حتى لو الضمير بيبان زي Akkusativ في الإنجليزي."
+    },
+    {
+      "title": "Nebensatz مع weil (لأن)",
+      "explain_ar": "weil بتدي سبب. لما نستخدمها، الفعل بيروح لآخر الجملة الفرعية، والجملة بتتفصل بفاصلة.",
+      "examples": [
+        {
+          "de": "Ich bleibe zu Hause, weil ich müde bin.",
+          "ar": "أنا قاعد في البيت لأني تعبان."
+        },
+        {
+          "de": "Sie ist glücklich, weil sie heiratet.",
+          "ar": "هي سعيدة لأنها هتتجوز."
+        }
+      ],
+      "tip_ar": "weil + الفاعل + ... + الفعل في الآخر. ولو الجملة بدأت بـ weil، الفعل الرئيسي بيبقى بعد الفاصلة مباشرة."
+    }
+  ],
+  "reading": {
+    "title": "Meine Familie",
+    "text": "Meine Familie ist nicht groß, aber sie ist sehr wichtig für mich. Meine Eltern wohnen in Kairo, und ich vermisse sie oft. Mein Bruder wohnt in Berlin, weil er dort arbeitet. Wir telefonieren jede Woche. Meine Nachbarin hilft mir auch, wenn ich Probleme habe.",
+    "questions": [
+      {
+        "q": "Wo wohnen die Eltern?",
+        "options": [
+          "in Berlin",
+          "in Kairo",
+          "in Hamburg"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum wohnt der Bruder in Berlin?",
+        "options": [
+          "weil er dort arbeitet",
+          "weil er Deutsch lernt",
+          "weil er Urlaub hat"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wer hilft der Person, wenn sie Probleme hat?",
+        "options": [
+          "der Bruder",
+          "die Nachbarin",
+          "die Eltern"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich denke oft ___ meine Familie.",
+      "options": [
+        "auf",
+        "an",
+        "über"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir warten ___ den Bus.",
+      "options": [
+        "auf",
+        "an",
+        "in"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie kümmert sich ___ die Kinder.",
+      "options": [
+        "über",
+        "um",
+        "für"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich bleibe zu Hause, ___ ich müde bin.",
+      "options": [
+        "dann",
+        "weil",
+        "und"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich danke ___ für die Hilfe.",
+      "options": [
+        "dir",
+        "dich",
+        "du"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er hat sich ___ seiner Frau getrennt.",
+      "options": [
+        "zu",
+        "mit",
+        "von"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Kinder ___ sich oft.",
+      "options": [
+        "streiten",
+        "streitet",
+        "streite"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Mein Bruder ist sehr ___.",
+      "options": [
+        "ehrlich",
+        "ehrlicher",
+        "ehrlichen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sie ist glücklich, ___ sie heiratet.",
+      "options": [
+        "oder",
+        "weil",
+        "und"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Verhältnis ___ meinem Vater ist gut.",
+      "options": [
+        "mit",
+        "von",
+        "zu"
+      ],
+      "answer": 2
+    }
+  ]
+}

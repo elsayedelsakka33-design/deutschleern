@@ -1,0 +1,521 @@
+{
+  "id": "b1_konsum_werbung",
+  "level": "B1",
+  "title": "Konsum und Werbung",
+  "source": "original",
+  "lessons": [
+    "Einkaufen und Preise",
+    "Werbung verstehen",
+    "Geld und Entscheidungen"
+  ],
+  "words": [
+    {
+      "id": "b1_konsum",
+      "article": "der",
+      "de": "Konsum",
+      "ar": "الاستهلاك",
+      "example": "Der Konsum steigt im Dezember."
+    },
+    {
+      "id": "b1_konsumentin",
+      "article": "die",
+      "de": "Konsumentin",
+      "ar": "المستهلكة",
+      "example": "Die Konsumentin vergleicht die Preise."
+    },
+    {
+      "id": "b1_konsument",
+      "article": "der",
+      "de": "Konsument",
+      "ar": "المستهلك",
+      "example": "Der Konsument hat Rechte."
+    },
+    {
+      "id": "b1_werbung",
+      "article": "die",
+      "de": "Werbung",
+      "ar": "الإعلان",
+      "example": "Die Werbung ist überall."
+    },
+    {
+      "id": "b1_werbespot",
+      "article": "der",
+      "de": "Werbespot",
+      "ar": "الإعلان التليفزيوني",
+      "example": "Der Werbespot war sehr lustig."
+    },
+    {
+      "id": "b1_anzeige",
+      "article": "die",
+      "de": "Anzeige",
+      "ar": "الإعلان (مطبوع)",
+      "example": "Die Anzeige steht in der Zeitung."
+    },
+    {
+      "id": "b1_kampagne",
+      "article": "die",
+      "de": "Kampagne",
+      "ar": "الحملة",
+      "example": "Die Kampagne startet im Mai."
+    },
+    {
+      "id": "b1_slogan",
+      "article": "der",
+      "de": "Slogan",
+      "ar": "الشعار الإعلاني",
+      "example": "Der Slogan bleibt im Kopf."
+    },
+    {
+      "id": "b1_marke",
+      "article": "die",
+      "de": "Marke",
+      "ar": "الماركة",
+      "example": "Diese Marke ist sehr bekannt."
+    },
+    {
+      "id": "b1_preisvergleich",
+      "article": "der",
+      "de": "Preisvergleich",
+      "ar": "مقارنة الأسعار",
+      "example": "Ein Preisvergleich lohnt sich."
+    },
+    {
+      "id": "b1_sonderangebot",
+      "article": "der",
+      "de": "Sonderangebot",
+      "ar": "العرض الخاص",
+      "example": "Das Sonderangebot ist heute."
+    },
+    {
+      "id": "b1_kassenbon",
+      "article": "der",
+      "de": "Kassenbon",
+      "ar": "إيصال الكاشير",
+      "example": "Den Kassenbon bitte nicht vergessen."
+    },
+    {
+      "id": "b1_umtausch",
+      "article": "der",
+      "de": "Umtausch",
+      "ar": "الاستبدال",
+      "example": "Der Umtausch ist innerhalb von 14 Tagen möglich."
+    },
+    {
+      "id": "b1_rueckgabe",
+      "article": "die",
+      "de": "Rückgabe",
+      "ar": "الإرجاع",
+      "example": "Die Rückgabe ist kostenlos."
+    },
+    {
+      "id": "b1_versandkosten",
+      "article": "der",
+      "de": "Versandkosten",
+      "ar": "تكلفة الشحن",
+      "example": "Die Versandkosten sind hoch."
+    },
+    {
+      "id": "b1_lieferzeit",
+      "article": "die",
+      "de": "Lieferzeit",
+      "ar": "مدة التوصيل",
+      "example": "Die Lieferzeit beträgt drei Tage."
+    },
+    {
+      "id": "b1_onlinehaendler",
+      "article": "der",
+      "de": "Onlinehändler",
+      "ar": "تاجر الإنترنت",
+      "example": "Der Onlinehändler schickt schnell."
+    },
+    {
+      "id": "b1_einkaufsbummel",
+      "article": "der",
+      "de": "Einkaufsbummel",
+      "ar": "الفسحة للتسوق",
+      "example": "Der Einkaufsbummel hat Spaß gemacht."
+    },
+    {
+      "id": "b1_schnaeppchen",
+      "article": "das",
+      "de": "Schnäppchen",
+      "ar": "الحاجة الرخيصة (فرصة)",
+      "example": "Das war ein echtes Schnäppchen."
+    },
+    {
+      "id": "b1_verbrauchen",
+      "de": "verbrauchen",
+      "ar": "يستهلك",
+      "example": "Wir verbrauchen viel Strom."
+    },
+    {
+      "id": "b1_verbrauch",
+      "article": "der",
+      "de": "Verbrauch",
+      "ar": "الاستهلاك (كمية)",
+      "example": "Der Verbrauch von Wasser ist hoch."
+    },
+    {
+      "id": "b1_ausgeben",
+      "de": "ausgeben",
+      "ar": "يصرف",
+      "example": "Ich gebe zu viel Geld aus."
+    },
+    {
+      "id": "b1_ausgabe",
+      "article": "die",
+      "de": "Ausgabe",
+      "ar": "المصروف",
+      "example": "Die Ausgaben sind gestiegen."
+    },
+    {
+      "id": "b1_schulden",
+      "article": "die",
+      "de": "Schulden",
+      "ar": "الديون",
+      "example": "Er hat Schulden bei der Bank."
+    },
+    {
+      "id": "b1_kredit",
+      "article": "der",
+      "de": "Kredit",
+      "ar": "القرض",
+      "example": "Der Kredit ist teuer."
+    },
+    {
+      "id": "b1_leihen",
+      "de": "leihen",
+      "ar": "يستلف / يسلّف",
+      "example": "Kannst du mir Geld leihen?"
+    },
+    {
+      "id": "b1_mode",
+      "article": "die",
+      "de": "Mode",
+      "ar": "الموضة",
+      "example": "Die Mode wechselt schnell."
+    },
+    {
+      "id": "b1_trend",
+      "article": "der",
+      "de": "Trend",
+      "ar": "الاتجاه / الترند",
+      "example": "Das ist gerade ein Trend."
+    },
+    {
+      "id": "b1_ware",
+      "article": "die",
+      "de": "Ware",
+      "ar": "البضاعة",
+      "example": "Die Ware ist im Lager."
+    },
+    {
+      "id": "b1_produkt",
+      "article": "das",
+      "de": "Produkt",
+      "ar": "المنتج",
+      "example": "Das Produkt ist neu auf dem Markt."
+    },
+    {
+      "id": "b1_zielgruppe",
+      "article": "die",
+      "de": "Zielgruppe",
+      "ar": "الجمهور المستهدف",
+      "example": "Die Zielgruppe sind junge Leute."
+    },
+    {
+      "id": "b1_werben",
+      "de": "werben",
+      "ar": "يعلن / يروّج",
+      "example": "Die Firma wirbt mit einem Star."
+    },
+    {
+      "id": "b1_influencer",
+      "article": "der",
+      "de": "Influencer",
+      "ar": "المؤثر",
+      "example": "Der Influencer zeigt das Produkt."
+    },
+    {
+      "id": "b1_verbraucherrecht",
+      "article": "das",
+      "de": "Verbraucherrecht",
+      "ar": "حقوق المستهلك",
+      "example": "Das Verbraucherrecht schützt uns."
+    },
+    {
+      "id": "b1_sich_entscheiden",
+      "de": "sich entscheiden",
+      "ar": "يقرر",
+      "example": "Ich habe mich für das Modell entschieden."
+    },
+    {
+      "id": "b1_in_betracht_ziehen",
+      "de": "in Betracht ziehen",
+      "ar": "يفكر في",
+      "example": "Ich ziehe einen Kauf in Betracht."
+    },
+    {
+      "id": "b1_zur_verfuegung_stellen",
+      "de": "zur Verfügung stellen",
+      "ar": "يوفّر",
+      "example": "Die Firma stellt ein Auto zur Verfügung."
+    },
+    {
+      "id": "b1_rat",
+      "article": "der",
+      "de": "Rat",
+      "ar": "النصيحة",
+      "example": "Ich brauche deinen Rat."
+    },
+    {
+      "id": "b1_beeinflussen",
+      "de": "beeinflussen",
+      "ar": "يؤثر على",
+      "example": "Werbung beeinflusst die Kaufentscheidung."
+    },
+    {
+      "id": "b1_bedarf",
+      "article": "der",
+      "de": "Bedarf",
+      "ar": "الاحتياج",
+      "example": "Der Bedarf an Wohnungen steigt."
+    },
+    {
+      "id": "b1_beduerfnis",
+      "article": "das",
+      "de": "Bedürfnis",
+      "ar": "الاحتياج الشخصي",
+      "example": "Jeder hat Bedürfnisse."
+    },
+    {
+      "id": "b1_discounter",
+      "article": "der",
+      "de": "Discounter",
+      "ar": "متجر الخصومات",
+      "example": "Der Discounter hat günstige Preise."
+    },
+    {
+      "id": "b1_supermarktkette",
+      "article": "die",
+      "de": "Supermarktkette",
+      "ar": "سلسلة السوبرماركت",
+      "example": "Die Supermarktkette ist überall."
+    },
+    {
+      "id": "b1_einkaufszentrum",
+      "article": "das",
+      "de": "Einkaufszentrum",
+      "ar": "مركز التسوق",
+      "example": "Das Einkaufszentrum ist sehr groß."
+    },
+    {
+      "id": "b1_gutschein",
+      "article": "der",
+      "de": "Gutschein",
+      "ar": "الكوبون / القسيمة",
+      "example": "Ich habe einen Gutschein bekommen."
+    },
+    {
+      "id": "b1_kundenkarte",
+      "article": "die",
+      "de": "Kundenkarte",
+      "ar": "كارت العميل",
+      "example": "Mit der Kundenkarte spare ich Geld."
+    },
+    {
+      "id": "b1_preisschild",
+      "article": "das",
+      "de": "Preisschild",
+      "ar": "لصاقة السعر",
+      "example": "Das Preisschild ist falsch."
+    },
+    {
+      "id": "b1_werbeplakat",
+      "article": "das",
+      "de": "Werbeplakat",
+      "ar": "لافتة الإعلان",
+      "example": "Das Werbeplakat hängt an der Straße."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nomen-Verb-Verbindungen (zur Verfügung stellen، in Betracht ziehen)",
+      "explain_ar": "في الألماني فيه تعبيرات بتتكون من اسم + فعل، ومعناها كله مع بعض: zur Verfügung stellen (يوفّر)، in Betracht ziehen (يفكّر في)، eine Entscheidung treffen (يتخذ قرار)، Rat suchen (يدوّر على نصيحة). الفعل بيتحط في المكان التاني، والاسم بيفضل زي ما هو.",
+      "table": [
+        [
+          "التعبير",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "zur Verfügung stellen",
+          "يوفّر",
+          "Die Firma stellt ein Auto zur Verfügung."
+        ],
+        [
+          "in Betracht ziehen",
+          "يفكّر في",
+          "Ich ziehe einen Kauf in Betracht."
+        ],
+        [
+          "eine Entscheidung treffen",
+          "يتخذ قرار",
+          "Wir treffen eine Entscheidung."
+        ],
+        [
+          "Rat suchen",
+          "يدوّر على نصيحة",
+          "Er sucht Rat bei seinem Freund."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich habe mich nach einem Preisvergleich entschieden.",
+          "ar": "أنا قررت بعد ما قارنت الأسعار."
+        }
+      ],
+      "tip_ar": "التعبير كله بيتعامل كوحدة واحدة، والفعل بيتصرف زي أي فعل."
+    },
+    {
+      "title": "sodass / so dass (عشان كده / لدرجة إن)",
+      "explain_ar": "بنستخدمها عشان نوضح النتيجة: Die Werbung war so gut, dass ich das Produkt kaufte. الجملة اللي بعد dass الفعل بيروح لآخرها. وممكن نبدأ الجملة بـ sodass أو نستخدم so ... dass.",
+      "examples": [
+        {
+          "de": "Das Produkt war so teuer, dass ich es nicht gekauft habe.",
+          "ar": "المنتج كان غالي لدرجة إني ما اشتريتوش."
+        },
+        {
+          "de": "Der Preis ist niedrig, sodass viele Leute kaufen.",
+          "ar": "السعر واطي عشان كده ناس كتير بتشتري."
+        }
+      ],
+      "tip_ar": "so ... dass بتقوي المعنى، وsodass بتعني عشان كده."
+    }
+  ],
+  "reading": {
+    "title": "Ein Fehlkauf",
+    "text": "Letzte Woche habe ich online eine Jacke bestellt. Die Werbung war so gut, dass ich sofort gekauft habe. Als die Jacke ankam, war sie zu klein. Zum Glück konnte ich sie umtauschen. Jetzt vergleiche ich die Preise immer, bevor ich etwas bestelle.",
+    "questions": [
+      {
+        "q": "Wo hat die Person die Jacke gekauft?",
+        "options": [
+          "im Laden",
+          "auf dem Markt",
+          "online"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was war das Problem?",
+        "options": [
+          "Sie war zu klein.",
+          "Sie war zu teuer.",
+          "Sie war kaputt."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was macht die Person jetzt?",
+        "options": [
+          "Sie kauft nichts mehr.",
+          "Sie vergleicht die Preise.",
+          "Sie bestellt sofort."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Die Firma stellt ein Auto ___ .",
+      "options": [
+        "zur Verfügung",
+        "in Betracht",
+        "bei"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ziehe einen Kauf ___.",
+      "options": [
+        "zur Verfügung",
+        "in Betracht",
+        "auf"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Produkt war ___ teuer, dass ich es nicht gekauft habe.",
+      "options": [
+        "sehr",
+        "zu",
+        "so"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich habe mich ___ entschieden.",
+      "options": [
+        "für",
+        "zu",
+        "auf"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er sucht ___ bei seinem Freund.",
+      "options": [
+        "Rate",
+        "Rat",
+        "ratet"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Preis ist niedrig, ___ viele Leute kaufen.",
+      "options": [
+        "dass",
+        "weil",
+        "sodass"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Werbung ___ sehr erfolgreich gewesen.",
+      "options": [
+        "ist",
+        "hat",
+        "wird"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich möchte das Hemd ___.",
+      "options": [
+        "umgetauscht",
+        "umtauschen",
+        "tauschen um"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Garantie ___ zwei Jahre.",
+      "options": [
+        "betragen",
+        "beträgst",
+        "beträgt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ mir jeden Monat etwas Geld.",
+      "options": [
+        "sparst",
+        "spare",
+        "sparen"
+      ],
+      "answer": 1
+    }
+  ]
+}

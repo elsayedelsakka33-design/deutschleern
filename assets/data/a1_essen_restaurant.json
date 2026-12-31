@@ -1,0 +1,447 @@
+{
+  "id": "a1_essen_restaurant",
+  "level": "A1",
+  "title": "Essen im Restaurant",
+  "source": "original",
+  "lessons": [
+    "Bestellen",
+    "Etwas trinken",
+    "Bezahlen"
+  ],
+  "words": [
+    {
+      "id": "a1_restaurant",
+      "article": "das",
+      "de": "Restaurant",
+      "ar": "المطعم",
+      "example": "Das Restaurant ist gut."
+    },
+    {
+      "id": "a1_kaffee",
+      "article": "der",
+      "de": "Kaffee",
+      "ar": "القهوة",
+      "example": "Ich trinke gern Kaffee."
+    },
+    {
+      "id": "a1_essen_n",
+      "article": "das",
+      "de": "Essen",
+      "ar": "الأكل",
+      "example": "Das Essen ist lecker."
+    },
+    {
+      "id": "a1_suppe",
+      "article": "die",
+      "de": "Suppe",
+      "ar": "الشوربة",
+      "example": "Die Suppe ist heiß."
+    },
+    {
+      "id": "a1_salat",
+      "article": "der",
+      "de": "Salat",
+      "ar": "السلطة",
+      "example": "Ich möchte einen Salat."
+    },
+    {
+      "id": "a1_bitte",
+      "de": "bitte",
+      "ar": "من فضلك",
+      "example": "Ein Wasser, bitte."
+    },
+    {
+      "id": "a1_danke",
+      "de": "danke",
+      "ar": "شكراً",
+      "example": "Danke schön!"
+    },
+    {
+      "id": "a1_heiss",
+      "de": "heiß",
+      "ar": "ساخن",
+      "example": "Der Tee ist heiß."
+    },
+    {
+      "id": "a1_lecker",
+      "de": "lecker",
+      "ar": "لذيذ",
+      "example": "Der Kuchen ist lecker."
+    },
+    {
+      "id": "a1_speisekarte",
+      "article": "die",
+      "de": "Speisekarte",
+      "ar": "المنيو",
+      "example": "Die Speisekarte, bitte."
+    },
+    {
+      "id": "a1_hahnchen",
+      "article": "das",
+      "de": "Hähnchen",
+      "ar": "الفراخ",
+      "example": "Das Hähnchen schmeckt gut."
+    },
+    {
+      "id": "a1_fisch",
+      "article": "der",
+      "de": "Fisch",
+      "ar": "السمك",
+      "example": "Der Fisch ist frisch."
+    },
+    {
+      "id": "a1_tee",
+      "article": "der",
+      "de": "Tee",
+      "ar": "الشاي",
+      "example": "Ich trinke Tee."
+    },
+    {
+      "id": "a1_saft",
+      "article": "der",
+      "de": "Saft",
+      "ar": "العصير",
+      "example": "Ein Glas Saft, bitte."
+    },
+    {
+      "id": "a1_bier",
+      "article": "das",
+      "de": "Bier",
+      "ar": "البيرة",
+      "example": "Das Bier ist kalt."
+    },
+    {
+      "id": "a1_nachtisch",
+      "article": "der",
+      "de": "Nachtisch",
+      "ar": "الحلويات بعد الأكل",
+      "example": "Der Nachtisch ist süß."
+    },
+    {
+      "id": "a1_kuchen",
+      "article": "der",
+      "de": "Kuchen",
+      "ar": "الكيكة",
+      "example": "Der Kuchen ist lecker."
+    },
+    {
+      "id": "a1_eis",
+      "article": "das",
+      "de": "Eis",
+      "ar": "الآيس كريم",
+      "example": "Ich esse Eis im Sommer."
+    },
+    {
+      "id": "a1_rechnung",
+      "article": "die",
+      "de": "Rechnung",
+      "ar": "الفاتورة",
+      "example": "Die Rechnung, bitte."
+    },
+    {
+      "id": "a1_mittagessen",
+      "article": "das",
+      "de": "Mittagessen",
+      "ar": "الغدا",
+      "example": "Das Mittagessen ist um eins."
+    },
+    {
+      "id": "a1_abendessen",
+      "article": "das",
+      "de": "Abendessen",
+      "ar": "العشا",
+      "example": "Das Abendessen ist lecker."
+    },
+    {
+      "id": "a1_fruhstuck",
+      "article": "das",
+      "de": "Frühstück",
+      "ar": "الفطار",
+      "example": "Zum Frühstück esse ich Brot."
+    },
+    {
+      "id": "a1_bestellen",
+      "de": "bestellen",
+      "ar": "يطلب",
+      "example": "Ich möchte bestellen."
+    },
+    {
+      "id": "a1_schmecken",
+      "de": "schmecken",
+      "ar": "ليه طعم / يطعم",
+      "example": "Das schmeckt gut!"
+    },
+    {
+      "id": "a1_hungerhaben",
+      "de": "Hunger haben",
+      "ar": "عنده جوع",
+      "example": "Ich habe Hunger."
+    },
+    {
+      "id": "a1_dursthaben",
+      "de": "Durst haben",
+      "ar": "عنده عطش",
+      "example": "Hast du Durst?"
+    },
+    {
+      "id": "a1_kellner",
+      "article": "der",
+      "de": "Kellner",
+      "ar": "الجرسون",
+      "example": "Der Kellner kommt."
+    },
+    {
+      "id": "a1_gabel",
+      "article": "die",
+      "de": "Gabel",
+      "ar": "الشوكة",
+      "example": "Die Gabel liegt links."
+    },
+    {
+      "id": "a1_messer",
+      "article": "das",
+      "de": "Messer",
+      "ar": "السكينة",
+      "example": "Das Messer ist scharf."
+    },
+    {
+      "id": "a1_loffel",
+      "article": "der",
+      "de": "Löffel",
+      "ar": "الملعقة",
+      "example": "Ich brauche einen Löffel."
+    },
+    {
+      "id": "a1_teller",
+      "article": "der",
+      "de": "Teller",
+      "ar": "الطبق",
+      "example": "Der Teller ist leer."
+    },
+    {
+      "id": "a1_suss",
+      "de": "süß",
+      "ar": "حلو",
+      "example": "Der Kuchen ist süß."
+    },
+    {
+      "id": "a1_scharf",
+      "de": "scharf",
+      "ar": "حار",
+      "example": "Das Essen ist scharf."
+    },
+    {
+      "id": "a1_pizza",
+      "article": "die",
+      "de": "Pizza",
+      "ar": "البيتزا",
+      "example": "Pizza ist lecker."
+    },
+    {
+      "id": "a1_sandwich",
+      "article": "das",
+      "de": "Sandwich",
+      "ar": "السندوتش",
+      "example": "Ein Sandwich, bitte."
+    },
+    {
+      "id": "a1_nudel",
+      "article": "die",
+      "de": "Nudel",
+      "ar": "المكرونة",
+      "example": "Nudeln sind gut."
+    },
+    {
+      "id": "a1_omelett",
+      "article": "das",
+      "de": "Omelett",
+      "ar": "أومليت",
+      "example": "Das Omelett ist warm."
+    },
+    {
+      "id": "a1_orangensaft",
+      "article": "der",
+      "de": "Orangensaft",
+      "ar": "عصير برتقال",
+      "example": "Ich trinke Orangensaft."
+    },
+    {
+      "id": "a1_cola",
+      "article": "die",
+      "de": "Cola",
+      "ar": "الكولا",
+      "example": "Eine Cola, bitte."
+    },
+    {
+      "id": "a1_wein",
+      "article": "der",
+      "de": "Wein",
+      "ar": "النبيذ",
+      "example": "Der Wein ist rot."
+    },
+    {
+      "id": "a1_getrank",
+      "article": "das",
+      "de": "Getränk",
+      "ar": "المشروب",
+      "example": "Das Getränk kostet fünf Euro."
+    },
+    {
+      "id": "a1_vorspeise",
+      "article": "die",
+      "de": "Vorspeise",
+      "ar": "المقبلات",
+      "example": "Die Vorspeise ist klein."
+    },
+    {
+      "id": "a1_hauptspeise",
+      "article": "die",
+      "de": "Hauptspeise",
+      "ar": "الطبق الرئيسي",
+      "example": "Die Hauptspeise ist Fisch."
+    },
+    {
+      "id": "a1_satt",
+      "de": "satt",
+      "ar": "شبعان",
+      "example": "Ich bin satt."
+    },
+    {
+      "id": "a1_hungrig",
+      "de": "hungrig",
+      "ar": "جعان",
+      "example": "Ich bin hungrig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "möchten",
+      "note_ar": "عشان تطلب بأدب بنقول ich möchte. الكلمة دي بتتصرف زي أي فعل: ich möchte، du möchtest، er möchte.",
+      "table": [
+        [
+          "",
+          "möchten"
+        ],
+        [
+          "ich",
+          "möchte"
+        ],
+        [
+          "du",
+          "möchtest"
+        ],
+        [
+          "er/sie",
+          "möchte"
+        ]
+      ]
+    },
+    {
+      "title": "einen مع المذكر",
+      "note_ar": "بعد möchte والمذكر بنقول einen: Ich möchte einen Tee. المؤنث بيفضل eine، والمحايد بيفضل ein.",
+      "examples": [
+        "Ich möchte einen Tee.",
+        "Ich möchte eine Suppe.",
+        "Ich möchte ein Wasser."
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Im Restaurant",
+    "text": "Wir sind im Restaurant. Ich möchte eine Suppe, bitte. Das Essen ist sehr lecker. Danach trinke ich einen Kaffee. Die Rechnung, bitte!",
+    "questions": [
+      {
+        "q": "Was möchte die Person zuerst essen?",
+        "options": [
+          "einen Salat",
+          "eine Suppe",
+          "einen Kuchen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was trinkt die Person danach?",
+        "options": [
+          "einen Tee",
+          "ein Wasser",
+          "einen Kaffee"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich ___ einen Tee.",
+      "options": [
+        "möchte",
+        "möchtest",
+        "möchten"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ein Wasser, ___.",
+      "options": [
+        "Haus",
+        "bitte",
+        "heiß"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Tee ist ___.",
+      "options": [
+        "heiße",
+        "heißen",
+        "heiß"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich möchte ___, bitte.",
+      "options": [
+        "bestellen",
+        "bestellst",
+        "bestellt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die ___, bitte.",
+      "options": [
+        "Rechnen",
+        "Rechnung",
+        "Rechnungen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe ___.",
+      "options": [
+        "hungrig",
+        "hungern",
+        "Hunger"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Man isst Suppe mit dem ___.",
+      "options": [
+        "Löffel",
+        "Messer",
+        "Brot"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Gegenteil von «süß» ist ___.",
+      "options": [
+        "kalt",
+        "salzig",
+        "heiß"
+      ],
+      "answer": 1
+    }
+  ]
+}

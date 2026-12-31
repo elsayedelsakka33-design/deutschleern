@@ -1,0 +1,562 @@
+{
+  "id": "a2_urlaub_erlebnisse",
+  "level": "A2",
+  "title": "Urlaub und Erlebnisse",
+  "source": "original",
+  "lessons": [
+    "Reisen und Unterkunft",
+    "Erlebnisse erzählen",
+    "Perfekt und Präteritum"
+  ],
+  "words": [
+    {
+      "id": "a2_flug",
+      "article": "der",
+      "de": "Flug",
+      "ar": "الرحلة الجوية",
+      "example": "Der Flug dauerte drei Stunden."
+    },
+    {
+      "id": "a2_packen",
+      "de": "packen",
+      "ar": "يحزم",
+      "example": "Ich packe meinen Koffer am Abend."
+    },
+    {
+      "id": "a2_gepaeck",
+      "article": "das",
+      "de": "Gepäck",
+      "ar": "الأمتعة",
+      "example": "Das Gepäck ist im Zug."
+    },
+    {
+      "id": "a2_erinnerung",
+      "article": "die",
+      "de": "Erinnerung",
+      "ar": "الذكرى",
+      "example": "Das Foto ist eine schöne Erinnerung."
+    },
+    {
+      "id": "a2_erlebnis",
+      "article": "das",
+      "de": "Erlebnis",
+      "ar": "التجربة",
+      "example": "Die Wanderung war ein tolles Erlebnis."
+    },
+    {
+      "id": "a2_erleben",
+      "de": "erleben",
+      "ar": "يعيش (تجربة)",
+      "example": "Wir erleben viele Abenteuer."
+    },
+    {
+      "id": "a2_abenteuer",
+      "article": "das",
+      "de": "Abenteuer",
+      "ar": "المغامرة",
+      "example": "Der Ausflug war ein echtes Abenteuer."
+    },
+    {
+      "id": "a2_sehenswuerdigkeit",
+      "article": "die",
+      "de": "Sehenswürdigkeit",
+      "ar": "المعلم السياحي",
+      "example": "Die Altstadt ist eine große Sehenswürdigkeit."
+    },
+    {
+      "id": "a2_museum",
+      "article": "das",
+      "de": "Museum",
+      "ar": "المتحف",
+      "example": "Das Museum ist heute geöffnet."
+    },
+    {
+      "id": "a2_reisefuehrer",
+      "article": "der",
+      "de": "Reiseführer",
+      "ar": "دليل السياحة",
+      "example": "Der Reiseführer erklärt die Stadt."
+    },
+    {
+      "id": "a2_ausflug",
+      "article": "der",
+      "de": "Ausflug",
+      "ar": "الرحلة القصيرة",
+      "example": "Am Sonntag machen wir einen Ausflug."
+    },
+    {
+      "id": "a2_wanderung",
+      "article": "die",
+      "de": "Wanderung",
+      "ar": "المشي في الطبيعة",
+      "example": "Die Wanderung auf den Berg dauerte lange."
+    },
+    {
+      "id": "a2_wandern",
+      "de": "wandern",
+      "ar": "يتمشى في الطبيعة",
+      "example": "Wir wandern im Wald."
+    },
+    {
+      "id": "a2_landschaft",
+      "article": "die",
+      "de": "Landschaft",
+      "ar": "المنظر الطبيعي",
+      "example": "Die Landschaft ist wunderschön."
+    },
+    {
+      "id": "a2_kueste",
+      "article": "die",
+      "de": "Küste",
+      "ar": "الساحل",
+      "example": "An der Küste weht ein starker Wind."
+    },
+    {
+      "id": "a2_fahrkarte",
+      "article": "die",
+      "de": "Fahrkarte",
+      "ar": "تذكرة القطار",
+      "example": "Ich kaufe eine Fahrkarte am Automaten."
+    },
+    {
+      "id": "a2_buchen",
+      "de": "buchen",
+      "ar": "يحجز",
+      "example": "Ich buche ein Hotelzimmer im Internet."
+    },
+    {
+      "id": "a2_buchung",
+      "article": "die",
+      "de": "Buchung",
+      "ar": "الحجز",
+      "example": "Die Buchung ist bestätigt."
+    },
+    {
+      "id": "a2_postkarte",
+      "article": "die",
+      "de": "Postkarte",
+      "ar": "الكارت البريدي",
+      "example": "Ich schreibe eine Postkarte aus dem Urlaub."
+    },
+    {
+      "id": "a2_sonnenbrand",
+      "article": "der",
+      "de": "Sonnenbrand",
+      "ar": "حروق الشمس",
+      "example": "Ich habe einen Sonnenbrand am Arm."
+    },
+    {
+      "id": "a2_sonnencreme",
+      "article": "die",
+      "de": "Sonnencreme",
+      "ar": "كريم الشمس",
+      "example": "Vergiss nicht die Sonnencreme!"
+    },
+    {
+      "id": "a2_sand",
+      "article": "der",
+      "de": "Sand",
+      "ar": "الرمل",
+      "example": "Der Sand am Strand ist warm."
+    },
+    {
+      "id": "a2_geniessen",
+      "de": "genießen",
+      "ar": "يستمتع بـ",
+      "example": "Wir genießen das gute Essen."
+    },
+    {
+      "id": "a2_erholung",
+      "article": "die",
+      "de": "Erholung",
+      "ar": "الراحة",
+      "example": "Der Urlaub ist für die Erholung."
+    },
+    {
+      "id": "a2_uebernachten",
+      "de": "übernachten",
+      "ar": "يبات",
+      "example": "Wir übernachten in einem kleinen Hotel."
+    },
+    {
+      "id": "a2_uebernachtung",
+      "article": "die",
+      "de": "Übernachtung",
+      "ar": "المبيت",
+      "example": "Die Übernachtung kostet 80 Euro."
+    },
+    {
+      "id": "a2_gefallen",
+      "de": "gefallen",
+      "ar": "يعجب",
+      "example": "Die Stadt hat mir sehr gefallen."
+    },
+    {
+      "id": "a2_sprachkurs",
+      "article": "der",
+      "de": "Sprachkurs",
+      "ar": "الكورس اللغوي",
+      "example": "Ich mache einen Sprachkurs in Deutschland."
+    },
+    {
+      "id": "a2_campingplatz",
+      "article": "der",
+      "de": "Campingplatz",
+      "ar": "مكان التخييم",
+      "example": "Der Campingplatz ist am See."
+    },
+    {
+      "id": "a2_zelten",
+      "de": "zelten",
+      "ar": "يخيّم",
+      "example": "Wir zelten im Wald."
+    },
+    {
+      "id": "a2_zelt",
+      "article": "das",
+      "de": "Zelt",
+      "ar": "الخيمة",
+      "example": "Das Zelt ist sehr leicht."
+    },
+    {
+      "id": "a2_rucksack",
+      "article": "der",
+      "de": "Rucksack",
+      "ar": "الشنطة الظهر",
+      "example": "Ich trage einen großen Rucksack."
+    },
+    {
+      "id": "a2_sonnenuntergang",
+      "article": "der",
+      "de": "Sonnenuntergang",
+      "ar": "غروب الشمس",
+      "example": "Der Sonnenuntergang am Meer ist wunderschön."
+    },
+    {
+      "id": "a2_lagerfeuer",
+      "article": "das",
+      "de": "Lagerfeuer",
+      "ar": "النار في المخيم",
+      "example": "Abends sitzen wir am Lagerfeuer."
+    },
+    {
+      "id": "a2_wasserfall",
+      "article": "der",
+      "de": "Wasserfall",
+      "ar": "الشلال",
+      "example": "Der Wasserfall ist sehr hoch."
+    },
+    {
+      "id": "a2_grenze",
+      "article": "die",
+      "de": "Grenze",
+      "ar": "الحدود",
+      "example": "Wir fahren über die Grenze."
+    },
+    {
+      "id": "a2_kreuzfahrt",
+      "article": "die",
+      "de": "Kreuzfahrt",
+      "ar": "الرحلة البحرية",
+      "example": "Die Kreuzfahrt dauert eine Woche."
+    },
+    {
+      "id": "a2_schiff",
+      "article": "das",
+      "de": "Schiff",
+      "ar": "السفينة",
+      "example": "Das Schiff fährt nach Italien."
+    },
+    {
+      "id": "a2_hafen",
+      "article": "der",
+      "de": "Hafen",
+      "ar": "الميناء",
+      "example": "Im Hafen liegen viele Boote."
+    },
+    {
+      "id": "a2_souvenir",
+      "article": "das",
+      "de": "Souvenir",
+      "ar": "الهدية التذكارية",
+      "example": "Ich kaufe ein Souvenir für meine Mutter."
+    },
+    {
+      "id": "a2_stadtrundgang",
+      "article": "der",
+      "de": "Stadtrundgang",
+      "ar": "الجولة في المدينة",
+      "example": "Der Stadtrundgang beginnt um zehn."
+    },
+    {
+      "id": "a2_aussichtspunkt",
+      "article": "der",
+      "de": "Aussichtspunkt",
+      "ar": "نقطة المشاهدة",
+      "example": "Am Aussichtspunkt sehen wir die ganze Stadt."
+    },
+    {
+      "id": "a2_gipfel",
+      "article": "der",
+      "de": "Gipfel",
+      "ar": "القمة",
+      "example": "Wir erreichen den Gipfel am Mittag."
+    },
+    {
+      "id": "a2_aussicht",
+      "article": "die",
+      "de": "Aussicht",
+      "ar": "المنظر من فوق",
+      "example": "Die Aussicht vom Berg ist toll."
+    },
+    {
+      "id": "a2_entdecken",
+      "de": "entdecken",
+      "ar": "يكتشف",
+      "example": "Wir entdecken eine kleine Bar."
+    },
+    {
+      "id": "a2_staunen",
+      "de": "staunen",
+      "ar": "يتعجب",
+      "example": "Die Kinder staunen über das Meer."
+    },
+    {
+      "id": "a2_sich_verlaufen",
+      "de": "sich verlaufen",
+      "ar": "يتوه",
+      "example": "Ich habe mich in der Altstadt verlaufen."
+    },
+    {
+      "id": "a2_reservieren",
+      "de": "reservieren",
+      "ar": "يحجز (مكان)",
+      "example": "Ich habe einen Tisch reserviert."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Perfekt (haben / sein + Partizip II)",
+      "explain_ar": "الـ Perfekt بنستخدمه عشان نحكي على حاجة حصلت في الماضي (في الكلام اليومي). بنعمله بـ haben أو sein بيتصرف زي الفعل المساعد في الجملة، والفعل الرئيسي بياخد Partizip II، وده بيتحط في آخر الجملة. regelmäßig: ge + جذر + t، وunregelmäßig: ge + جذر + en (غالبًا بيتغير الجذر). وأفعال -ieren ملهاش ge (fotografiert).",
+      "table": [
+        [
+          "المصدر",
+          "Partizip II",
+          "الفعل المساعد"
+        ],
+        [
+          "machen",
+          "gemacht",
+          "haben"
+        ],
+        [
+          "fahren",
+          "gefahren",
+          "haben"
+        ],
+        [
+          "sehen",
+          "gesehen",
+          "haben"
+        ],
+        [
+          "kommen",
+          "gekommen",
+          "sein"
+        ],
+        [
+          "gehen",
+          "gegangen",
+          "sein"
+        ],
+        [
+          "fotografieren",
+          "fotografiert",
+          "haben"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Gestern habe ich einen Film gesehen.",
+          "ar": "امبارح شوفت فيلم."
+        },
+        {
+          "de": "Wir sind am Abend im Hotel angekommen.",
+          "ar": "وصلنا الفندق بالليل."
+        },
+        {
+          "de": "Ich habe viele Fotos gemacht.",
+          "ar": "صورت صور كتير."
+        }
+      ],
+      "tip_ar": "لو الفعل بيتحرك من مكان لمكان أو بيغيّر حالة (kommen، gehen، fahren) غالبًا بيكون sein، والباقي haben."
+    },
+    {
+      "title": "Präteritum لـ sein و haben و الأفعال المساعدة",
+      "explain_ar": "في الكتابة (زي قصة أو تقرير عن رحلة) بنستخدم Präteritum مع sein وhaben والأفعال المساعدة (können، müssen، wollen): war، hatte، konnte، musste، wollte. الصيغة دي أسهل من الـ Perfekt للأفعال دي.",
+      "table": [
+        [
+          "الفعل",
+          "ich / er / sie",
+          "wir / sie"
+        ],
+        [
+          "sein",
+          "war",
+          "waren"
+        ],
+        [
+          "haben",
+          "hatte",
+          "hatten"
+        ],
+        [
+          "können",
+          "konnte",
+          "konnten"
+        ],
+        [
+          "müssen",
+          "musste",
+          "mussten"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Das Wetter war schön, und wir hatten viel Zeit.",
+          "ar": "الجو كان حلو وكان عندنا وقت كتير."
+        },
+        {
+          "de": "Ich konnte nicht schwimmen, weil es kalt war.",
+          "ar": "ماقدرتش أعوم عشان كان البرد."
+        }
+      ],
+      "tip_ar": "في الكلام اليومي قول Perfekt (ich habe gehabt)، لكن مع war وhatte وkonnte الجملة بتبقى أخف وأسرع."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag am Meer",
+    "text": "Letzten Sommer bin ich mit meiner Familie ans Meer gefahren. Wir haben im Hotel übernachtet. Am ersten Tag waren wir am Strand, und die Kinder haben im Meer geschwommen. Am zweiten Tag haben wir eine Insel besichtigt und viele Fotos gemacht. Leider hatten wir keine Zeit für das Museum, aber es war trotzdem ein schöner Urlaub.",
+    "questions": [
+      {
+        "q": "Wohin sind sie gefahren?",
+        "options": [
+          "in die Berge",
+          "ans Meer",
+          "in eine Stadt"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was haben sie am zweiten Tag gemacht?",
+        "options": [
+          "Sie haben eine Insel besichtigt.",
+          "Sie haben im Museum gearbeitet.",
+          "Sie sind nach Hause gefahren."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum waren sie nicht im Museum?",
+        "options": [
+          "Es war geschlossen.",
+          "Sie hatten kein Geld.",
+          "Sie hatten keine Zeit."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Gestern ___ wir ans Meer gefahren.",
+      "options": [
+        "sind",
+        "haben",
+        "ist"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich habe viele Fotos ___.",
+      "options": [
+        "machte",
+        "gemacht",
+        "machen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wir sind am Abend im Hotel ___.",
+      "options": [
+        "ankommen",
+        "angekommt",
+        "angekommen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er hat einen Film ___.",
+      "options": [
+        "gesehen",
+        "sehen",
+        "gesieht"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich bin nach Hause ___.",
+      "options": [
+        "gehen",
+        "gegangen",
+        "gegeht"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sie hat im Hotel ___.",
+      "options": [
+        "übernachten",
+        "übernachtete",
+        "übernachtet"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir ___ keine Zeit für das Museum.",
+      "options": [
+        "hatten",
+        "hatte",
+        "hattet"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Zug ___ leider zu spät.",
+      "options": [
+        "sind",
+        "war",
+        "wart"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ nicht schwimmen, weil es kalt war.",
+      "options": [
+        "konnten",
+        "könnte",
+        "konnte"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Gestern ___ ich sehr müde.",
+      "options": [
+        "bin",
+        "war",
+        "hatte"
+      ],
+      "answer": 1
+    }
+  ]
+}

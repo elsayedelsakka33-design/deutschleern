@@ -1,0 +1,544 @@
+{
+  "id": "b1_umwelt_klima",
+  "level": "B1",
+  "title": "Umwelt und Klima",
+  "source": "original",
+  "lessons": [
+    "Müll und Recycling",
+    "Energie und Klima",
+    "Natur schützen"
+  ],
+  "words": [
+    {
+      "id": "b1_klima",
+      "article": "das",
+      "de": "Klima",
+      "ar": "المناخ",
+      "example": "Das Klima verändert sich."
+    },
+    {
+      "id": "b1_muelltrennung",
+      "article": "die",
+      "de": "Mülltrennung",
+      "ar": "فرز الزبالة",
+      "example": "Mülltrennung ist in Deutschland normal."
+    },
+    {
+      "id": "b1_verpackung",
+      "article": "die",
+      "de": "Verpackung",
+      "ar": "التغليف",
+      "example": "Die Verpackung ist aus Plastik."
+    },
+    {
+      "id": "b1_plastik",
+      "article": "das",
+      "de": "Plastik",
+      "ar": "البلاستيك",
+      "example": "Plastik ist ein großes Problem."
+    },
+    {
+      "id": "b1_plastiktuete",
+      "article": "die",
+      "de": "Plastiktüte",
+      "ar": "كيس البلاستيك",
+      "example": "Plastiktüten sind nicht gut."
+    },
+    {
+      "id": "b1_strom",
+      "article": "der",
+      "de": "Strom",
+      "ar": "الكهرباء",
+      "example": "Strom ist teuer geworden."
+    },
+    {
+      "id": "b1_solarzelle",
+      "article": "die",
+      "de": "Solarzelle",
+      "ar": "الخلية الشمسية",
+      "example": "Die Solarzelle liefert Strom."
+    },
+    {
+      "id": "b1_windkraft",
+      "article": "die",
+      "de": "Windkraft",
+      "ar": "طاقة الرياح",
+      "example": "Windkraft ist sauber."
+    },
+    {
+      "id": "b1_erneuerbar",
+      "de": "erneuerbar",
+      "ar": "متجددة",
+      "example": "Erneuerbare Energie ist wichtig."
+    },
+    {
+      "id": "b1_wasserverbrauch",
+      "article": "der",
+      "de": "Wasserverbrauch",
+      "ar": "استهلاك المياه",
+      "example": "Der Wasserverbrauch ist zu hoch."
+    },
+    {
+      "id": "b1_abgase",
+      "article": "die",
+      "de": "Abgase",
+      "ar": "عوادم",
+      "example": "Abgase sind schlecht für die Luft."
+    },
+    {
+      "id": "b1_treibhausgas",
+      "article": "das",
+      "de": "Treibhausgas",
+      "ar": "غاز الاحتباس الحراري",
+      "example": "CO2 ist ein Treibhausgas."
+    },
+    {
+      "id": "b1_abholzung",
+      "article": "die",
+      "de": "Abholzung",
+      "ar": "قطع الأشجار",
+      "example": "Die Abholzung ist ein Problem."
+    },
+    {
+      "id": "b1_artenvielfalt",
+      "article": "die",
+      "de": "Artenvielfalt",
+      "ar": "التنوع البيولوجي",
+      "example": "Die Artenvielfalt nimmt ab."
+    },
+    {
+      "id": "b1_aussterben",
+      "de": "aussterben",
+      "ar": "ينقرض",
+      "example": "Manche Tiere sterben aus."
+    },
+    {
+      "id": "b1_bedrohen",
+      "de": "bedrohen",
+      "ar": "يهدد",
+      "example": "Die Tiere sind bedroht."
+    },
+    {
+      "id": "b1_ressource",
+      "article": "die",
+      "de": "Ressource",
+      "ar": "المورد",
+      "example": "Wasser ist eine wichtige Ressource."
+    },
+    {
+      "id": "b1_nachhaltig",
+      "de": "nachhaltig",
+      "ar": "مستدام",
+      "example": "Nachhaltig leben ist wichtig."
+    },
+    {
+      "id": "b1_nachhaltigkeit",
+      "article": "die",
+      "de": "Nachhaltigkeit",
+      "ar": "الاستدامة",
+      "example": "Nachhaltigkeit beginnt zu Hause."
+    },
+    {
+      "id": "b1_bio",
+      "article": "das",
+      "de": "Bio",
+      "ar": "العضوي",
+      "example": "Bio-Lebensmittel sind teurer."
+    },
+    {
+      "id": "b1_fahrradweg",
+      "article": "der",
+      "de": "Fahrradweg",
+      "ar": "مسار الدراجات",
+      "example": "Der Fahrradweg ist neu."
+    },
+    {
+      "id": "b1_daemmen",
+      "de": "dämmen",
+      "ar": "يعزل",
+      "example": "Man sollte das Haus dämmen."
+    },
+    {
+      "id": "b1_hitzewelle",
+      "article": "die",
+      "de": "Hitzewelle",
+      "ar": "موجة الحر",
+      "example": "Im Sommer gab es eine Hitzewelle."
+    },
+    {
+      "id": "b1_ueberschwemmung",
+      "article": "die",
+      "de": "Überschwemmung",
+      "ar": "الفيضان",
+      "example": "Die Überschwemmung war schlimm."
+    },
+    {
+      "id": "b1_duerre",
+      "article": "die",
+      "de": "Dürre",
+      "ar": "الجفاف",
+      "example": "Die Dürre dauert lange."
+    },
+    {
+      "id": "b1_ernte",
+      "article": "die",
+      "de": "Ernte",
+      "ar": "الحصاد",
+      "example": "Die Ernte ist diesen Sommer klein."
+    },
+    {
+      "id": "b1_demonstration",
+      "article": "die",
+      "de": "Demonstration",
+      "ar": "المظاهرة",
+      "example": "Viele Leute waren bei der Demonstration."
+    },
+    {
+      "id": "b1_verbieten",
+      "de": "verbieten",
+      "ar": "يمنع",
+      "example": "Das Rauchen wurde verboten."
+    },
+    {
+      "id": "b1_verbot",
+      "article": "das",
+      "de": "Verbot",
+      "ar": "المنع",
+      "example": "Das Verbot gilt ab Montag."
+    },
+    {
+      "id": "b1_gesetz",
+      "article": "das",
+      "de": "Gesetz",
+      "ar": "القانون",
+      "example": "Das Gesetz ist neu."
+    },
+    {
+      "id": "b1_vorschrift",
+      "article": "die",
+      "de": "Vorschrift",
+      "ar": "القاعدة / التعليمات",
+      "example": "Die Vorschrift ist klar."
+    },
+    {
+      "id": "b1_umweltbewusstsein",
+      "article": "das",
+      "de": "Umweltbewusstsein",
+      "ar": "الوعي البيئي",
+      "example": "Das Umweltbewusstsein wächst."
+    },
+    {
+      "id": "b1_muellsack",
+      "article": "der",
+      "de": "Müllsack",
+      "ar": "كيس الزبالة",
+      "example": "Der Müllsack ist voll."
+    },
+    {
+      "id": "b1_glascontainer",
+      "article": "der",
+      "de": "Glascontainer",
+      "ar": "حاوية الزجاج",
+      "example": "Die Flaschen gehen in den Glascontainer."
+    },
+    {
+      "id": "b1_altpapier",
+      "article": "das",
+      "de": "Altpapier",
+      "ar": "الورق المستعمل",
+      "example": "Altpapier wird recycelt."
+    },
+    {
+      "id": "b1_batterie",
+      "article": "die",
+      "de": "Batterie",
+      "ar": "البطارية",
+      "example": "Batterien gehören nicht in den Müll."
+    },
+    {
+      "id": "b1_elektroschrott",
+      "article": "der",
+      "de": "Elektroschrott",
+      "ar": "الخردة الإلكترونية",
+      "example": "Elektroschrott ist gefährlich."
+    },
+    {
+      "id": "b1_kompost",
+      "article": "der",
+      "de": "Kompost",
+      "ar": "السماد العضوي",
+      "example": "Der Kompost riecht gut."
+    },
+    {
+      "id": "b1_kompostieren",
+      "de": "kompostieren",
+      "ar": "يحوّل إلى سماد",
+      "example": "Wir kompostieren Gemüsereste."
+    },
+    {
+      "id": "b1_schadstoff",
+      "article": "der",
+      "de": "Schadstoff",
+      "ar": "الملوث الضار",
+      "example": "Der Schadstoff ist in der Luft."
+    },
+    {
+      "id": "b1_feinstaub",
+      "article": "der",
+      "de": "Feinstaub",
+      "ar": "الغبار الدقيق",
+      "example": "Feinstaub ist schlecht für die Lunge."
+    },
+    {
+      "id": "b1_umweltzone",
+      "article": "die",
+      "de": "Umweltzone",
+      "ar": "المنطقة البيئية",
+      "example": "In der Stadt gibt es eine Umweltzone."
+    },
+    {
+      "id": "b1_elektroauto",
+      "article": "das",
+      "de": "Elektroauto",
+      "ar": "السيارة الكهربائية",
+      "example": "Das Elektroauto fährt leise."
+    },
+    {
+      "id": "b1_ladesaeule",
+      "article": "die",
+      "de": "Ladesäule",
+      "ar": "محطة الشحن",
+      "example": "Die Ladesäule ist neben dem Parkplatz."
+    },
+    {
+      "id": "b1_carsharing",
+      "article": "das",
+      "de": "Carsharing",
+      "ar": "مشاركة السيارات",
+      "example": "Carsharing spart Platz."
+    },
+    {
+      "id": "b1_pfand",
+      "article": "das",
+      "de": "Pfand",
+      "ar": "التأمين على العبوة",
+      "example": "Auf der Flasche ist Pfand."
+    },
+    {
+      "id": "b1_mehrweg",
+      "article": "der",
+      "de": "Mehrweg",
+      "ar": "إعادة الاستخدام",
+      "example": "Ich kaufe Mehrwegflaschen."
+    },
+    {
+      "id": "b1_einweg",
+      "article": "der",
+      "de": "Einweg",
+      "ar": "الاستخدام مرة واحدة",
+      "example": "Einwegbecher sind schlecht."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passiv mit Modalverben (muss ... werden)",
+      "explain_ar": "بنحط الـ Modalverb في المكان التاني، والـ Partizip II + werden في الآخر. مثلا: Der Müll muss getrennt werden. الـ Modalverb بيتصرف زي المعتاد.",
+      "table": [
+        [
+          "الفعل المساعد",
+          "الشكل",
+          "مثال"
+        ],
+        [
+          "muss",
+          "... werden",
+          "Der Müll muss getrennt werden."
+        ],
+        [
+          "kann",
+          "... werden",
+          "Die Flasche kann recycelt werden."
+        ],
+        [
+          "soll",
+          "... werden",
+          "Plastiktüten sollen verboten werden."
+        ],
+        [
+          "darf",
+          "... werden",
+          "Das Papier darf nicht verbrannt werden."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Die Verpackung kann reduziert werden.",
+          "ar": "التغليف يتقلل."
+        },
+        {
+          "de": "Strom muss gespart werden.",
+          "ar": "لازم الكهرباء تتوفر."
+        }
+      ],
+      "tip_ar": "الـ Modalverb بيتصرف عادي، والجزء الأخير هو werden مع الـ Partizip II."
+    },
+    {
+      "title": "Relativpronomen was و in dem",
+      "explain_ar": "was بتيجي بعد alles وnichts وetwas وdas لما نقول 'الحاجة اللي'. ولو بنتكلم عن مكان بنستخدم in dem أو in der بعد الاسم.",
+      "table": [
+        [
+          "الكلمة",
+          "متى نستخدمها",
+          "مثال"
+        ],
+        [
+          "was",
+          "بعد alles / nichts / etwas",
+          "Das ist alles, was ich weiß."
+        ],
+        [
+          "das / die / der",
+          "بعد اسم محدد",
+          "Das Problem, das wir lösen müssen."
+        ],
+        [
+          "in dem / in der",
+          "عن مكان",
+          "Das ist das Dorf, in dem ich geboren bin."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Das ist etwas, was mich interessiert.",
+          "ar": "دي حاجة تهمني."
+        }
+      ],
+      "tip_ar": "لو الكلمة اللي قبلها اسم محدد، استخدم der أو das أو die. لو alles أو nichts، استخدم was."
+    }
+  ],
+  "reading": {
+    "title": "Mein Beitrag zum Umweltschutz",
+    "text": "Ich versuche, weniger Müll zu produzieren. Der Müll muss getrennt werden, und Plastiktüten sollen verboten werden. Ich nehme eine Tasche mit, wenn ich einkaufe. Das ist eine kleine Sache, die viel bewirkt. Die Luft in unserer Stadt wird leider immer schlechter.",
+    "questions": [
+      {
+        "q": "Was macht die Person beim Einkaufen?",
+        "options": [
+          "Sie kauft Plastiktüten.",
+          "Sie nimmt eine Tasche mit.",
+          "Sie kauft nichts."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Was soll verboten werden?",
+        "options": [
+          "Mülltrennung",
+          "Autos",
+          "Plastiktüten"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie ist die Luft?",
+        "options": [
+          "schlechter",
+          "besser",
+          "sauber"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Der Müll ___ getrennt werden.",
+      "options": [
+        "muss",
+        "hat",
+        "wird"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Plastiktüten sollten schon längst verboten werden.",
+      "options": [
+        "soll",
+        "sollten",
+        "sollte"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das ist das Problem, ___ wir lösen müssen.",
+      "options": [
+        "was",
+        "wo",
+        "das"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Das ist alles, ___ ich weiß.",
+      "options": [
+        "was",
+        "das",
+        "wo"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das ist das Dorf, ___ ich geboren bin.",
+      "options": [
+        "in der",
+        "in dem",
+        "in das"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Luft ___ durch den Verkehr verschmutzt.",
+      "options": [
+        "wurde",
+        "werden",
+        "wird"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mehr Bäume sollen ___ werden.",
+      "options": [
+        "gepflanzt",
+        "pflanzen",
+        "pflanzt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Solarenergie ist eine Energie, ___ immer wichtiger wird.",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Klima ___ sich in den letzten Jahren stark verändert.",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir müssen ___ Energie sparen.",
+      "options": [
+        "wenig",
+        "weniger",
+        "weniges"
+      ],
+      "answer": 1
+    }
+  ]
+}

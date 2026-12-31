@@ -1,0 +1,520 @@
+{
+  "id": "b1_mobilitaet",
+  "level": "B1",
+  "title": "Mobilität und Verkehr",
+  "source": "original",
+  "lessons": [
+    "Unterwegs zur Arbeit",
+    "Verkehrsregeln und Stau",
+    "Öffentliche Verkehrsmittel"
+  ],
+  "words": [
+    {
+      "id": "b1_mobilitaet",
+      "article": "die",
+      "de": "Mobilität",
+      "ar": "التنقل",
+      "example": "Mobilität ist wichtig für die Arbeit."
+    },
+    {
+      "id": "b1_kreisverkehr",
+      "article": "der",
+      "de": "Kreisverkehr",
+      "ar": "الدوار",
+      "example": "Der Kreisverkehr ist neu."
+    },
+    {
+      "id": "b1_pendler",
+      "article": "der",
+      "de": "Pendler",
+      "ar": "المسافر يوميًا للشغل",
+      "example": "Die Pendler fahren früh los."
+    },
+    {
+      "id": "b1_parken",
+      "de": "parken",
+      "ar": "يركن",
+      "example": "Ich parke vor dem Haus."
+    },
+    {
+      "id": "b1_parkhaus",
+      "article": "das",
+      "de": "Parkhaus",
+      "ar": "الجراج",
+      "example": "Das Parkhaus ist teuer."
+    },
+    {
+      "id": "b1_tankstelle",
+      "article": "die",
+      "de": "Tankstelle",
+      "ar": "محطة البنزين",
+      "example": "Die Tankstelle ist geöffnet."
+    },
+    {
+      "id": "b1_tanken",
+      "de": "tanken",
+      "ar": "يملأ بنزين",
+      "example": "Ich tanke am Morgen."
+    },
+    {
+      "id": "b1_benzin",
+      "article": "das",
+      "de": "Benzin",
+      "ar": "البنزين",
+      "example": "Das Benzin ist teurer geworden."
+    },
+    {
+      "id": "b1_diesel",
+      "article": "der",
+      "de": "Diesel",
+      "ar": "الديزل",
+      "example": "Diesel ist billiger als Benzin."
+    },
+    {
+      "id": "b1_motor",
+      "article": "der",
+      "de": "Motor",
+      "ar": "المحرك",
+      "example": "Der Motor ist sehr leise."
+    },
+    {
+      "id": "b1_reifen",
+      "article": "der",
+      "de": "Reifen",
+      "ar": "الإطار",
+      "example": "Die Reifen sind abgefahren."
+    },
+    {
+      "id": "b1_fahrschule",
+      "article": "die",
+      "de": "Fahrschule",
+      "ar": "مدرسة تعليم القيادة",
+      "example": "Er geht in die Fahrschule."
+    },
+    {
+      "id": "b1_unfall",
+      "article": "der",
+      "de": "Unfall",
+      "ar": "الحادث",
+      "example": "Der Unfall war schlimm."
+    },
+    {
+      "id": "b1_panne",
+      "article": "die",
+      "de": "Panne",
+      "ar": "العطل",
+      "example": "Die Panne war am Morgen."
+    },
+    {
+      "id": "b1_roller",
+      "article": "der",
+      "de": "Roller",
+      "ar": "الاسكوتر",
+      "example": "Mit dem Roller bin ich schnell."
+    },
+    {
+      "id": "b1_mitfahrgelegenheit",
+      "article": "die",
+      "de": "Mitfahrgelegenheit",
+      "ar": "رحلة مشتركة",
+      "example": "Die Mitfahrgelegenheit spart Geld."
+    },
+    {
+      "id": "b1_faehre",
+      "article": "die",
+      "de": "Fähre",
+      "ar": "المعدية / العبّارة",
+      "example": "Die Fähre fährt über den Fluss."
+    },
+    {
+      "id": "b1_route",
+      "article": "die",
+      "de": "Route",
+      "ar": "المسار",
+      "example": "Die Route ist schön."
+    },
+    {
+      "id": "b1_umweg",
+      "article": "der",
+      "de": "Umweg",
+      "ar": "الطريق الملتف",
+      "example": "Der Umweg dauert länger."
+    },
+    {
+      "id": "b1_tempolimit",
+      "article": "das",
+      "de": "Tempolimit",
+      "ar": "حد السرعة",
+      "example": "Das Tempolimit ist 50."
+    },
+    {
+      "id": "b1_verkehrsregel",
+      "article": "die",
+      "de": "Verkehrsregel",
+      "ar": "قاعدة المرور",
+      "example": "Die Verkehrsregeln muss man kennen."
+    },
+    {
+      "id": "b1_verkehrsschild",
+      "article": "das",
+      "de": "Verkehrsschild",
+      "ar": "لافتة المرور",
+      "example": "Das Verkehrsschild ist gelb."
+    },
+    {
+      "id": "b1_vorfahrt",
+      "article": "die",
+      "de": "Vorfahrt",
+      "ar": "الأولوية في المرور",
+      "example": "Ich habe Vorfahrt."
+    },
+    {
+      "id": "b1_baustelle",
+      "article": "die",
+      "de": "Baustelle",
+      "ar": "موقع البناء",
+      "example": "Die Baustelle blockiert die Straße."
+    },
+    {
+      "id": "b1_sperren",
+      "de": "sperren",
+      "ar": "يقفل",
+      "example": "Die Straße wird gesperrt."
+    },
+    {
+      "id": "b1_umleitung",
+      "article": "die",
+      "de": "Umleitung",
+      "ar": "التحويلة",
+      "example": "Es gibt eine Umleitung."
+    },
+    {
+      "id": "b1_verkehrsmittel",
+      "article": "das",
+      "de": "Verkehrsmittel",
+      "ar": "وسيلة المواصلات",
+      "example": "Das Fahrrad ist ein gutes Verkehrsmittel."
+    },
+    {
+      "id": "b1_oeffentlich",
+      "de": "öffentlich",
+      "ar": "عام (مواصلات)",
+      "example": "Der öffentliche Verkehr ist günstig."
+    },
+    {
+      "id": "b1_nahverkehr",
+      "article": "der",
+      "de": "Nahverkehr",
+      "ar": "المواصلات القريبة",
+      "example": "Der Nahverkehr funktioniert gut."
+    },
+    {
+      "id": "b1_fernverkehr",
+      "article": "der",
+      "de": "Fernverkehr",
+      "ar": "المواصلات بين المدن",
+      "example": "Der Fernverkehr ist schnell."
+    },
+    {
+      "id": "b1_schienenverkehr",
+      "article": "der",
+      "de": "Schienenverkehr",
+      "ar": "مواصلات السكك الحديدية",
+      "example": "Der Schienenverkehr wird ausgebaut."
+    },
+    {
+      "id": "b1_radfahrer",
+      "article": "der",
+      "de": "Radfahrer",
+      "ar": "راكب العجلة",
+      "example": "Der Radfahrer muss vorsichtig sein."
+    },
+    {
+      "id": "b1_fussgaengerzone",
+      "article": "die",
+      "de": "Fußgängerzone",
+      "ar": "منطقة المشاة",
+      "example": "Die Fußgängerzone ist sehr schön."
+    },
+    {
+      "id": "b1_zebrastreifen",
+      "article": "der",
+      "de": "Zebrastreifen",
+      "ar": "الممر الزيبرا",
+      "example": "Am Zebrastreifen muss man halten."
+    },
+    {
+      "id": "b1_s_bahn",
+      "article": "die",
+      "de": "S-Bahn",
+      "ar": "القطار الضاحوي",
+      "example": "Die S-Bahn hält am Bahnhof."
+    },
+    {
+      "id": "b1_verkehrsstau",
+      "article": "der",
+      "de": "Verkehrsstau",
+      "ar": "الزحمة المرورية",
+      "example": "Der Verkehrsstau dauert zwei Stunden."
+    },
+    {
+      "id": "b1_warnblinklicht",
+      "article": "das",
+      "de": "Warnblinklicht",
+      "ar": "لمبات التحذير",
+      "example": "Das Warnblinklicht ist an."
+    },
+    {
+      "id": "b1_lenkrad",
+      "article": "das",
+      "de": "Lenkrad",
+      "ar": "عجلة القيادة",
+      "example": "Das Lenkrad ist sehr glatt."
+    },
+    {
+      "id": "b1_scheibenwischer",
+      "article": "der",
+      "de": "Scheibenwischer",
+      "ar": "المساحات",
+      "example": "Der Scheibenwischer funktioniert nicht."
+    },
+    {
+      "id": "b1_verkehrsunfall",
+      "article": "der",
+      "de": "Verkehrsunfall",
+      "ar": "الحادث المروري",
+      "example": "Der Verkehrsunfall war am Morgen."
+    },
+    {
+      "id": "b1_autoversicherung",
+      "article": "die",
+      "de": "Autoversicherung",
+      "ar": "تأمين السيارة",
+      "example": "Die Autoversicherung ist teuer."
+    },
+    {
+      "id": "b1_zugfahrt",
+      "article": "die",
+      "de": "Zugfahrt",
+      "ar": "رحلة القطار",
+      "example": "Die Zugfahrt dauert vier Stunden."
+    },
+    {
+      "id": "b1_schulbus",
+      "article": "der",
+      "de": "Schulbus",
+      "ar": "أتوبيس المدرسة",
+      "example": "Der Schulbus kommt um sieben."
+    },
+    {
+      "id": "b1_fahrradhelm",
+      "article": "der",
+      "de": "Fahrradhelm",
+      "ar": "خوذة العجلة",
+      "example": "Der Fahrradhelm schützt den Kopf."
+    },
+    {
+      "id": "b1_sicherheitsgurt",
+      "article": "der",
+      "de": "Sicherheitsgurt",
+      "ar": "حزام الأمان",
+      "example": "Der Sicherheitsgurt muss angelegt werden."
+    },
+    {
+      "id": "b1_tiefgarage",
+      "article": "die",
+      "de": "Tiefgarage",
+      "ar": "الجراج تحت الأرض",
+      "example": "Die Tiefgarage ist sehr sauber."
+    },
+    {
+      "id": "b1_verkehrsteilnehmer",
+      "article": "der",
+      "de": "Verkehrsteilnehmer",
+      "ar": "مستخدم الطريق",
+      "example": "Jeder Verkehrsteilnehmer muss aufpassen."
+    },
+    {
+      "id": "b1_parkgebuehr",
+      "article": "die",
+      "de": "Parkgebühr",
+      "ar": "رسوم الركن",
+      "example": "Die Parkgebühr ist hoch."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verben und Ausdrücke mit Präposition (bestehen aus، abhängen von، gehören zu)",
+      "explain_ar": "بعض الأفعال بتاخد حرف جر معين: bestehen aus = يتكون من، abhängen von = يعتمد على، gehören zu = ينتمي لـ. الحرف بيتحط قبل الاسم والحالة بتتحدد من الحرف.",
+      "table": [
+        [
+          "الفعل",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "bestehen aus",
+          "aus + Dativ",
+          "Der Weg besteht aus zwei Teilen."
+        ],
+        [
+          "abhängen von",
+          "von + Dativ",
+          "Die Fahrt hängt vom Wetter ab."
+        ],
+        [
+          "gehören zu",
+          "zu + Dativ",
+          "Das Fahrrad gehört zu meinem Bruder."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Der Zug besteht aus zehn Wagen.",
+          "ar": "القطر بيتكون من عشر عربيات."
+        }
+      ],
+      "tip_ar": "الاسم بعد الحرف بياخد Dativ دايمًا."
+    },
+    {
+      "title": "damit (عشان) للتعبير عن الهدف",
+      "explain_ar": "damit بتعبر عن هدف، وبنستخدمها لما الفاعل بيكون مختلف أو عشان نبقى واضحين. بعدها الفعل بيروح لآخر الجملة الفرعية.",
+      "examples": [
+        {
+          "de": "Ich nehme den Bus, damit ich Zeit spare.",
+          "ar": "باخد الأوتوبيس عشان أوفّر وقت."
+        },
+        {
+          "de": "Er fährt mit dem Rad, damit er fit bleibt.",
+          "ar": "هو بيركب العجلة عشان يفضل لياقة."
+        }
+      ],
+      "tip_ar": "damit بتتكتب مع فاصلة، والفعل بيروح في الآخر."
+    }
+  ],
+  "reading": {
+    "title": "Mein Weg zur Arbeit",
+    "text": "Mein Weg zur Arbeit besteht aus zwei Teilen. Zuerst fahre ich mit dem Bus, damit ich nicht im Stau stehe. Danach nehme ich das Fahrrad. Der Weg hängt vom Wetter ab, aber meistens ist er angenehm. Manchmal gibt es Verspätungen, weil die Straße gesperrt ist.",
+    "questions": [
+      {
+        "q": "Wie fährt die Person zuerst?",
+        "options": [
+          "mit dem Fahrrad",
+          "zu Fuß",
+          "mit dem Bus"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Warum nimmt sie den Bus?",
+        "options": [
+          "damit sie nicht im Stau steht",
+          "weil er billig ist",
+          "weil sie müde ist"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Warum gibt es manchmal Verspätungen?",
+        "options": [
+          "wegen des Wetters",
+          "weil die Straße gesperrt ist",
+          "weil der Bus kaputt ist"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Das Haus besteht ___ Holz.",
+      "options": [
+        "aus",
+        "von",
+        "zu"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das hängt ___ dem Wetter ab.",
+      "options": [
+        "an",
+        "von",
+        "mit"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Das Auto gehört ___ meinem Bruder.",
+      "options": [
+        "zu",
+        "mit",
+        "meinem"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich nehme den Bus, ___ ich Zeit spare.",
+      "options": [
+        "damit",
+        "um",
+        "wenn"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er fährt mit dem Rad, ___ er fit bleibt.",
+      "options": [
+        "obwohl",
+        "damit",
+        "um"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Zug hat ___ zehn Minuten Verspätung.",
+      "options": [
+        "zehnten",
+        "zehnte",
+        "zehn"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Straße ___ gesperrt, weil die Baustelle ist.",
+      "options": [
+        "ist",
+        "hat",
+        "wird"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir müssen ___ Parkplatz suchen.",
+      "options": [
+        "ein",
+        "einen",
+        "eines"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Verkehr in der Stadt ___ jeden Tag schlimmer.",
+      "options": [
+        "werde",
+        "wurdet",
+        "wird"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ ich mit dem Auto fahre, brauche ich Benzin.",
+      "options": [
+        "Dass",
+        "Wenn",
+        "Ob"
+      ],
+      "answer": 1
+    }
+  ]
+}

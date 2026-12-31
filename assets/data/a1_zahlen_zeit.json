@@ -1,0 +1,403 @@
+{
+  "id": "a1_zahlen_zeit",
+  "level": "A1",
+  "title": "Zahlen und Zeit",
+  "source": "original",
+  "lessons": [
+    "Zahlen von eins bis zehn",
+    "Wochentage",
+    "Wie spät ist es?"
+  ],
+  "words": [
+    {
+      "id": "a1_eins",
+      "de": "eins",
+      "ar": "واحد",
+      "example": "Ich habe eins."
+    },
+    {
+      "id": "a1_zwei",
+      "de": "zwei",
+      "ar": "اثنان",
+      "example": "Ich habe zwei Katzen."
+    },
+    {
+      "id": "a1_drei",
+      "de": "drei",
+      "ar": "ثلاثة",
+      "example": "Es ist drei Uhr."
+    },
+    {
+      "id": "a1_fuenf",
+      "de": "fünf",
+      "ar": "خمسة",
+      "example": "Ich habe fünf Bücher."
+    },
+    {
+      "id": "a1_zehn",
+      "de": "zehn",
+      "ar": "عشرة",
+      "example": "Der Kurs dauert zehn Minuten."
+    },
+    {
+      "id": "a1_zeit",
+      "article": "die",
+      "de": "Zeit",
+      "ar": "الوقت",
+      "example": "Hast du Zeit?"
+    },
+    {
+      "id": "a1_heute",
+      "de": "heute",
+      "ar": "اليوم",
+      "example": "Heute ist Montag."
+    },
+    {
+      "id": "a1_montag",
+      "article": "der",
+      "de": "Montag",
+      "ar": "يوم الاثنين",
+      "example": "Am Montag habe ich Deutschkurs."
+    },
+    {
+      "id": "a1_morgen",
+      "de": "morgen",
+      "ar": "غداً",
+      "example": "Morgen gehe ich in die Schule."
+    },
+    {
+      "id": "a1_uhr",
+      "article": "die",
+      "de": "Uhr",
+      "ar": "الساعة",
+      "example": "Wie spät ist es? Es ist drei Uhr."
+    },
+    {
+      "id": "a1_null",
+      "de": "null",
+      "ar": "صفر",
+      "example": "Die Zahl ist null."
+    },
+    {
+      "id": "a1_vier",
+      "de": "vier",
+      "ar": "أربعة",
+      "example": "Ich habe vier Bücher."
+    },
+    {
+      "id": "a1_sechs",
+      "de": "sechs",
+      "ar": "ستة",
+      "example": "Es ist sechs Uhr."
+    },
+    {
+      "id": "a1_sieben",
+      "de": "sieben",
+      "ar": "سبعة",
+      "example": "Sieben und drei ist zehn."
+    },
+    {
+      "id": "a1_acht",
+      "de": "acht",
+      "ar": "ثمانية",
+      "example": "Ich habe acht Euro."
+    },
+    {
+      "id": "a1_neun",
+      "de": "neun",
+      "ar": "تسعة",
+      "example": "Er ist neun Jahre alt."
+    },
+    {
+      "id": "a1_elf",
+      "de": "elf",
+      "ar": "أحد عشر",
+      "example": "Das Konzert beginnt um elf Uhr."
+    },
+    {
+      "id": "a1_zwolf",
+      "de": "zwölf",
+      "ar": "اثنا عشر",
+      "example": "Es ist zwölf Uhr."
+    },
+    {
+      "id": "a1_zwanzig",
+      "de": "zwanzig",
+      "ar": "عشرين",
+      "example": "Ich bin zwanzig Jahre alt."
+    },
+    {
+      "id": "a1_hundert",
+      "de": "hundert",
+      "ar": "مية",
+      "example": "Das kostet hundert Euro."
+    },
+    {
+      "id": "a1_tag",
+      "article": "der",
+      "de": "Tag",
+      "ar": "اليوم",
+      "example": "Ein Tag hat vierundzwanzig Stunden."
+    },
+    {
+      "id": "a1_woche",
+      "article": "die",
+      "de": "Woche",
+      "ar": "الأسبوع",
+      "example": "Eine Woche hat sieben Tage."
+    },
+    {
+      "id": "a1_monat",
+      "article": "der",
+      "de": "Monat",
+      "ar": "الشهر",
+      "example": "Ein Jahr hat zwölf Monate."
+    },
+    {
+      "id": "a1_sonntag",
+      "article": "der",
+      "de": "Sonntag",
+      "ar": "الأحد",
+      "example": "Am Sonntag arbeite ich nicht."
+    },
+    {
+      "id": "a1_dienstag",
+      "article": "der",
+      "de": "Dienstag",
+      "ar": "الثلاثاء",
+      "example": "Am Dienstag habe ich Deutsch."
+    },
+    {
+      "id": "a1_mittwoch",
+      "article": "der",
+      "de": "Mittwoch",
+      "ar": "الأربعاء",
+      "example": "Am Mittwoch ist es warm."
+    },
+    {
+      "id": "a1_donnerstag",
+      "article": "der",
+      "de": "Donnerstag",
+      "ar": "الخميس",
+      "example": "Am Donnerstag lerne ich."
+    },
+    {
+      "id": "a1_freitag",
+      "article": "der",
+      "de": "Freitag",
+      "ar": "الجمعة",
+      "example": "Am Freitag gehe ich ins Kino."
+    },
+    {
+      "id": "a1_samstag",
+      "article": "der",
+      "de": "Samstag",
+      "ar": "السبت",
+      "example": "Am Samstag besuche ich Freunde."
+    },
+    {
+      "id": "a1_minute",
+      "article": "die",
+      "de": "Minute",
+      "ar": "الدقيقة",
+      "example": "Der Bus kommt in fünf Minuten."
+    },
+    {
+      "id": "a1_mittag",
+      "article": "das",
+      "de": "Mittag",
+      "ar": "الظهر",
+      "example": "Am Mittag esse ich Reis."
+    },
+    {
+      "id": "a1_spat",
+      "de": "spät",
+      "ar": "متأخر",
+      "example": "Es ist schon spät."
+    },
+    {
+      "id": "a1_siebzehn",
+      "de": "siebzehn",
+      "ar": "سبعتاشر",
+      "example": "Das kostet siebzehn Euro."
+    },
+    {
+      "id": "a1_achtzehn",
+      "de": "achtzehn",
+      "ar": "ثمانتاشر",
+      "example": "Ich bin achtzehn Jahre alt."
+    },
+    {
+      "id": "a1_dreissig",
+      "de": "dreißig",
+      "ar": "تلاتين",
+      "example": "Mein Onkel ist dreißig."
+    },
+    {
+      "id": "a1_vierzig",
+      "de": "vierzig",
+      "ar": "أربعين",
+      "example": "Mein Vater ist vierzig."
+    },
+    {
+      "id": "a1_tausend",
+      "de": "tausend",
+      "ar": "ألف",
+      "example": "Das Auto kostet tausend Euro."
+    },
+    {
+      "id": "a1_halb",
+      "de": "halb",
+      "ar": "نص",
+      "example": "Es ist halb zwei."
+    },
+    {
+      "id": "a1_gestern",
+      "de": "gestern",
+      "ar": "إمبارح",
+      "example": "Gestern war ich zu Hause."
+    },
+    {
+      "id": "a1_ubermorgen",
+      "de": "übermorgen",
+      "ar": "بعد بكرة",
+      "example": "Übermorgen habe ich Zeit."
+    },
+    {
+      "id": "a1_jetzt",
+      "de": "jetzt",
+      "ar": "دلوقتي",
+      "example": "Ich lerne jetzt."
+    },
+    {
+      "id": "a1_januar",
+      "article": "der",
+      "de": "Januar",
+      "ar": "يناير",
+      "example": "Im Januar ist es kalt."
+    },
+    {
+      "id": "a1_juli",
+      "article": "der",
+      "de": "Juli",
+      "ar": "يوليو",
+      "example": "Im Juli ist es sehr heiß."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Am + Wochentag",
+      "note_ar": "عشان تقول «يوم كذا» بتبدأ بـ am، والكلمة نفسها بتفضل بنفس الشكل: der Montag ← am Montag.",
+      "examples": [
+        "am Montag",
+        "am Dienstag"
+      ]
+    },
+    {
+      "title": "Die Uhrzeit",
+      "note_ar": "بتقول Es ist ثم الساعة ثم Uhr. للساعة الكاملة فقط.",
+      "examples": [
+        "Es ist eins Uhr.",
+        "Es ist zehn Uhr."
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Mein Wochenplan",
+    "text": "Heute ist Montag. Am Montag habe ich um zehn Uhr Deutschkurs. Am Dienstag habe ich keine Zeit. Morgen besuche ich meine Schwester. Ich habe zwei Katzen und drei Fische.",
+    "questions": [
+      {
+        "q": "Was ist am Montag um zehn Uhr?",
+        "options": [
+          "Schule",
+          "Deutschkurs",
+          "Arbeit"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie viele Katzen hat die Person?",
+        "options": [
+          "eins",
+          "drei",
+          "zwei"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Drei plus zwei ist:",
+      "options": [
+        "fünf",
+        "vier",
+        "zehn"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Heute ist Montag. Morgen ist:",
+      "options": [
+        "Sonntag",
+        "Dienstag",
+        "Montag"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Es ist zehn ___.",
+      "options": [
+        "Zeit",
+        "heute",
+        "Uhr"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Eine Woche hat ___ Tage.",
+      "options": [
+        "sieben",
+        "sechs",
+        "acht"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ein Jahr hat zwölf ___.",
+      "options": [
+        "Monat",
+        "Monate",
+        "Monats"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Der Tag nach Sonntag ist ___.",
+      "options": [
+        "Samstag",
+        "Mittwoch",
+        "Montag"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Zahl zwischen zehn und zwölf ist ___.",
+      "options": [
+        "elf",
+        "neun",
+        "zwanzig"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Zwei plus zwei ist ___.",
+      "options": [
+        "sechs",
+        "vier",
+        "zwei"
+      ],
+      "answer": 1
+    }
+  ]
+}

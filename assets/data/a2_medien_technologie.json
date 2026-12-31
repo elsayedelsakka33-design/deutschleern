@@ -1,0 +1,528 @@
+{
+  "id": "a2_medien_technologie",
+  "level": "A2",
+  "title": "Medien und Technologie",
+  "source": "original",
+  "lessons": [
+    "Am Handy und Computer",
+    "Im Internet",
+    "Nachrichten und Kommunikation"
+  ],
+  "words": [
+    {
+      "id": "a2_internet",
+      "article": "das",
+      "de": "Internet",
+      "ar": "الإنترنت",
+      "example": "Das Internet ist heute schnell."
+    },
+    {
+      "id": "a2_app",
+      "article": "die",
+      "de": "App",
+      "ar": "التطبيق",
+      "example": "Ich lade eine neue App herunter."
+    },
+    {
+      "id": "a2_herunterladen",
+      "de": "herunterladen",
+      "ar": "ينزّل",
+      "example": "Ich lade ein Bild herunter."
+    },
+    {
+      "id": "a2_hochladen",
+      "de": "hochladen",
+      "ar": "يرفع (على النت)",
+      "example": "Ich lade ein Video hoch."
+    },
+    {
+      "id": "a2_video",
+      "article": "das",
+      "de": "Video",
+      "ar": "الفيديو",
+      "example": "Das Video ist sehr lustig."
+    },
+    {
+      "id": "a2_kamera",
+      "article": "die",
+      "de": "Kamera",
+      "ar": "الكاميرا",
+      "example": "Die Kamera im Handy ist gut."
+    },
+    {
+      "id": "a2_passwort",
+      "article": "das",
+      "de": "Passwort",
+      "ar": "الباسورد",
+      "example": "Mein Passwort ist geheim."
+    },
+    {
+      "id": "a2_benutzername",
+      "article": "der",
+      "de": "Benutzername",
+      "ar": "اسم المستخدم",
+      "example": "Mein Benutzername ist Ali."
+    },
+    {
+      "id": "a2_konto",
+      "article": "das",
+      "de": "Konto",
+      "ar": "الحساب",
+      "example": "Mein Konto ist gesperrt."
+    },
+    {
+      "id": "a2_profil",
+      "article": "das",
+      "de": "Profil",
+      "ar": "البروفايل",
+      "example": "Mein Profil ist öffentlich."
+    },
+    {
+      "id": "a2_bildschirm",
+      "article": "der",
+      "de": "Bildschirm",
+      "ar": "الشاشة",
+      "example": "Der Bildschirm ist sehr groß."
+    },
+    {
+      "id": "a2_tastatur",
+      "article": "die",
+      "de": "Tastatur",
+      "ar": "الكيبورد",
+      "example": "Die Tastatur ist neu."
+    },
+    {
+      "id": "a2_maus",
+      "article": "die",
+      "de": "Maus",
+      "ar": "الماوس",
+      "example": "Die Maus funktioniert nicht."
+    },
+    {
+      "id": "a2_akku",
+      "article": "der",
+      "de": "Akku",
+      "ar": "البطارية",
+      "example": "Der Akku ist fast leer."
+    },
+    {
+      "id": "a2_aufladen",
+      "de": "aufladen",
+      "ar": "يشحن",
+      "example": "Ich lade das Handy auf."
+    },
+    {
+      "id": "a2_ladegeraet",
+      "article": "das",
+      "de": "Ladegerät",
+      "ar": "الشاحن",
+      "example": "Wo ist mein Ladegerät?"
+    },
+    {
+      "id": "a2_wlan",
+      "article": "das",
+      "de": "WLAN",
+      "ar": "الواي فاي",
+      "example": "Das WLAN ist sehr schnell."
+    },
+    {
+      "id": "a2_verbinden",
+      "de": "verbinden",
+      "ar": "يوصّل",
+      "example": "Ich verbinde das Handy mit dem WLAN."
+    },
+    {
+      "id": "a2_speichern",
+      "de": "speichern",
+      "ar": "يحفظ (ملف)",
+      "example": "Ich speichere die Datei."
+    },
+    {
+      "id": "a2_datei",
+      "article": "die",
+      "de": "Datei",
+      "ar": "الملف (ديجيتال)",
+      "example": "Die Datei ist zu groß."
+    },
+    {
+      "id": "a2_loeschen",
+      "de": "löschen",
+      "ar": "يمسح",
+      "example": "Ich lösche die Nachricht."
+    },
+    {
+      "id": "a2_drucken",
+      "de": "drucken",
+      "ar": "يطبع",
+      "example": "Der Drucker druckt das Dokument."
+    },
+    {
+      "id": "a2_drucker",
+      "article": "der",
+      "de": "Drucker",
+      "ar": "الطابعة",
+      "example": "Der Drucker ist kaputt."
+    },
+    {
+      "id": "a2_dokument",
+      "article": "das",
+      "de": "Dokument",
+      "ar": "المستند",
+      "example": "Das Dokument ist auf Deutsch."
+    },
+    {
+      "id": "a2_software",
+      "article": "die",
+      "de": "Software",
+      "ar": "البرنامج (سوفتوير)",
+      "example": "Die Software ist kostenlos."
+    },
+    {
+      "id": "a2_update",
+      "article": "das",
+      "de": "Update",
+      "ar": "التحديث",
+      "example": "Das Update dauert lange."
+    },
+    {
+      "id": "a2_installieren",
+      "de": "installieren",
+      "ar": "يركّب",
+      "example": "Ich installiere das Programm."
+    },
+    {
+      "id": "a2_programm",
+      "article": "das",
+      "de": "Programm",
+      "ar": "البرنامج",
+      "example": "Das Programm ist neu."
+    },
+    {
+      "id": "a2_surfen",
+      "de": "surfen",
+      "ar": "يتصفح النت",
+      "example": "Ich surfe gern im Internet."
+    },
+    {
+      "id": "a2_webseite",
+      "article": "die",
+      "de": "Webseite",
+      "ar": "الموقع",
+      "example": "Die Webseite ist sehr gut."
+    },
+    {
+      "id": "a2_beitrag",
+      "article": "der",
+      "de": "Beitrag",
+      "ar": "المنشور",
+      "example": "Der Beitrag ist sehr interessant."
+    },
+    {
+      "id": "a2_kommentieren",
+      "de": "kommentieren",
+      "ar": "يعلّق",
+      "example": "Ich kommentiere das Foto."
+    },
+    {
+      "id": "a2_teilen",
+      "de": "teilen",
+      "ar": "يشارك",
+      "example": "Ich teile den Link mit meinen Freunden."
+    },
+    {
+      "id": "a2_link",
+      "article": "der",
+      "de": "Link",
+      "ar": "الرابط",
+      "example": "Der Link ist kaputt."
+    },
+    {
+      "id": "a2_anruf",
+      "article": "der",
+      "de": "Anruf",
+      "ar": "المكالمة (التليفوني)",
+      "example": "Ich habe einen Anruf bekommen."
+    },
+    {
+      "id": "a2_gespraech",
+      "article": "das",
+      "de": "Gespräch",
+      "ar": "الحديث / المحادثة",
+      "example": "Das Gespräch dauert lange."
+    },
+    {
+      "id": "a2_kommunikation",
+      "article": "die",
+      "de": "Kommunikation",
+      "ar": "التواصل",
+      "example": "Gute Kommunikation ist wichtig."
+    },
+    {
+      "id": "a2_empfaenger",
+      "article": "der",
+      "de": "Empfänger",
+      "ar": "المستلم",
+      "example": "Der Empfänger liest die Mail."
+    },
+    {
+      "id": "a2_antworten",
+      "de": "antworten",
+      "ar": "يرد",
+      "example": "Ich antworte auf die E-Mail."
+    },
+    {
+      "id": "a2_chatten",
+      "de": "chatten",
+      "ar": "يتكلم على الشات",
+      "example": "Ich chatte mit meiner Schwester."
+    },
+    {
+      "id": "a2_smartphone",
+      "article": "das",
+      "de": "Smartphone",
+      "ar": "الموبايل الذكي",
+      "example": "Mein Smartphone ist neu."
+    },
+    {
+      "id": "a2_netz",
+      "article": "das",
+      "de": "Netz",
+      "ar": "الشبكة (النت)",
+      "example": "Das Netz ist heute langsam."
+    },
+    {
+      "id": "a2_nutzer",
+      "article": "der",
+      "de": "Nutzer",
+      "ar": "المستخدم",
+      "example": "Viele Nutzer lesen diese Webseite."
+    },
+    {
+      "id": "a2_tablet",
+      "article": "das",
+      "de": "Tablet",
+      "ar": "التابلت",
+      "example": "Mein Tablet ist leicht."
+    },
+    {
+      "id": "a2_kabel",
+      "article": "das",
+      "de": "Kabel",
+      "ar": "الكابل",
+      "example": "Ich brauche ein neues Kabel."
+    },
+    {
+      "id": "a2_sprachnachricht",
+      "article": "die",
+      "de": "Sprachnachricht",
+      "ar": "الرسالة الصوتية",
+      "example": "Er schickt mir eine Sprachnachricht."
+    },
+    {
+      "id": "a2_bluetooth",
+      "article": "das",
+      "de": "Bluetooth",
+      "ar": "البلوتوث",
+      "example": "Das Bluetooth funktioniert nicht."
+    },
+    {
+      "id": "a2_standort",
+      "article": "der",
+      "de": "Standort",
+      "ar": "الموقع (الجغرافي)",
+      "example": "Mein Standort ist im Handy aktiv."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verben mit Präpositionen (schreiben an، antworten auf، chatten mit)",
+      "explain_ar": "فيه أفعال بتاخد حرف جر معين، والحرف ده جزء من الفعل. كل حرف بياخد حالة معينة بعده.",
+      "table": [
+        [
+          "الفعل",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "schreiben an",
+          "an + Akkusativ",
+          "Ich schreibe an meinen Freund."
+        ],
+        [
+          "antworten auf",
+          "auf + Akkusativ",
+          "Ich antworte auf die E-Mail."
+        ],
+        [
+          "sich informieren über",
+          "über + Akkusativ",
+          "Ich informiere mich über das Wetter."
+        ],
+        [
+          "chatten mit",
+          "mit + Dativ",
+          "Ich chatte mit meiner Schwester."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Er schreibt eine Nachricht an seine Kollegen.",
+          "ar": "هو بيكتب رسالة لزملائه."
+        },
+        {
+          "de": "Sie antwortet auf meine Frage.",
+          "ar": "هي بتجاوب على سؤالي."
+        }
+      ],
+      "tip_ar": "احفظ الفعل مع حرف الجر بتاعه كأنه كلمة واحدة."
+    },
+    {
+      "title": "حروف الجر في الحياة الرقمية (mit، per، im، über)",
+      "explain_ar": "بنستخدم mit مع الأدوات (mit dem Handy)، وper مع وسيلة الإرسال (per E-Mail)، وim مع الأماكن الافتراضية (im Internet)، وüber مع الوسيلة الكلية (über das Internet).",
+      "examples": [
+        {
+          "de": "Ich schreibe mit dem Handy.",
+          "ar": "أنا بكتب بالموبايل."
+        },
+        {
+          "de": "Ich schicke es per E-Mail.",
+          "ar": "أنا بعتّه بالإيميل."
+        },
+        {
+          "de": "Ich suche im Internet.",
+          "ar": "أنا بدوّر في النت."
+        },
+        {
+          "de": "Ich spreche über das Internet mit meiner Familie.",
+          "ar": "أنا بتكلم مع عيلتي على النت."
+        }
+      ],
+      "tip_ar": "mit للأداة، per لوسيلة الإرسال، im للمكان على النت."
+    }
+  ],
+  "reading": {
+    "title": "Mein Tag mit dem Handy",
+    "text": "Ich benutze mein Handy jeden Tag. Morgens lese ich die Nachrichten im Internet. Am Nachmittag schreibe ich E-Mails an meine Kollegen. Abends chatte ich mit meiner Schwester und lade Fotos hoch. Manchmal ist der Akku leer, dann lade ich das Handy auf.",
+    "questions": [
+      {
+        "q": "Wann liest die Person Nachrichten?",
+        "options": [
+          "morgens",
+          "nachmittags",
+          "abends"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "An wen schreibt die Person E-Mails?",
+        "options": [
+          "an die Schwester",
+          "an die Eltern",
+          "an die Kollegen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was passiert, wenn der Akku leer ist?",
+        "options": [
+          "Die Person kauft ein neues Handy.",
+          "Die Person lädt das Handy auf.",
+          "Die Person schaltet das Handy aus."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich schreibe ___ meinen Freund.",
+      "options": [
+        "auf",
+        "an",
+        "über"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich antworte ___ die E-Mail.",
+      "options": [
+        "an",
+        "für",
+        "auf"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich chatte ___ meiner Schwester.",
+      "options": [
+        "mit",
+        "mich",
+        "mir"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich informiere mich ___ das Wetter.",
+      "options": [
+        "für",
+        "über",
+        "auf"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich schicke es ___ E-Mail.",
+      "options": [
+        "mit",
+        "bei",
+        "per"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Akku ist fast ___.",
+      "options": [
+        "leeren",
+        "leere",
+        "leer"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich lade das Handy ___.",
+      "options": [
+        "ab",
+        "auf",
+        "an"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Datei ist zu ___.",
+      "options": [
+        "große",
+        "größer",
+        "groß"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ die Nachricht.",
+      "options": [
+        "lösche",
+        "löscht",
+        "löschen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Drucker ___ das Dokument.",
+      "options": [
+        "drucke",
+        "druckt",
+        "drucken"
+      ],
+      "answer": 1
+    }
+  ]
+}

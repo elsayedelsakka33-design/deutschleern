@@ -1,0 +1,244 @@
+{
+  "vorstellung": [
+    {
+      "title": "Verben mit ich und du",
+      "explain_ar": "كل فاعل ليه نهاية مختلفة للفعل. مع ich غالبًا بتكون -e، ومع du بتكون -st أو -t. الأحسن تحفظ الفعل مع الفاعل مع بعض.",
+      "table": [["", "heißen", "kommen", "wohnen"], ["ich", "heiße", "komme", "wohne"], ["du", "heißt", "kommst", "wohnst"]],
+      "examples": [
+        {"de": "Ich heiße Anna.", "ar": "اسمي آنا."},
+        {"de": "Woher kommst du?", "ar": "من أين أنت؟"}
+      ],
+      "tip_ar": "بعض الأفعال زي heißen بتنتهي بـ -t بدل -st عشان الصوت يكون أسهل."
+    },
+    {
+      "title": "أسئلة Wie و Woher",
+      "explain_ar": "الكلمة اللي في أول السؤال بتسأل عن حاجة معينة. Wie معناها إزاي أو ما. Woher معناها من أين. وبعدها الفعل بيجي في المكان التاني.",
+      "examples": [
+        {"de": "Wie heißt du?", "ar": "ما اسمك؟"},
+        {"de": "Woher kommst du?", "ar": "من أين أنت؟"}
+      ],
+      "tip_ar": "في السؤال الألماني الفعل لازم يكون في المكان التاني، حتى لو الكلمة الأولى طويلة."
+    }
+  ],
+  "familie": [
+    {
+      "title": "haben و sein",
+      "explain_ar": "haben معناه يملك أو عنده. sein معناه يكون أو هو. دول أهم فعلين في الألماني، ولازم تحفظهم بالكامل.",
+      "table": [["", "haben", "sein"], ["ich", "habe", "bin"], ["du", "hast", "bist"], ["er/sie", "hat", "ist"]],
+      "examples": [
+        {"de": "Ich habe einen Bruder.", "ar": "عندي أخ."},
+        {"de": "Ich bin müde.", "ar": "أنا تعبان."}
+      ],
+      "tip_ar": "استخدم haben للملكية زي «عندي»، واستخدم sein للحالة زي «أنا تعبان»."
+    },
+    {
+      "title": "الـ Artikel: der، die، das",
+      "explain_ar": "كل اسم في الألماني ليه artikel: der للمذكر، die للمؤنث، das للمحايد. مفيش قاعدة سهلة دايمًا، فالأحسن تحفظ الكلمة مع الـ artikel كأنها كلمة واحدة.",
+      "examples": [
+        {"de": "der Vater", "ar": "الأب"},
+        {"de": "die Mutter", "ar": "الأم"},
+        {"de": "das Wasser", "ar": "الماء"}
+      ],
+      "tip_ar": "ماتقولش Vater لوحدها، قول der Vater من الأول."
+    }
+  ],
+  "zahlen_zeit": [
+    {
+      "title": "الأيام مع am",
+      "explain_ar": "عشان تقول «يوم كذا» بتبدأ بـ am، والكلمة بعدها بتفضل زي ما هي.",
+      "examples": [
+        {"de": "am Montag", "ar": "يوم الاثنين"},
+        {"de": "am Dienstag", "ar": "يوم الثلاثاء"}
+      ],
+      "tip_ar": "ماينفعش تقول am heute أو am morgen، لأن الكلمتين دول مش أيام أسبوع."
+    },
+    {
+      "title": "الساعة",
+      "explain_ar": "عشان تقول الساعة كام بتقول Es ist، بعدها الرقم، وبعدها Uhr. الكلام ده للساعة الكاملة بس.",
+      "examples": [
+        {"de": "Es ist drei Uhr.", "ar": "الساعة ثلاثة."},
+        {"de": "Es ist eins Uhr.", "ar": "الساعة واحدة."}
+      ],
+      "tip_ar": "Uhr دايمًا بتيجي بعد الرقم، والرقم «واحد» بيتكتب eins."
+    }
+  ],
+  "einkaufen": [
+    {
+      "title": "الصفة بعد sein",
+      "explain_ar": "لما الصفة تيجي بعد ist أو sind، بنكتبها من غير أي نهاية. ده الجزء السهل.",
+      "examples": [
+        {"de": "Das Brot ist frisch.", "ar": "الخبز طازة."},
+        {"de": "Die Milch ist teuer.", "ar": "الحليب غالي."}
+      ],
+      "tip_ar": "الصفة هنا بتفضل زي ما هي، مش بتتغير حسب الاسم."
+    },
+    {
+      "title": "الـ artikel في الأكل",
+      "explain_ar": "الأكل والمشروبات زي أي اسم، ليها artikel. احفظها معاه.",
+      "examples": [
+        {"de": "das Brot", "ar": "الخبز"},
+        {"de": "die Milch", "ar": "الحليب"},
+        {"de": "der Apfel", "ar": "التفاحة"}
+      ],
+      "tip_ar": "Apfel مذكر رغم إنها فاكهة، فماتقيسش على المعنى، احفظ الـ artikel."
+    }
+  ],
+  "wohnung": [
+    {
+      "title": "in + مكان",
+      "explain_ar": "لما تتكلم عن مكان جوه حاجة، بنستخدم in. ولو الكلمة مذكر أو محايد، in + dem بيتكتبوا im.",
+      "examples": [
+        {"de": "in der Küche", "ar": "في المطبخ"},
+        {"de": "im Zimmer", "ar": "في الغرفة"},
+        {"de": "im Haus", "ar": "في البيت"}
+      ],
+      "tip_ar": "im اختصار لـ in dem، وبيتقال كتير جدًا في الكلام اليومي."
+    }
+  ],
+  "beruf": [
+    {
+      "title": "المهنة من غير artikel",
+      "explain_ar": "لما تقول مهنة شخص بعد ist أو bin، ما بنحطش artikel. ده بيفرق عن الإنجليزي.",
+      "examples": [
+        {"de": "Ich bin Arzt.", "ar": "أنا دكتور."},
+        {"de": "Er ist Lehrer.", "ar": "هو مدرس."}
+      ],
+      "tip_ar": "المؤنث بيتضاف له -in: Lehrer تبقى Lehrerin، وArzt تبقى Ärztin."
+    },
+    {
+      "title": "lernen و machen",
+      "explain_ar": "نفس قاعدة الفعل: مع ich بياخد -e، ومع du بياخد -st.",
+      "table": [["", "lernen", "machen"], ["ich", "lerne", "mache"], ["du", "lernst", "machst"]],
+      "examples": [
+        {"de": "Ich lerne Deutsch.", "ar": "أنا بتعلم ألماني."},
+        {"de": "Was machst du heute?", "ar": "بتعمل إيه النهارده؟"}
+      ],
+      "tip_ar": "machen معناها يعمل، وهي من أكتر الأفعال اللي هتستخدمها."
+    }
+  ],
+  "freizeit": [
+    {
+      "title": "gern",
+      "explain_ar": "عشان تقول إنك بتحب تعمل حاجة، بتحط gern بعد الفعل مباشرة.",
+      "examples": [
+        {"de": "Ich lese gern.", "ar": "أنا بحب أقرأ."},
+        {"de": "Er tanzt gern.", "ar": "هو بيحب يرقص."}
+      ],
+      "tip_ar": "gern ما بتتغيرش، حتى لو الفعل اتغير."
+    },
+    {
+      "title": "الرياضة مع spielen",
+      "explain_ar": "بعد spielen بنقول اسم الرياضة من غير artikel.",
+      "examples": [
+        {"de": "Ich spiele Fußball.", "ar": "أنا بلعب كورة."},
+        {"de": "Wir spielen Tennis.", "ar": "احنا بنلعب تنس."}
+      ],
+      "tip_ar": "ماتقولش den Fußball مع spielen، قول Fußball لوحدها."
+    }
+  ],
+  "farben_wetter": [
+    {
+      "title": "Es ist + الجو",
+      "explain_ar": "لما تتكلم عن الجو بنقول Es ist ثم الصفة. كلمة Es هنا معناها «الجو»، مش حاجة معينة.",
+      "examples": [
+        {"de": "Es ist warm.", "ar": "الجو دافي."},
+        {"de": "Es ist kalt.", "ar": "الجو برد."}
+      ],
+      "tip_ar": "الصفة بتفضل زي ما هي."
+    },
+    {
+      "title": "الألوان بعد ist",
+      "explain_ar": "الألوان زي الصفات، بتتقال بعد ist من غير تغيير.",
+      "examples": [
+        {"de": "Der Himmel ist blau.", "ar": "السما زرقا."},
+        {"de": "Die Banane ist gelb.", "ar": "الموزة صفرا."}
+      ],
+      "tip_ar": "القاعدة دي للكلام بعد ist. لما الصفة تيجي قبل الاسم بتتغير، وده موضوع تاني."
+    }
+  ],
+  "essen_restaurant": [
+    {
+      "title": "möchten (عايز / أحب أطلب)",
+      "explain_ar": "عشان تطلب بأدب بتقول ich möchte. الفعل ده بيتصرف زي أي فعل.",
+      "table": [["", "möchten"], ["ich", "möchte"], ["du", "möchtest"], ["er/sie", "möchte"]],
+      "examples": [
+        {"de": "Ich möchte einen Tee.", "ar": "عايز شاي."},
+        {"de": "Möchtest du Wasser?", "ar": "عايز ميّة؟"}
+      ],
+      "tip_ar": "في المطعم قول ich möchte، ده أدب أكتر من ich will."
+    },
+    {
+      "title": "einen و eine و ein",
+      "explain_ar": "بعد möchte بيتغير الـ artikel حسب الاسم: المذكر einen، المؤنث eine، المحايد ein.",
+      "examples": [
+        {"de": "Ich möchte einen Tee.", "ar": "عايز شاي (مذكر)."},
+        {"de": "Ich möchte eine Suppe.", "ar": "عايز شوربة (مؤنث)."},
+        {"de": "Ich möchte ein Wasser.", "ar": "عايز ميّة (محايد)."}
+      ],
+      "tip_ar": "احفظ الكلمة مع الـ artikel، وهتعرف الشكل الصح من غير ما تفكر."
+    }
+  ],
+  "tagesablauf": [
+    {
+      "title": "الأفعال المنفصلة",
+      "explain_ar": "بعض الأفعال زي aufstehen (يصحى) بتتقسم لجزأين: stehen وauf. في الجملة العادية، stehen بتفضل في مكانها، وauf بتروح لآخر الجملة.",
+      "examples": [
+        {"de": "Ich stehe um sieben Uhr auf.", "ar": "أنا بصحى الساعة سبعة."},
+        {"de": "Er steht früh auf.", "ar": "هو بيصحى بدري."}
+      ],
+      "tip_ar": "لما تحفظ فعل جديد، احفظه مع الجزء التاني زي aufstehen كاملة."
+    },
+    {
+      "title": "um + الساعة",
+      "explain_ar": "عشان تقول الساعة كام في جملة، بتبدأ بـ um.",
+      "examples": [
+        {"de": "um sieben Uhr", "ar": "الساعة سبعة"},
+        {"de": "um zehn Uhr", "ar": "الساعة عشرة"}
+      ],
+      "tip_ar": "um للوقت، أما am فللأيام."
+    }
+  ],
+  "koerper_gesundheit": [
+    {
+      "title": "mein و meine",
+      "explain_ar": "عشان تقول «بتاعي»: mein للمذكر والمحايد، meine للمؤنث. الكلمة اللي بعده بتحدد الشكل، مش الشخص.",
+      "examples": [
+        {"de": "mein Kopf", "ar": "راسي"},
+        {"de": "meine Hand", "ar": "إيدي"},
+        {"de": "mein Bein", "ar": "رجلي"}
+      ],
+      "tip_ar": "Bein محايد فبنقول mein، وHand مؤنث فبنقول meine."
+    },
+    {
+      "title": "wehtun (يوجع)",
+      "explain_ar": "بتتقال كده: Mein Kopf tut weh. الجزء weh بيروح لآخر الجملة، زي الأفعال المنفصلة.",
+      "examples": [
+        {"de": "Mein Kopf tut weh.", "ar": "راسي بتوجعني."},
+        {"de": "Meine Hand tut weh.", "ar": "إيدي بتوجعني."}
+      ],
+      "tip_ar": "الفعل tut هو اللي بيتغير حسب الشخص، أما weh فبتفضل ثابتة."
+    }
+  ],
+  "unterwegs": [
+    {
+      "title": "mit + وسيلة المواصلات",
+      "explain_ar": "بعد mit بنقول dem للمذكر والمحايد، وder للمؤنث.",
+      "examples": [
+        {"de": "mit dem Bus", "ar": "بالأتوبيس (مذكر)"},
+        {"de": "mit dem Auto", "ar": "بالعربية (محايد)"},
+        {"de": "mit der Bahn", "ar": "بالقطر (مؤنث)"}
+      ],
+      "tip_ar": "Bus مذكر، Auto محايد، Bahn مؤنث. احفظ الـ artikel مع كل وسيلة."
+    },
+    {
+      "title": "fahren (يسافر / يقود)",
+      "explain_ar": "الفعل ده بيتغير في du وer: الحرف a بيتحول لـ ä.",
+      "table": [["", "fahren"], ["ich", "fahre"], ["du", "fährst"], ["er/sie", "fährt"]],
+      "examples": [
+        {"de": "Ich fahre nach Kairo.", "ar": "أنا بسافر لكايرو."},
+        {"de": "Er fährt mit dem Bus.", "ar": "هو بيروح بالأتوبيس."}
+      ],
+      "tip_ar": "التغيير ده اسمه تغيير حرف الصوت، وهتشوفه كتير في الألماني."
+    }
+  ]
+}

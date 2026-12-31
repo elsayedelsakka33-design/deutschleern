@@ -1,0 +1,636 @@
+{
+  "id": "b2_identitaet",
+  "level": "B2",
+  "title": "Geschichte und Identität",
+  "source": "original",
+  "lessons": [
+    "Geschichte erleben",
+    "Erinnerung und Aufarbeitung",
+    "Identität und Vielfalt"
+  ],
+  "words": [
+    {
+      "id": "b2_historiker",
+      "article": "der",
+      "de": "Historiker",
+      "ar": "المؤرخ",
+      "example": "Der Historiker untersucht alte Dokumente."
+    },
+    {
+      "id": "b2_historikerin",
+      "article": "die",
+      "de": "Historikerin",
+      "ar": "المؤرخة",
+      "example": "Die Historikerin schreibt ein neues Buch."
+    },
+    {
+      "id": "b2_geschichtsbewusstsein",
+      "article": "das",
+      "de": "Geschichtsbewusstsein",
+      "ar": "الوعي التاريخي",
+      "example": "Das Geschichtsbewusstsein ist wichtig für die Zukunft."
+    },
+    {
+      "id": "b2_erinnerungskultur",
+      "article": "die",
+      "de": "Erinnerungskultur",
+      "ar": "ثقافة الذاكرة",
+      "example": "Die Erinnerungskultur ist in Deutschland sehr präsent."
+    },
+    {
+      "id": "b2_gedenkstaette",
+      "article": "die",
+      "de": "Gedenkstätte",
+      "ar": "موقع تذكاري",
+      "example": "Die Gedenkstätte erinnert an die Opfer."
+    },
+    {
+      "id": "b2_weltkrieg",
+      "article": "der",
+      "de": "Weltkrieg",
+      "ar": "الحرب العالمية",
+      "example": "Der Zweite Weltkrieg endete 1945."
+    },
+    {
+      "id": "b2_wiedervereinigung",
+      "article": "die",
+      "de": "Wiedervereinigung",
+      "ar": "إعادة التوحيد",
+      "example": "Die Wiedervereinigung fand 1990 statt."
+    },
+    {
+      "id": "b2_teilung",
+      "article": "die",
+      "de": "Teilung",
+      "ar": "التقسيم",
+      "example": "Die Teilung des Landes dauerte Jahrzehnte."
+    },
+    {
+      "id": "b2_nachkriegszeit",
+      "article": "die",
+      "de": "Nachkriegszeit",
+      "ar": "فترة ما بعد الحرب",
+      "example": "Die Nachkriegszeit war hart für viele Familien."
+    },
+    {
+      "id": "b2_diktatur",
+      "article": "die",
+      "de": "Diktatur",
+      "ar": "الدكتاتورية",
+      "example": "Die Diktatur unterdrückte die Meinungsfreiheit."
+    },
+    {
+      "id": "b2_revolution",
+      "article": "die",
+      "de": "Revolution",
+      "ar": "الثورة",
+      "example": "Die Revolution veränderte das Land grundlegend."
+    },
+    {
+      "id": "b2_aufstand",
+      "article": "der",
+      "de": "Aufstand",
+      "ar": "الانتفاضة",
+      "example": "Der Aufstand wurde niedergeschlagen."
+    },
+    {
+      "id": "b2_befreiung",
+      "article": "die",
+      "de": "Befreiung",
+      "ar": "التحرير",
+      "example": "Die Befreiung wurde mit Freude gefeiert."
+    },
+    {
+      "id": "b2_besatzung",
+      "article": "die",
+      "de": "Besatzung",
+      "ar": "الاحتلال",
+      "example": "Die Besatzung dauerte mehrere Jahre."
+    },
+    {
+      "id": "b2_vergangenheitsbewaeltigung",
+      "article": "die",
+      "de": "Vergangenheitsbewältigung",
+      "ar": "معالجة الماضي",
+      "example": "Die Vergangenheitsbewältigung ist ein langer Prozess."
+    },
+    {
+      "id": "b2_zeitzeuge",
+      "article": "der",
+      "de": "Zeitzeuge",
+      "ar": "شاهد عيان على الأحداث",
+      "example": "Der Zeitzeuge erzählte seine Geschichte in der Schule."
+    },
+    {
+      "id": "b2_zeitzeugin",
+      "article": "die",
+      "de": "Zeitzeugin",
+      "ar": "شاهدة العيان",
+      "example": "Die Zeitzeugin berichtet von ihrer Kindheit."
+    },
+    {
+      "id": "b2_archiv",
+      "article": "das",
+      "de": "Archiv",
+      "ar": "الأرشيف",
+      "example": "Das Archiv enthält alte Zeitungen."
+    },
+    {
+      "id": "b2_chronik",
+      "article": "die",
+      "de": "Chronik",
+      "ar": "السجل التاريخي",
+      "example": "Die Chronik der Stadt wurde neu veröffentlicht."
+    },
+    {
+      "id": "b2_mittelalter",
+      "article": "das",
+      "de": "Mittelalter",
+      "ar": "العصور الوسطى",
+      "example": "Im Mittelalter entstanden viele Städte."
+    },
+    {
+      "id": "b2_aufklaerung",
+      "article": "die",
+      "de": "Aufklärung",
+      "ar": "عصر التنوير",
+      "example": "Die Aufklärung betonte die Vernunft."
+    },
+    {
+      "id": "b2_industrialisierung",
+      "article": "die",
+      "de": "Industrialisierung",
+      "ar": "التصنيع",
+      "example": "Die Industrialisierung veränderte das Leben."
+    },
+    {
+      "id": "b2_reformation",
+      "article": "die",
+      "de": "Reformation",
+      "ar": "الإصلاح الديني",
+      "example": "Die Reformation begann im Jahr 1517."
+    },
+    {
+      "id": "b2_kolonialismus",
+      "article": "der",
+      "de": "Kolonialismus",
+      "ar": "الاستعمار",
+      "example": "Der Kolonialismus hinterließ tiefe Spuren."
+    },
+    {
+      "id": "b2_nationalbewusstsein",
+      "article": "das",
+      "de": "Nationalbewusstsein",
+      "ar": "الوعي القومي",
+      "example": "Das Nationalbewusstsein wuchs im 19. Jahrhundert."
+    },
+    {
+      "id": "b2_nationalitaet",
+      "article": "die",
+      "de": "Nationalität",
+      "ar": "الجنسية القومية",
+      "example": "Die Nationalität spielt im Alltag oft keine Rolle."
+    },
+    {
+      "id": "b2_nation",
+      "article": "die",
+      "de": "Nation",
+      "ar": "الأمة",
+      "example": "Die Nation bestand aus vielen Ländern."
+    },
+    {
+      "id": "b2_grenzgebiet",
+      "article": "das",
+      "de": "Grenzgebiet",
+      "ar": "منطقة حدودية",
+      "example": "Das Grenzgebiet war lange gesperrt."
+    },
+    {
+      "id": "b2_sitte",
+      "article": "die",
+      "de": "Sitte",
+      "ar": "العرف",
+      "example": "Die Sitte gilt in vielen Familien."
+    },
+    {
+      "id": "b2_werteordnung",
+      "article": "die",
+      "de": "Werteordnung",
+      "ar": "منظومة القيم",
+      "example": "Die Werteordnung eines Landes ändert sich langsam."
+    },
+    {
+      "id": "b2_selbstbild",
+      "article": "das",
+      "de": "Selbstbild",
+      "ar": "صورة الذات",
+      "example": "Das Selbstbild hängt von der Umgebung ab."
+    },
+    {
+      "id": "b2_fremdbild",
+      "article": "das",
+      "de": "Fremdbild",
+      "ar": "الصورة التي يراها الآخرون",
+      "example": "Das Fremdbild passt nicht immer zum Selbstbild."
+    },
+    {
+      "id": "b2_stereotyp",
+      "article": "das",
+      "de": "Stereotyp",
+      "ar": "القالب النمطي",
+      "example": "Ein Stereotyp vereinfacht die Wirklichkeit."
+    },
+    {
+      "id": "b2_klischee",
+      "article": "das",
+      "de": "Klischee",
+      "ar": "الصورة المبتذلة",
+      "example": "Das Klischee ist weit verbreitet."
+    },
+    {
+      "id": "b2_abstammung",
+      "article": "die",
+      "de": "Abstammung",
+      "ar": "الأصل / النسب",
+      "example": "Die Abstammung ist nicht entscheidend."
+    },
+    {
+      "id": "b2_sprachgemeinschaft",
+      "article": "die",
+      "de": "Sprachgemeinschaft",
+      "ar": "مجتمع لغوي",
+      "example": "Die Sprachgemeinschaft umfasst mehrere Länder."
+    },
+    {
+      "id": "b2_eigenart",
+      "article": "die",
+      "de": "Eigenart",
+      "ar": "الطبع الخاص",
+      "example": "Jede Region hat ihre Eigenart."
+    },
+    {
+      "id": "b2_besonderheit",
+      "article": "die",
+      "de": "Besonderheit",
+      "ar": "الخصوصية",
+      "example": "Die Besonderheit des Dorfes ist das Fest."
+    },
+    {
+      "id": "b2_erinnern",
+      "de": "erinnern",
+      "ar": "يتذكّر / يذكّر",
+      "example": "Die Gedenkstätte erinnert an die Opfer."
+    },
+    {
+      "id": "b2_gedenken",
+      "de": "gedenken",
+      "ar": "يحيي ذكرى",
+      "example": "Am Volkstrauertag gedenkt man der Toten."
+    },
+    {
+      "id": "b2_aufarbeiten",
+      "de": "aufarbeiten",
+      "ar": "يعالج / يدرس بعمق",
+      "example": "Die Geschichte muss aufgearbeitet werden."
+    },
+    {
+      "id": "b2_praegen",
+      "de": "prägen",
+      "ar": "يشكّل / يترك أثراً",
+      "example": "Die Kindheit prägt den Menschen."
+    },
+    {
+      "id": "b2_bewahren",
+      "de": "bewahren",
+      "ar": "يحافظ على",
+      "example": "Wir müssen die Traditionen bewahren."
+    },
+    {
+      "id": "b2_ueberliefern",
+      "de": "überliefern",
+      "ar": "ينقل من جيل لجيل",
+      "example": "Die Lieder wurden mündlich überliefert."
+    },
+    {
+      "id": "b2_erforschen",
+      "de": "erforschen",
+      "ar": "يبحث / يستكشف",
+      "example": "Die Historiker erforschen die Quellen."
+    },
+    {
+      "id": "b2_rekonstruieren",
+      "de": "rekonstruieren",
+      "ar": "يعيد بناء (الأحداث)",
+      "example": "Man versucht, die Ereignisse zu rekonstruieren."
+    },
+    {
+      "id": "b2_gedaechtnis",
+      "article": "das",
+      "de": "Gedächtnis",
+      "ar": "الذاكرة الجماعية",
+      "example": "Das kollektive Gedächtnis prägt die Nation."
+    },
+    {
+      "id": "b2_wiederherstellung",
+      "article": "die",
+      "de": "Wiederherstellung",
+      "ar": "الاستعادة",
+      "example": "Die Wiederherstellung der Gebäude dauerte Jahre."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Irrealis in der Vergangenheit (Wenn … hätte … wäre … gewesen)",
+      "explain_ar": "لما نتكلم عن حاجة ماحصلتش في الماضي وكان ممكن تحصل لو الظروف اختلفت، بنستخدم Konjunktiv II الماضي: Wenn + Plusquamperfekt بصيغة Konjunktiv II (hätte أو wäre + Partizip II) في الجملة الفرعية، والنتيجة بـ würde/hätte/wäre + Partizip II.",
+      "examples": [
+        {
+          "de": "Wenn die Mauer nicht gefallen wäre, hätte es keine Wiedervereinigung gegeben.",
+          "ar": "لو الجدار ماكانش وقع، ماكانش هيبقى فيه إعادة توحيد."
+        },
+        {
+          "de": "Hätte er damals geschwiegen, wäre vieles anders gekommen.",
+          "ar": "لو كان سكت وقتها، كان كتير هيبقى مختلف."
+        },
+        {
+          "de": "Wenn ich die Geschichte gekannt hätte, hätte ich anders gehandelt.",
+          "ar": "لو كنت عارف التاريخ، كنت هتصرف بشكل مختلف."
+        }
+      ],
+      "table": [
+        [
+          "الشرط (Konjunktiv II الماضي)",
+          "النتيجة"
+        ],
+        [
+          "Wenn … hätte/wäre + Partizip II",
+          "…würde/hätte/wäre + Partizip II"
+        ],
+        [
+          "Hätte … + Partizip II (بدون wenn)",
+          "…, wäre/hätte + Partizip II"
+        ]
+      ],
+      "tip_ar": "لو الجملة بتبدأ بـ hätte أو wäre، بنحذف wenn ونقلب الترتيب (Hätte er … , wäre …)."
+    },
+    {
+      "title": "sein + zu + Infinitiv (Möglichkeit und Notwendigkeit)",
+      "explain_ar": "sein + zu + Infinitiv بتعبر عن إمكانية أو ضرورة: Das ist nicht zu verstehen. (ده مش ممكن يتفهم). ولو معاها Passiv بنحط Infinitiv Passiv: Das ist leicht zu lösen. (ده سهل يتحل)، وده بيعبر عن إمكانية بدون فاعل.",
+      "examples": [
+        {
+          "de": "Die Frage ist schwer zu beantworten.",
+          "ar": "السؤال ده صعب يتجاوب."
+        },
+        {
+          "de": "Die Geschichte ist nicht leicht zu verstehen.",
+          "ar": "التاريخ ده مش سهل يتفهم."
+        },
+        {
+          "de": "Dieses Problem ist nur schwer zu lösen.",
+          "ar": "المشكلة دي صعب تتحل."
+        }
+      ],
+      "table": [
+        [
+          "الصيغة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "sein + zu + Infinitiv",
+          "إمكانية / ضرورة",
+          "Das ist zu verstehen."
+        ],
+        [
+          "sein + zu + Infinitiv (Passiv)",
+          "إمكانية (مع المفعول)",
+          "Das ist leicht zu lösen."
+        ]
+      ],
+      "tip_ar": "sein + zu + Infinitiv بيكون معناه \"ممكن\" أو \"لازم\" حسب الكلام، ومش بيحتاج فاعل واضح."
+    }
+  ],
+  "reading": {
+    "title": "Erinnerung weitergeben",
+    "text": "Viele Menschen in Ostdeutschland erinnern sich noch genau an den Herbst 1989. Für die einen war es der Beginn von Freiheit, für andere der Verlust eines vertrauten Alltags und vertrauter Sicherheiten. Die Historikerin Lena Kern untersucht seit Jahren, wie unterschiedlich diese Erfahrungen in den Familien weitergegeben werden. Ihre Interviews zeigen, dass Eltern oft wenig über ihre Zeit in der DDR erzählen, vielleicht aus Scham, vielleicht aus Rücksicht auf die Kinder. Die Kinder beziehen ihre Eindrücke dagegen eher aus Schule, Filmen und sozialen Netzwerken. Dadurch entstehen Bilder, die von den persönlichen Erinnerungen abweichen können. Kern warnt davor, die Geschichte zu vereinfachen, etwa in der Form, dass alles entweder nur schlecht oder nur gut gewesen sei. Sie plädiert dafür, Zeitzeugen in Schulen einzuladen und ihre Erzählungen mit Dokumenten zu vergleichen. Viele Gedenkstätten haben dafür inzwischen Programme entwickelt, die jüngere Besucher anregen sollen, Fragen zu stellen, statt nur zuzuhören. Kern betont, dass Identität nicht festgelegt sei, sondern sich aus Erinnerungen und eigenen Erfahrungen immer wieder neu zusammensetze. Gerade deshalb lohne es sich, über die Vergangenheit ins Gespräch zu kommen.",
+    "questions": [
+      {
+        "q": "Wie haben die Menschen den Herbst 1989 erlebt?",
+        "options": [
+          "Manche als Beginn der Freiheit, andere als Verlust vertrauter Sicherheiten.",
+          "Alle sahen darin einen wirtschaftlichen Aufschwung.",
+          "Niemand erinnert sich mehr daran."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was zeigen die Interviews von Lena Kern?",
+        "options": [
+          "Eltern erzählen ihren Kindern ausführlich von der DDR.",
+          "Eltern erzählen wenig von der DDR, Kinder kennen sie vor allem aus Schule und Medien.",
+          "Kinder interessieren sich überhaupt nicht für die DDR."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum warnt Kern davor, Geschichte zu vereinfachen?",
+        "options": [
+          "Dokumente sind grundsätzlich unzuverlässig.",
+          "Zeitzeugen dürfen nur selten eingeladen werden.",
+          "Persönliche Erinnerungen und Medienbilder können voneinander abweichen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was schlägt Kern vor?",
+        "options": [
+          "Zeitzeugen einzuladen und ihre Berichte mit Dokumenten zu vergleichen.",
+          "Die Geschichte nur in Büchern zu behandeln.",
+          "Gedenkstätten für Besucher zu schließen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was sagt Kern über Identität?",
+        "options": [
+          "Sie entsteht aus Erinnerungen und Erfahrungen und verändert sich immer wieder.",
+          "Sie ist unveränderlich und wird allein durch die Herkunft bestimmt.",
+          "Sie hängt davon ab, wie viele Bücher man liest."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Wenn die Mauer nicht gefallen ___, hätte es keine Wiedervereinigung gegeben.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Hätte er damals geschwiegen, ___ vieles anders gekommen.",
+      "options": [
+        "hätte",
+        "wäre",
+        "würde"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Wenn ich die Geschichte gekannt ___, hätte ich anders gehandelt.",
+      "options": [
+        "wäre",
+        "würde",
+        "hätte"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Frage ist schwer zu ___.",
+      "options": [
+        "beantworten",
+        "beantwortet",
+        "Beantwortung"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Geschichte ist nicht leicht zu ___.",
+      "options": [
+        "verstanden",
+        "verstehen",
+        "verstand"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dieses Problem ist nur schwer zu ___.",
+      "options": [
+        "gelöst",
+        "löst",
+        "lösen"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Eine ___ erzählt von ihrer Kindheit.",
+      "options": [
+        "Zeitzeugin",
+        "Zeitzeugen",
+        "zeitgenössisch"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Gedenkstätte ___ an die Opfer.",
+      "options": [
+        "erinnern",
+        "erinnert",
+        "erinnerte"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Wiedervereinigung ___ 1990 statt.",
+      "options": [
+        "findet",
+        "gefunden",
+        "fand"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Kindheit ___ den Menschen.",
+      "options": [
+        "prägen",
+        "prägt",
+        "geprägt"
+      ],
+      "answer": 1
+    }
+  ],
+  "hoeren": {
+    "title": "Podcast: Erinnerungen an 1989",
+    "type": "Podcast",
+    "segments": [
+      {
+        "s": "Moderator Jonas",
+        "t": "Willkommen zu unserem Podcast Stimmen der Geschichte. Heute ist die Historikerin Lena Kern bei uns. Frau Kern, Sie befragen seit Jahren Familien aus Ostdeutschland. Was hat Sie am meisten überrascht?"
+      },
+      {
+        "s": "Lena Kern",
+        "t": "Dass viele Eltern zwar viel erlebt haben, aber kaum etwas davon erzählen. Die Kinder kennen die DDR dann eher aus Schulbüchern oder aus dem Internet. Dadurch entstehen zwei sehr unterschiedliche Bilder."
+      },
+      {
+        "s": "Moderatorin Mira",
+        "t": "Und welche Rolle spielen Gedenkstätten dabei?"
+      },
+      {
+        "s": "Lena Kern",
+        "t": "Eine wichtige. Viele haben inzwischen Programme für junge Besucher. Sie werden ermutigt, Fragen zu stellen und Zeitzeugen direkt zu hören. Das wirkt oft stärker als ein Lehrbuch."
+      },
+      {
+        "s": "Moderator Jonas",
+        "t": "Aber man hört auch Kritik, dass solche Erzählungen zu einseitig sind."
+      },
+      {
+        "s": "Lena Kern",
+        "t": "Ja, und das ist berechtigt. Deshalb plädiere ich dafür, Erinnerungen immer mit Dokumenten zu vergleichen. Eine persönliche Erzählung ist wertvoll, aber sie ist eben nur ein Teil der Wahrheit."
+      },
+      {
+        "s": "Moderatorin Mira",
+        "t": "Ein schöner Schlusssatz. Vielen Dank, Frau Kern."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Was hat Lena Kern in ihren Befragungen überrascht?",
+        "options": [
+          "Viele Eltern erzählen kaum von ihren Erlebnissen.",
+          "Die Familien wollen gar nicht über die Vergangenheit sprechen.",
+          "Die Kinder kennen die DDR sehr genau."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wodurch lernen Kinder laut Kern oft über die DDR?",
+        "options": [
+          "Aus Gesprächen mit ihren Eltern.",
+          "Aus Familienfotos im Wohnzimmer.",
+          "Aus Schulbüchern und dem Internet."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was macht Gedenkstätten laut Kern wirksam?",
+        "options": [
+          "Sie zeigen nur Filme aus der Zeit.",
+          "Junge Besucher dürfen Fragen stellen und Zeitzeugen direkt hören.",
+          "Sie verlangen von den Besuchern keine Mitarbeit."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Kritik wird im Podcast erwähnt?",
+        "options": [
+          "Dass Gedenkstätten zu teuer sind.",
+          "Dass Zeitzeugen zu alt sind.",
+          "Dass solche Erzählungen zu einseitig sein können."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Was fordert Kern, um Erinnerungen einzuordnen?",
+        "options": [
+          "Sie vollständig zu ignorieren.",
+          "Sie mit Dokumenten zu vergleichen.",
+          "Sie nur in Schulen zu besprechen."
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

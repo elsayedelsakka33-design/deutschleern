@@ -1,0 +1,509 @@
+{
+  "id": "a2_alltag",
+  "level": "A2",
+  "title": "Alltag und Tagesplan",
+  "source": "original",
+  "lessons": [
+    "Mein Tag",
+    "Termine und Pläne",
+    "Gewohnheiten"
+  ],
+  "words": [
+    {
+      "id": "a2_wecker",
+      "article": "der",
+      "de": "Wecker",
+      "ar": "المنبّه",
+      "example": "Mein Wecker klingelt um sechs."
+    },
+    {
+      "id": "a2_klingeln",
+      "de": "klingeln",
+      "ar": "يرن",
+      "example": "Das Telefon klingelt."
+    },
+    {
+      "id": "a2_alltag",
+      "article": "der",
+      "de": "Alltag",
+      "ar": "الروتين اليومي",
+      "example": "Mein Alltag ist ruhig."
+    },
+    {
+      "id": "a2_vormittag",
+      "article": "der",
+      "de": "Vormittag",
+      "ar": "الصبح (من الفجر للظهر)",
+      "example": "Am Vormittag arbeite ich im Büro."
+    },
+    {
+      "id": "a2_nachmittag",
+      "article": "der",
+      "de": "Nachmittag",
+      "ar": "بعد الظهر",
+      "example": "Am Nachmittag gehe ich ins Fitnessstudio."
+    },
+    {
+      "id": "a2_sich_ausruhen",
+      "de": "sich ausruhen",
+      "ar": "يرتاح",
+      "example": "Ich ruhe mich am Abend aus."
+    },
+    {
+      "id": "a2_sich_erholen",
+      "de": "sich erholen",
+      "ar": "يستريح ويستعيد نشاطه",
+      "example": "Am Wochenende erhole ich mich."
+    },
+    {
+      "id": "a2_sich_beeilen",
+      "de": "sich beeilen",
+      "ar": "يستعجل",
+      "example": "Beeil dich, der Bus kommt!"
+    },
+    {
+      "id": "a2_sich_interessieren",
+      "de": "sich interessieren für",
+      "ar": "يهتم بـ",
+      "example": "Ich interessiere mich für Musik."
+    },
+    {
+      "id": "a2_sich_freuen",
+      "de": "sich freuen auf",
+      "ar": "يتحمس لـ / مستني",
+      "example": "Ich freue mich auf den Urlaub."
+    },
+    {
+      "id": "a2_kalender",
+      "article": "der",
+      "de": "Kalender",
+      "ar": "التقويم",
+      "example": "Der Termin steht im Kalender."
+    },
+    {
+      "id": "a2_planen",
+      "de": "planen",
+      "ar": "يخطط",
+      "example": "Ich plane meinen Tag."
+    },
+    {
+      "id": "a2_vergessen",
+      "de": "vergessen",
+      "ar": "ينسى",
+      "example": "Ich vergesse oft den Schlüssel."
+    },
+    {
+      "id": "a2_schluessel",
+      "article": "der",
+      "de": "Schlüssel",
+      "ar": "المفتاح",
+      "example": "Wo ist mein Schlüssel?"
+    },
+    {
+      "id": "a2_regelmaessig",
+      "de": "regelmäßig",
+      "ar": "بانتظام",
+      "example": "Ich gehe regelmäßig ins Fitnessstudio."
+    },
+    {
+      "id": "a2_fitnessstudio",
+      "article": "das",
+      "de": "Fitnessstudio",
+      "ar": "الجيم",
+      "example": "Das Fitnessstudio ist neben der Bank."
+    },
+    {
+      "id": "a2_stress",
+      "article": "der",
+      "de": "Stress",
+      "ar": "الضغط / التوتر",
+      "example": "Am Morgen habe ich viel Stress."
+    },
+    {
+      "id": "a2_schnell",
+      "de": "schnell",
+      "ar": "بسرعة",
+      "example": "Ich esse schnell."
+    },
+    {
+      "id": "a2_langsam",
+      "de": "langsam",
+      "ar": "ببطء",
+      "example": "Der Zug fährt langsam."
+    },
+    {
+      "id": "a2_zwischendurch",
+      "de": "zwischendurch",
+      "ar": "بين الحين والتاني",
+      "example": "Ich trinke zwischendurch Wasser."
+    },
+    {
+      "id": "a2_abends",
+      "de": "abends",
+      "ar": "بالليل",
+      "example": "Abends bin ich müde."
+    },
+    {
+      "id": "a2_morgens",
+      "de": "morgens",
+      "ar": "الصبح",
+      "example": "Morgens trinke ich Tee."
+    },
+    {
+      "id": "a2_gewohnheit",
+      "article": "die",
+      "de": "Gewohnheit",
+      "ar": "العادة",
+      "example": "Das ist eine gute Gewohnheit."
+    },
+    {
+      "id": "a2_gewoehnlich",
+      "de": "gewöhnlich",
+      "ar": "عادةً",
+      "example": "Ich stehe gewöhnlich um sechs auf."
+    },
+    {
+      "id": "a2_sich_anmelden",
+      "de": "sich anmelden",
+      "ar": "يسجّل / يشترك",
+      "example": "Ich melde mich im Kurs an."
+    },
+    {
+      "id": "a2_anrufen",
+      "de": "anrufen",
+      "ar": "يكلّم (بالتليفون)",
+      "example": "Ich rufe meine Mutter an."
+    },
+    {
+      "id": "a2_einladen",
+      "de": "einladen",
+      "ar": "يدعو",
+      "example": "Ich lade meine Freunde ein."
+    },
+    {
+      "id": "a2_mittagspause",
+      "article": "die",
+      "de": "Mittagspause",
+      "ar": "استراحة الغدا",
+      "example": "Die Mittagspause ist kurz."
+    },
+    {
+      "id": "a2_verabredung",
+      "article": "die",
+      "de": "Verabredung",
+      "ar": "الميعاد مع حد",
+      "example": "Ich habe eine Verabredung um acht."
+    },
+    {
+      "id": "a2_absagen",
+      "de": "absagen",
+      "ar": "يلغي",
+      "example": "Ich sage den Termin ab."
+    },
+    {
+      "id": "a2_verschieben",
+      "de": "verschieben",
+      "ar": "يأجّل",
+      "example": "Wir verschieben das Treffen."
+    },
+    {
+      "id": "a2_wochentag",
+      "article": "der",
+      "de": "Wochentag",
+      "ar": "يوم الأسبوع",
+      "example": "Mein Lieblingswochentag ist der Freitag."
+    },
+    {
+      "id": "a2_pause_machen",
+      "de": "Pause machen",
+      "ar": "ياخد استراحة",
+      "example": "Wir machen um zwölf Pause."
+    },
+    {
+      "id": "a2_rechtzeitig",
+      "de": "rechtzeitig",
+      "ar": "في معاده",
+      "example": "Ich komme rechtzeitig zur Arbeit."
+    },
+    {
+      "id": "a2_handy",
+      "article": "das",
+      "de": "Handy",
+      "ar": "الموبايل",
+      "example": "Mein Handy ist leer."
+    },
+    {
+      "id": "a2_nachricht",
+      "article": "die",
+      "de": "Nachricht",
+      "ar": "الرسالة",
+      "example": "Ich lese die Nachricht."
+    },
+    {
+      "id": "a2_aufpassenauf",
+      "de": "aufpassen auf",
+      "ar": "ياخد باله من",
+      "example": "Pass auf, die Straße ist nass."
+    },
+    {
+      "id": "a2_einkaufengehen",
+      "de": "einkaufen gehen",
+      "ar": "يروح يتسوق",
+      "example": "Am Samstag gehe ich einkaufen."
+    },
+    {
+      "id": "a2_haushalt",
+      "article": "der",
+      "de": "Haushalt",
+      "ar": "الشغل المنزلي",
+      "example": "Im Haushalt helfe ich viel."
+    },
+    {
+      "id": "a2_ziel",
+      "article": "das",
+      "de": "Ziel",
+      "ar": "الهدف",
+      "example": "Mein Ziel ist B2."
+    },
+    {
+      "id": "a2_erreichen",
+      "de": "erreichen",
+      "ar": "يحقق / يوصل لـ",
+      "example": "Ich erreiche mein Ziel."
+    },
+    {
+      "id": "a2_vorhaben",
+      "de": "vorhaben",
+      "ar": "ينوي",
+      "example": "Was hast du heute vor?"
+    },
+    {
+      "id": "a2_sichentspannen",
+      "de": "sich entspannen",
+      "ar": "يتنفس ويرتاح",
+      "example": "Am Abend entspanne ich mich."
+    },
+    {
+      "id": "a2_ruhe",
+      "article": "die",
+      "de": "Ruhe",
+      "ar": "الهدوء",
+      "example": "Ich brauche Ruhe."
+    },
+    {
+      "id": "a2_gemutlich",
+      "de": "gemütlich",
+      "ar": "مريح / هادي",
+      "example": "Das Sofa ist gemütlich."
+    },
+    {
+      "id": "a2_einschalten",
+      "de": "einschalten",
+      "ar": "يشغّل",
+      "example": "Ich schalte den Fernseher ein."
+    },
+    {
+      "id": "a2_ausschalten",
+      "de": "ausschalten",
+      "ar": "يطفي",
+      "example": "Schalte bitte das Licht aus."
+    },
+    {
+      "id": "a2_meistens",
+      "de": "meistens",
+      "ar": "غالبًا",
+      "example": "Ich esse meistens zu Hause."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Reflexive Verben (sich)",
+      "explain_ar": "الفعل الانعكاسي بيرجع على الفاعل، وبنستخدم معاه ضمير sich أو mich أو dich حسب الشخص. الفعل بيرجع على نفس الشخص اللي بيعمله.",
+      "table": [
+        [
+          "",
+          "Akkusativ-Pronomen"
+        ],
+        [
+          "ich",
+          "mich"
+        ],
+        [
+          "du",
+          "dich"
+        ],
+        [
+          "er / sie / es",
+          "sich"
+        ],
+        [
+          "wir",
+          "uns"
+        ],
+        [
+          "ihr",
+          "euch"
+        ],
+        [
+          "sie / Sie",
+          "sich / Sie"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich freue mich.",
+          "ar": "أنا متحمس."
+        },
+        {
+          "de": "Du erholst dich am Wochenende.",
+          "ar": "إنت بتستريح في الويكند."
+        },
+        {
+          "de": "Wir beeilen uns.",
+          "ar": "إحنا بنستعجل."
+        }
+      ],
+      "tip_ar": "الضمير بيتغير حسب الشخص، وبيجي بعد الفعل مباشرة."
+    },
+    {
+      "title": "sich + حرف جر (sich interessieren für / sich freuen auf)",
+      "explain_ar": "بعض الأفعال الانعكاسية بتاخد حرف جر بعدها، زي für أو auf. وحرف الجر ده بيحدد الحالة اللي بعده: sich freuen auf بياخد Akkusativ.",
+      "examples": [
+        {
+          "de": "Ich interessiere mich für Musik.",
+          "ar": "أنا مهتم بالموسيقى."
+        },
+        {
+          "de": "Er freut sich auf den Urlaub.",
+          "ar": "هو متحمس للإجازة."
+        }
+      ],
+      "tip_ar": "احفظ الفعل مع حرف الجر بتاعه كأنه تعبير واحد."
+    }
+  ],
+  "reading": {
+    "title": "Mein Alltag",
+    "text": "Ich stehe um sechs auf. Mein Wecker klingelt, aber ich bin noch müde. Am Vormittag arbeite ich im Büro. Am Nachmittag gehe ich regelmäßig ins Fitnessstudio. Abends ruhe ich mich aus und lese ein Buch. Ich plane meinen Tag im Kalender, weil ich oft etwas vergesse.",
+    "questions": [
+      {
+        "q": "Wann steht die Person auf?",
+        "options": [
+          "um fünf",
+          "um sieben",
+          "um sechs"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wohin geht die Person am Nachmittag?",
+        "options": [
+          "ins Büro",
+          "ins Fitnessstudio",
+          "ins Kino"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Warum plant die Person den Tag im Kalender?",
+        "options": [
+          "weil sie oft etwas vergisst",
+          "weil sie gern reist",
+          "weil sie Termine liebt"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich freue ___ auf das Wochenende.",
+      "options": [
+        "mich",
+        "mir",
+        "dich"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir erholen ___ im Urlaub.",
+      "options": [
+        "euch",
+        "uns",
+        "sich"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Er interessiert ___ für Fußball.",
+      "options": [
+        "mich",
+        "uns",
+        "sich"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ den Termin ab.",
+      "options": [
+        "sagen",
+        "sagt",
+        "sage"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wir ___ das Treffen.",
+      "options": [
+        "verschieben",
+        "verschiebt",
+        "verschieb"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Zug fährt ___.",
+      "options": [
+        "langsamer",
+        "langsam",
+        "langsame"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich rufe meine Mutter ___.",
+      "options": [
+        "auf",
+        "an",
+        "ab"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ oft den Schlüssel.",
+      "options": [
+        "vergisst",
+        "vergesse",
+        "vergessen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ trinke ich Tee.",
+      "options": [
+        "Morgens",
+        "Morgen",
+        "Morgend"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Wir ___ um zwölf Pause.",
+      "options": [
+        "machen",
+        "macht",
+        "machst"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "id": "a2_essen_mengen",
+  "level": "A2",
+  "title": "Essen und Mengen",
+  "source": "original",
+  "lessons": [
+    "Mengen angeben",
+    "Im Supermarkt",
+    "Kochen und Essen"
+  ],
+  "words": [
+    {
+      "id": "a2_kilo",
+      "article": "das",
+      "de": "Kilo",
+      "ar": "كيلو",
+      "example": "Ein Kilo Äpfel, bitte."
+    },
+    {
+      "id": "a2_gramm",
+      "article": "das",
+      "de": "Gramm",
+      "ar": "جرام",
+      "example": "Hundert Gramm Käse, bitte."
+    },
+    {
+      "id": "a2_liter",
+      "article": "der",
+      "de": "Liter",
+      "ar": "لتر",
+      "example": "Ein Liter Milch kostet zwei Euro."
+    },
+    {
+      "id": "a2_dose",
+      "article": "die",
+      "de": "Dose",
+      "ar": "العلبة (معلبات)",
+      "example": "Eine Dose Tomaten, bitte."
+    },
+    {
+      "id": "a2_glas",
+      "article": "das",
+      "de": "Glas",
+      "ar": "الكوباية / الزجاجة",
+      "example": "Ein Glas Wasser, bitte."
+    },
+    {
+      "id": "a2_scheibe",
+      "article": "die",
+      "de": "Scheibe",
+      "ar": "الشريحة",
+      "example": "Zwei Scheiben Brot, bitte."
+    },
+    {
+      "id": "a2_stueck",
+      "article": "das",
+      "de": "Stück",
+      "ar": "القطعة",
+      "example": "Ein Stück Kuchen, bitte."
+    },
+    {
+      "id": "a2_portion",
+      "article": "die",
+      "de": "Portion",
+      "ar": "الحصة / الطبق",
+      "example": "Eine Portion Pommes, bitte."
+    },
+    {
+      "id": "a2_becher",
+      "article": "der",
+      "de": "Becher",
+      "ar": "الكوباية (ورق / بلاستيك)",
+      "example": "Einen Becher Kaffee, bitte."
+    },
+    {
+      "id": "a2_dutzend",
+      "article": "das",
+      "de": "Dutzend",
+      "ar": "الدستة",
+      "example": "Ein Dutzend Eier, bitte."
+    },
+    {
+      "id": "a2_paar",
+      "article": "das",
+      "de": "Paar",
+      "ar": "الزوج (اتنين)",
+      "example": "Ein Paar Socken, bitte."
+    },
+    {
+      "id": "a2_voll",
+      "de": "voll",
+      "ar": "مليان",
+      "example": "Die Tasse ist voll."
+    },
+    {
+      "id": "a2_mehrere",
+      "de": "mehrere",
+      "ar": "كذا / عدة",
+      "example": "Ich habe mehrere Fragen."
+    },
+    {
+      "id": "a2_genug",
+      "de": "genug",
+      "ar": "كفاية",
+      "example": "Das ist genug Essen für alle."
+    },
+    {
+      "id": "a2_ein_bisschen",
+      "de": "ein bisschen",
+      "ar": "شوية",
+      "example": "Ich habe ein bisschen Hunger."
+    },
+    {
+      "id": "a2_ein_paar",
+      "de": "ein paar",
+      "ar": "كام",
+      "example": "Ich brauche ein paar Eier."
+    },
+    {
+      "id": "a2_haelfte",
+      "article": "die",
+      "de": "Hälfte",
+      "ar": "النص",
+      "example": "Die Hälfte der Pizza ist weg."
+    },
+    {
+      "id": "a2_muesli",
+      "article": "das",
+      "de": "Müsli",
+      "ar": "الميوزلي",
+      "example": "Ich esse Müsli zum Frühstück."
+    },
+    {
+      "id": "a2_honig",
+      "article": "der",
+      "de": "Honig",
+      "ar": "العسل",
+      "example": "Der Honig ist sehr süß."
+    },
+    {
+      "id": "a2_marmelade",
+      "article": "die",
+      "de": "Marmelade",
+      "ar": "المربى",
+      "example": "Die Marmelade ist lecker."
+    },
+    {
+      "id": "a2_oel",
+      "article": "das",
+      "de": "Öl",
+      "ar": "الزيت",
+      "example": "Ich brauche Öl zum Kochen."
+    },
+    {
+      "id": "a2_salz",
+      "article": "das",
+      "de": "Salz",
+      "ar": "الملح",
+      "example": "Das Essen braucht noch Salz."
+    },
+    {
+      "id": "a2_pfeffer",
+      "article": "der",
+      "de": "Pfeffer",
+      "ar": "الفلفل الأسود",
+      "example": "Der Pfeffer ist scharf."
+    },
+    {
+      "id": "a2_sahne",
+      "article": "die",
+      "de": "Sahne",
+      "ar": "الكريمة",
+      "example": "Der Kuchen mit Sahne ist gut."
+    },
+    {
+      "id": "a2_pilz",
+      "article": "der",
+      "de": "Pilz",
+      "ar": "الفطر",
+      "example": "Die Pilze sind frisch."
+    },
+    {
+      "id": "a2_zitrone",
+      "article": "die",
+      "de": "Zitrone",
+      "ar": "الليمونة",
+      "example": "Der Tee mit Zitrone schmeckt gut."
+    },
+    {
+      "id": "a2_erdbeere",
+      "article": "die",
+      "de": "Erdbeere",
+      "ar": "الفراولة",
+      "example": "Erdbeeren sind sehr süß."
+    },
+    {
+      "id": "a2_traube",
+      "article": "die",
+      "de": "Traube",
+      "ar": "العنب",
+      "example": "Die Trauben sind grün."
+    },
+    {
+      "id": "a2_orange",
+      "article": "die",
+      "de": "Orange",
+      "ar": "البرتقالة",
+      "example": "Die Orange ist sehr saftig."
+    },
+    {
+      "id": "a2_spinat",
+      "article": "der",
+      "de": "Spinat",
+      "ar": "السبانخ",
+      "example": "Spinat ist gesund."
+    },
+    {
+      "id": "a2_blumenkohl",
+      "article": "der",
+      "de": "Blumenkohl",
+      "ar": "القرنبيط",
+      "example": "Der Blumenkohl ist weiß."
+    },
+    {
+      "id": "a2_paprika",
+      "article": "die",
+      "de": "Paprika",
+      "ar": "الفلفل الرومي",
+      "example": "Die Paprika ist rot."
+    },
+    {
+      "id": "a2_vollkornbrot",
+      "article": "das",
+      "de": "Vollkornbrot",
+      "ar": "الخبز الأسمر",
+      "example": "Vollkornbrot ist gesund."
+    },
+    {
+      "id": "a2_buffet",
+      "article": "das",
+      "de": "Buffet",
+      "ar": "البوفيه",
+      "example": "Das Buffet ist im Restaurant."
+    },
+    {
+      "id": "a2_mahlzeit",
+      "article": "die",
+      "de": "Mahlzeit",
+      "ar": "الوجبة",
+      "example": "Die Mahlzeit ist fertig."
+    },
+    {
+      "id": "a2_backen",
+      "de": "backen",
+      "ar": "يخبز",
+      "example": "Meine Mutter backt einen Kuchen."
+    },
+    {
+      "id": "a2_braten",
+      "de": "braten",
+      "ar": "يقلي / يشوي",
+      "example": "Ich brate das Fleisch."
+    },
+    {
+      "id": "a2_schneiden",
+      "de": "schneiden",
+      "ar": "يقطّع",
+      "example": "Schneiden Sie bitte das Brot!"
+    },
+    {
+      "id": "a2_mischen",
+      "de": "mischen",
+      "ar": "يخلط",
+      "example": "Mischen Sie den Salat."
+    },
+    {
+      "id": "a2_probieren",
+      "de": "probieren",
+      "ar": "يجرّب (أكل)",
+      "example": "Probier mal die Suppe!"
+    },
+    {
+      "id": "a2_teig",
+      "article": "der",
+      "de": "Teig",
+      "ar": "العجين",
+      "example": "Der Teig muss kalt sein."
+    },
+    {
+      "id": "a2_zutat",
+      "article": "die",
+      "de": "Zutat",
+      "ar": "المكون",
+      "example": "Welche Zutaten brauchen wir?"
+    },
+    {
+      "id": "a2_schuessel",
+      "article": "die",
+      "de": "Schüssel",
+      "ar": "الطبق الكبير",
+      "example": "Die Schüssel ist voll mit Salat."
+    },
+    {
+      "id": "a2_topf",
+      "article": "der",
+      "de": "Topf",
+      "ar": "الحلة",
+      "example": "Der Topf steht auf dem Herd."
+    },
+    {
+      "id": "a2_pfanne",
+      "article": "die",
+      "de": "Pfanne",
+      "ar": "المقلاة",
+      "example": "Die Pfanne ist heiß."
+    },
+    {
+      "id": "a2_brett",
+      "article": "das",
+      "de": "Brett",
+      "ar": "اللوح الخشب",
+      "example": "Das Brett ist aus Holz."
+    },
+    {
+      "id": "a2_holz",
+      "article": "das",
+      "de": "Holz",
+      "ar": "الخشب",
+      "example": "Das Holz ist alt."
+    },
+    {
+      "id": "a2_ofen",
+      "article": "der",
+      "de": "Ofen",
+      "ar": "الفرن",
+      "example": "Der Ofen ist heiß."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Mengenangaben (ein Kilo، ein Glas، eine Scheibe)",
+      "explain_ar": "لما نقول كمية، الكلمة اللي بعد الكمية بتيجي من غير أداة، زي ein Glas Wasser. الكلمة بتفضل بصيغة Akkusativ لو هي مفعول به.",
+      "table": [
+        [
+          "الكمية",
+          "مثال"
+        ],
+        [
+          "ein Kilo + Plural",
+          "ein Kilo Äpfel"
+        ],
+        [
+          "ein Glas + Nomen",
+          "ein Glas Wasser"
+        ],
+        [
+          "zwei Scheiben + Nomen",
+          "zwei Scheiben Brot"
+        ],
+        [
+          "ein Stück + Nomen",
+          "ein Stück Kuchen"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Ich kaufe ein Kilo Äpfel.",
+          "ar": "أنا بشتري كيلو تفاح."
+        },
+        {
+          "de": "Ich trinke ein Glas Wasser.",
+          "ar": "أنا بشرب كوباية مية."
+        }
+      ],
+      "tip_ar": "بعد كلمة الكمية الاسم بيجي من غير أداة. ولو فيه أداة، الكلام بيتغير."
+    },
+    {
+      "title": "viel / viele / wenig / wenige",
+      "explain_ar": "viel وwenig بنستخدمهم مع الحاجات اللي مش بتتعد زي الماية والأكل، وviele وwenige مع الحاجات اللي بتتعد زي التفاح والبيض.",
+      "table": [
+        [
+          "",
+          "مع الحاجات اللي بتتعد (جمع)",
+          "مع الحاجات اللي مش بتتعد"
+        ],
+        [
+          "كتير",
+          "viele Äpfel",
+          "viel Wasser"
+        ],
+        [
+          "قليل",
+          "wenige Eier",
+          "wenig Zucker"
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Es gibt viel Wasser.",
+          "ar": "فيه مية كتير."
+        },
+        {
+          "de": "Ich habe viele Äpfel gekauft.",
+          "ar": "أنا اشتريت تفاح كتير."
+        }
+      ],
+      "tip_ar": "لو تقدر تعد الحاجة، استخدم viele. لو مش بتتعد، استخدم viel."
+    }
+  ],
+  "reading": {
+    "title": "Einkauf für das Wochenende",
+    "text": "Am Freitag kaufe ich für das Wochenende ein. Ich brauche ein Kilo Äpfel, zwei Scheiben Käse und einen Liter Milch. Außerdem nehme ich eine Dose Tomaten und ein paar Eier mit. Für den Kuchen brauche ich auch Zucker und Sahne. Das Einkaufen dauert eine Stunde.",
+    "questions": [
+      {
+        "q": "Was braucht die Person nicht?",
+        "options": [
+          "Milch",
+          "Eier",
+          "Honig"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie viele Scheiben Käse kauft die Person?",
+        "options": [
+          "drei",
+          "zwei",
+          "ein"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wie lange dauert das Einkaufen?",
+        "options": [
+          "eine Stunde",
+          "eine halbe Stunde",
+          "zwei Stunden"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich möchte ein ___ Wasser, bitte.",
+      "options": [
+        "Glas",
+        "Glases",
+        "Glasen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich kaufe ein ___ Äpfel.",
+      "options": [
+        "Kilos",
+        "Kiloe",
+        "Kilo"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Zwei ___ Brot, bitte.",
+      "options": [
+        "Scheibe",
+        "Scheiben",
+        "Scheibens"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Es gibt ___ Wasser.",
+      "options": [
+        "viel",
+        "viele",
+        "vielen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich habe ___ Äpfel gekauft.",
+      "options": [
+        "viel",
+        "viele",
+        "vieles"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ Sie das Brot!",
+      "options": [
+        "Schneide",
+        "Schneidet",
+        "Schneiden"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Meine Mutter ___ einen Kuchen.",
+      "options": [
+        "backen",
+        "backt",
+        "backe"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Probier mal die ___!",
+      "options": [
+        "Suppen",
+        "Suppes",
+        "Suppe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Hälfte ___ Pizza ist weg.",
+      "options": [
+        "der",
+        "die",
+        "den"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich esse ___ zum Frühstück.",
+      "options": [
+        "Müsli",
+        "Müslis",
+        "Müsliem"
+      ],
+      "answer": 0
+    }
+  ]
+}

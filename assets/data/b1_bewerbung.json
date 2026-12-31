@@ -1,0 +1,510 @@
+{
+  "id": "b1_bewerbung",
+  "level": "B1",
+  "title": "Bewerbung und Vorstellungsgespräch",
+  "source": "original",
+  "lessons": [
+    "Die Bewerbung schreiben",
+    "Das Gespräch führen",
+    "Vertrag und Probezeit"
+  ],
+  "words": [
+    {
+      "id": "b1_anschreiben",
+      "article": "das",
+      "de": "Anschreiben",
+      "ar": "خطاب التقديم",
+      "example": "Das Anschreiben ist wichtig."
+    },
+    {
+      "id": "b1_referenz",
+      "article": "die",
+      "de": "Referenz",
+      "ar": "المرجع (توصية)",
+      "example": "Ich habe eine Referenz von meinem Chef."
+    },
+    {
+      "id": "b1_zusagen",
+      "de": "zusagen",
+      "ar": "يوافق / يقبل",
+      "example": "Er hat zugesagt."
+    },
+    {
+      "id": "b1_absage",
+      "article": "die",
+      "de": "Absage",
+      "ar": "الرفض",
+      "example": "Die Absage war enttäuschend."
+    },
+    {
+      "id": "b1_zusage",
+      "article": "die",
+      "de": "Zusage",
+      "ar": "القبول",
+      "example": "Die Zusage kam nach einer Woche."
+    },
+    {
+      "id": "b1_personalchef",
+      "article": "der",
+      "de": "Personalchef",
+      "ar": "مدير الموارد البشرية",
+      "example": "Der Personalchef ist sehr freundlich."
+    },
+    {
+      "id": "b1_berufswunsch",
+      "article": "der",
+      "de": "Berufswunsch",
+      "ar": "الرغبة المهنية",
+      "example": "Mein Berufswunsch ist Ingenieur."
+    },
+    {
+      "id": "b1_sich_vorstellen",
+      "de": "sich vorstellen",
+      "ar": "يعرّف بنفسه / يتخيل",
+      "example": "Ich stelle mich kurz vor."
+    },
+    {
+      "id": "b1_ueberzeugen",
+      "de": "überzeugen",
+      "ar": "يقنع",
+      "example": "Er hat den Chef überzeugt."
+    },
+    {
+      "id": "b1_begruenden",
+      "de": "begründen",
+      "ar": "يبرّر",
+      "example": "Begründen Sie bitte Ihre Entscheidung."
+    },
+    {
+      "id": "b1_bewerbungsmappe",
+      "article": "die",
+      "de": "Bewerbungsmappe",
+      "ar": "ملف الطلب",
+      "example": "Die Bewerbungsmappe ist fertig."
+    },
+    {
+      "id": "b1_bewerbungsfrist",
+      "article": "die",
+      "de": "Bewerbungsfrist",
+      "ar": "المهلة النهائية للتقديم",
+      "example": "Die Bewerbungsfrist ist abgelaufen."
+    },
+    {
+      "id": "b1_bewerbungsgespraech",
+      "article": "das",
+      "de": "Bewerbungsgespräch",
+      "ar": "المقابلة للتوظيف",
+      "example": "Das Bewerbungsgespräch dauert eine Stunde."
+    },
+    {
+      "id": "b1_bewerbungsunterlagen",
+      "article": "die",
+      "de": "Bewerbungsunterlagen",
+      "ar": "مستندات التقديم",
+      "example": "Die Bewerbungsunterlagen sind vollständig."
+    },
+    {
+      "id": "b1_arbeitszeugnis",
+      "article": "das",
+      "de": "Arbeitszeugnis",
+      "ar": "شهادة العمل",
+      "example": "Das Arbeitszeugnis ist sehr gut."
+    },
+    {
+      "id": "b1_hochschulabschluss",
+      "article": "der",
+      "de": "Hochschulabschluss",
+      "ar": "الشهادة الجامعية",
+      "example": "Ihr Hochschulabschluss ist anerkannt."
+    },
+    {
+      "id": "b1_edv_kenntnisse",
+      "article": "die",
+      "de": "EDV-Kenntnisse",
+      "ar": "مهارات الكمبيوتر",
+      "example": "EDV-Kenntnisse sind hier wichtig."
+    },
+    {
+      "id": "b1_belastbarkeit",
+      "article": "die",
+      "de": "Belastbarkeit",
+      "ar": "القدرة على تحمل الضغط",
+      "example": "Belastbarkeit ist im Job nötig."
+    },
+    {
+      "id": "b1_selbststaendigkeit",
+      "article": "die",
+      "de": "Selbstständigkeit",
+      "ar": "الاستقلالية",
+      "example": "Selbstständigkeit ist mir wichtig."
+    },
+    {
+      "id": "b1_zuverlaessigkeit",
+      "article": "die",
+      "de": "Zuverlässigkeit",
+      "ar": "الاعتمادية",
+      "example": "Zuverlässigkeit ist sehr wichtig."
+    },
+    {
+      "id": "b1_kreativitaet",
+      "article": "die",
+      "de": "Kreativität",
+      "ar": "الإبداع",
+      "example": "Die Kreativität ist gefragt."
+    },
+    {
+      "id": "b1_flexibilitaet",
+      "article": "die",
+      "de": "Flexibilität",
+      "ar": "المرونة",
+      "example": "Flexibilität ist ein Vorteil."
+    },
+    {
+      "id": "b1_eigeninitiative",
+      "article": "die",
+      "de": "Eigeninitiative",
+      "ar": "المبادرة الشخصية",
+      "example": "Eigeninitiative wird geschätzt."
+    },
+    {
+      "id": "b1_stellenbeschreibung",
+      "article": "die",
+      "de": "Stellenbeschreibung",
+      "ar": "وصف الوظيفة",
+      "example": "Die Stellenbeschreibung ist sehr lang."
+    },
+    {
+      "id": "b1_aufgabenbereich",
+      "article": "der",
+      "de": "Aufgabenbereich",
+      "ar": "مجال المهام",
+      "example": "Mein Aufgabenbereich ist groß."
+    },
+    {
+      "id": "b1_arbeitsbeginn",
+      "article": "der",
+      "de": "Arbeitsbeginn",
+      "ar": "بداية العمل",
+      "example": "Der Arbeitsbeginn ist um acht."
+    },
+    {
+      "id": "b1_assessment_center",
+      "article": "das",
+      "de": "Assessment-Center",
+      "ar": "مركز تقييم المتقدمين",
+      "example": "Das Assessment-Center dauerte einen Tag."
+    },
+    {
+      "id": "b1_gespraechspartner",
+      "article": "der",
+      "de": "Gesprächspartner",
+      "ar": "الطرف الآخر في الحديث",
+      "example": "Mein Gesprächspartner war freundlich."
+    },
+    {
+      "id": "b1_eindruck",
+      "article": "der",
+      "de": "Eindruck",
+      "ar": "الانطباع",
+      "example": "Der erste Eindruck ist wichtig."
+    },
+    {
+      "id": "b1_auftreten",
+      "article": "das",
+      "de": "Auftreten",
+      "ar": "السلوك / الحضور",
+      "example": "Sein Auftreten war selbstbewusst."
+    },
+    {
+      "id": "b1_blickkontakt",
+      "article": "der",
+      "de": "Blickkontakt",
+      "ar": "التواصل بالنظر",
+      "example": "Blickkontakt ist im Gespräch wichtig."
+    },
+    {
+      "id": "b1_haendedruck",
+      "article": "der",
+      "de": "Händedruck",
+      "ar": "المصافحة",
+      "example": "Der Händedruck war fest."
+    },
+    {
+      "id": "b1_lohnabrechnung",
+      "article": "die",
+      "de": "Lohnabrechnung",
+      "ar": "كشف الراتب",
+      "example": "Die Lohnabrechnung kommt am Monatsende."
+    },
+    {
+      "id": "b1_bonus",
+      "article": "der",
+      "de": "Bonus",
+      "ar": "المكافأة",
+      "example": "Der Bonus war sehr hoch."
+    },
+    {
+      "id": "b1_gehaltsverhandlung",
+      "article": "die",
+      "de": "Gehaltsverhandlung",
+      "ar": "مفاوضة الراتب",
+      "example": "Die Gehaltsverhandlung war schwierig."
+    },
+    {
+      "id": "b1_kuendigungsfrist",
+      "article": "die",
+      "de": "Kündigungsfrist",
+      "ar": "مهلة الإشعار",
+      "example": "Die Kündigungsfrist ist drei Monate."
+    },
+    {
+      "id": "b1_lebenslauf_(tabellarisch)",
+      "article": "der",
+      "de": "Lebenslauf (tabellarisch)",
+      "ar": "السيرة الذاتية المختصرة",
+      "example": "Der tabellarische Lebenslauf ist übersichtlich."
+    },
+    {
+      "id": "b1_nachfragen",
+      "de": "nachfragen",
+      "ar": "يستفسر",
+      "example": "Ich frage nach, ob die Stelle noch frei ist."
+    },
+    {
+      "id": "b1_zurueckrufen",
+      "de": "zurückrufen",
+      "ar": "يرد على المكالمة",
+      "example": "Die Firma wird zurückrufen."
+    },
+    {
+      "id": "b1_abschicken",
+      "de": "abschicken",
+      "ar": "يرسل",
+      "example": "Ich schicke die Bewerbung morgen ab."
+    },
+    {
+      "id": "b1_sich_informieren",
+      "de": "sich informieren",
+      "ar": "يتعرف على / يستعلم",
+      "example": "Ich informiere mich über die Firma."
+    },
+    {
+      "id": "b1_verhandeln",
+      "de": "verhandeln",
+      "ar": "يتفاوض",
+      "example": "Man kann über das Gehalt verhandeln."
+    },
+    {
+      "id": "b1_eingestellt_werden",
+      "de": "eingestellt werden",
+      "ar": "يتم توظيفه",
+      "example": "Er wurde eingestellt."
+    },
+    {
+      "id": "b1_gespraechsfuehrung",
+      "article": "die",
+      "de": "Gesprächsführung",
+      "ar": "إدارة الحديث",
+      "example": "Die Gesprächsführung war gut."
+    },
+    {
+      "id": "b1_bewerber",
+      "article": "der",
+      "de": "Bewerber",
+      "ar": "المتقدم للوظيفة",
+      "example": "Der Bewerber war gut vorbereitet."
+    },
+    {
+      "id": "b1_bewerberin",
+      "article": "die",
+      "de": "Bewerberin",
+      "ar": "المتقدمة للوظيفة",
+      "example": "Die Bewerberin hat überzeugt."
+    },
+    {
+      "id": "b1_qualifikationsanforderung",
+      "article": "die",
+      "de": "Qualifikationsanforderung",
+      "ar": "متطلبات المؤهل",
+      "example": "Die Qualifikationsanforderungen sind hoch."
+    },
+    {
+      "id": "b1_kommunikationsfaehigkeit",
+      "article": "die",
+      "de": "Kommunikationsfähigkeit",
+      "ar": "مهارة التواصل",
+      "example": "Kommunikationsfähigkeit ist wichtig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Konjunktiv II für höfliche Bitten (könnten, würden)",
+      "explain_ar": "عشان تطلب حاجة بأدب في المقابلة أو في الرسالة الرسمية، استخدم Konjunktiv II: Könnten Sie … ؟ / Würden Sie … ؟ / Ich hätte gern … .",
+      "table": [
+        [
+          "الصيغة",
+          "المعنى"
+        ],
+        [
+          "Könnten Sie mir helfen?",
+          "هل يمكن تساعدني؟ (بأدب)"
+        ],
+        [
+          "Würden Sie den Vertrag zeigen?",
+          "هل ممكن تورّيني العقد؟"
+        ],
+        [
+          "Ich hätte gern mehr Informationen.",
+          "كنت عايز معلومات أكتر."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Könnten Sie mir bitte die Stelle erklären?",
+          "ar": "ممكن تشرحلي الوظيفة من فضلك؟"
+        }
+      ],
+      "tip_ar": "أسلوب مؤدب جدًا ومناسب للمقابلات والرسائل الرسمية."
+    },
+    {
+      "title": "Infinitiv mit zu nach Adjektiv und Nomen",
+      "explain_ar": "بعد صفات زي interessant وwichtig وnötig، والأسماء زي Lust وZeit، بنستخدم Infinitiv مع zu: Es ist wichtig, pünktlich zu sein. / Ich habe Lust, Deutsch zu lernen.",
+      "examples": [
+        {
+          "de": "Es ist nötig, gute Kenntnisse zu haben.",
+          "ar": "من الضروري إن يكون عندك معرفة كويسة."
+        },
+        {
+          "de": "Ich habe Lust, in Berlin zu arbeiten.",
+          "ar": "نفسي أشتغل في برلين."
+        }
+      ],
+      "tip_ar": "الـ zu بيقف قبل الفعل في آخر الجملة الفرعية المرتبطة بالصفة أو الاسم."
+    }
+  ],
+  "reading": {
+    "title": "Vorstellungsgespräch",
+    "text": "Ich habe mich bei einer Firma beworben. Die Stellenanzeige war im Internet. Das Vorstellungsgespräch war am Dienstag. Der Personalchef hat viele Fragen gestellt. Meine Stärke ist die Geduld, meine Schwäche die Ungeduld. Am Ende hat die Firma zugesagt. Die Probezeit dauert sechs Monate.",
+    "questions": [
+      {
+        "q": "Wo war die Stellenanzeige?",
+        "options": [
+          "in der Zeitung",
+          "im Radio",
+          "im Internet"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wie lange dauert die Probezeit?",
+        "options": [
+          "sechs Monate",
+          "drei Monate",
+          "ein Jahr"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Was hat die Firma am Ende gemacht?",
+        "options": [
+          "abgesagt",
+          "zugesagt",
+          "gekündigt"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Es ist wichtig, pünktlich ___.",
+      "options": [
+        "zu sein",
+        "sein",
+        "zu seien"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich habe Lust, Deutsch ___ lernen.",
+      "options": [
+        "für",
+        "zu",
+        "um"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "___ Sie mir bitte die Stelle erklären?",
+      "options": [
+        "Konnten",
+        "Gekonnt",
+        "Könnten"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ gern mehr Informationen.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Firma hat mir ___.",
+      "options": [
+        "absagen",
+        "abgesagt",
+        "abgesagte"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Probezeit ___ sechs Monate.",
+      "options": [
+        "dauern",
+        "dauerst",
+        "dauert"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Mein Vorgesetzter ___ mich.",
+      "options": [
+        "lobt",
+        "loben",
+        "lobe"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Die Stelle ist ___ frei.",
+      "options": [
+        "nach",
+        "noch",
+        "nun"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ mich bei einer Firma.",
+      "options": [
+        "bewirbst",
+        "beworben",
+        "bewerbe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Er hat seine Stelle ___.",
+      "options": [
+        "kündigt",
+        "gekündigt",
+        "kündigen"
+      ],
+      "answer": 1
+    }
+  ]
+}

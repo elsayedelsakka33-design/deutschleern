@@ -1,0 +1,544 @@
+{
+  "id": "b1_gesundheit_sport",
+  "level": "B1",
+  "title": "Gesundheit und Sport",
+  "source": "original",
+  "lessons": [
+    "Gesund leben",
+    "Sport und Training",
+    "Krankheit und Vorsorge"
+  ],
+  "words": [
+    {
+      "id": "b1_krankheit",
+      "article": "die",
+      "de": "Krankheit",
+      "ar": "المرض",
+      "example": "Die Krankheit war schwer."
+    },
+    {
+      "id": "b1_training",
+      "article": "das",
+      "de": "Training",
+      "ar": "التمرين",
+      "example": "Das Training dauert eine Stunde."
+    },
+    {
+      "id": "b1_muskel",
+      "article": "der",
+      "de": "Muskel",
+      "ar": "العضلة",
+      "example": "Der Muskel tut weh."
+    },
+    {
+      "id": "b1_kondition",
+      "article": "die",
+      "de": "Kondition",
+      "ar": "اللياقة",
+      "example": "Meine Kondition ist besser."
+    },
+    {
+      "id": "b1_ausdauer",
+      "article": "die",
+      "de": "Ausdauer",
+      "ar": "التحمل",
+      "example": "Ausdauer braucht man beim Laufen."
+    },
+    {
+      "id": "b1_kraft",
+      "article": "die",
+      "de": "Kraft",
+      "ar": "القوة",
+      "example": "Ich habe viel Kraft."
+    },
+    {
+      "id": "b1_gewicht",
+      "article": "das",
+      "de": "Gewicht",
+      "ar": "الوزن",
+      "example": "Mein Gewicht ist gesunken."
+    },
+    {
+      "id": "b1_abnehmen",
+      "de": "abnehmen",
+      "ar": "ينزل وزن",
+      "example": "Ich möchte zwei Kilo abnehmen."
+    },
+    {
+      "id": "b1_zunehmen",
+      "de": "zunehmen",
+      "ar": "يزيد وزن",
+      "example": "Im Winter nehme ich oft zu."
+    },
+    {
+      "id": "b1_ernaehrung",
+      "article": "die",
+      "de": "Ernährung",
+      "ar": "التغذية",
+      "example": "Gesunde Ernährung ist wichtig."
+    },
+    {
+      "id": "b1_vitamin",
+      "article": "das",
+      "de": "Vitamin",
+      "ar": "الفيتامين",
+      "example": "Obst hat viele Vitamine."
+    },
+    {
+      "id": "b1_schlaf",
+      "article": "der",
+      "de": "Schlaf",
+      "ar": "النوم",
+      "example": "Ausreichend Schlaf ist wichtig."
+    },
+    {
+      "id": "b1_entspannen",
+      "de": "entspannen",
+      "ar": "يرتاح / يهدأ",
+      "example": "Am Abend entspanne ich mich."
+    },
+    {
+      "id": "b1_entspannung",
+      "article": "die",
+      "de": "Entspannung",
+      "ar": "الاسترخاء",
+      "example": "Yoga bringt Entspannung."
+    },
+    {
+      "id": "b1_joggen",
+      "de": "joggen",
+      "ar": "يجري",
+      "example": "Ich jogge am Morgen."
+    },
+    {
+      "id": "b1_mannschaft",
+      "article": "die",
+      "de": "Mannschaft",
+      "ar": "الفريق (رياضي)",
+      "example": "Die Mannschaft hat gewonnen."
+    },
+    {
+      "id": "b1_verein",
+      "article": "der",
+      "de": "Verein",
+      "ar": "النادي",
+      "example": "Er ist im Sportverein."
+    },
+    {
+      "id": "b1_wettkampf",
+      "article": "der",
+      "de": "Wettkampf",
+      "ar": "المسابقة",
+      "example": "Der Wettkampf beginnt um zehn."
+    },
+    {
+      "id": "b1_sieg",
+      "article": "der",
+      "de": "Sieg",
+      "ar": "الفوز",
+      "example": "Der Sieg war sehr wichtig."
+    },
+    {
+      "id": "b1_niederlage",
+      "article": "die",
+      "de": "Niederlage",
+      "ar": "الهزيمة",
+      "example": "Die Niederlage tat weh."
+    },
+    {
+      "id": "b1_medikament",
+      "article": "das",
+      "de": "Medikament",
+      "ar": "الدواء",
+      "example": "Das Medikament hilft mir."
+    },
+    {
+      "id": "b1_schmerz",
+      "article": "der",
+      "de": "Schmerz",
+      "ar": "الألم",
+      "example": "Ich habe starke Schmerzen."
+    },
+    {
+      "id": "b1_heilen",
+      "de": "heilen",
+      "ar": "يشفى",
+      "example": "Die Wunde heilt schnell."
+    },
+    {
+      "id": "b1_vorsorge",
+      "article": "die",
+      "de": "Vorsorge",
+      "ar": "الوقاية",
+      "example": "Vorsorge ist besser als Heilung."
+    },
+    {
+      "id": "b1_impfung",
+      "article": "die",
+      "de": "Impfung",
+      "ar": "التطعيم",
+      "example": "Die Impfung ist wichtig."
+    },
+    {
+      "id": "b1_kopfschmerz",
+      "article": "der",
+      "de": "Kopfschmerz",
+      "ar": "الصداع",
+      "example": "Ich habe Kopfschmerzen."
+    },
+    {
+      "id": "b1_trainieren",
+      "de": "trainieren",
+      "ar": "يتمرن",
+      "example": "Er trainiert jeden Tag."
+    },
+    {
+      "id": "b1_bewegung",
+      "article": "die",
+      "de": "Bewegung",
+      "ar": "الحركة / الرياضة",
+      "example": "Bewegung hält fit."
+    },
+    {
+      "id": "b1_sich_aergern",
+      "de": "sich ärgern",
+      "ar": "يتضايق",
+      "example": "Ich ärgere mich über meinen Fehler."
+    },
+    {
+      "id": "b1_massage",
+      "article": "die",
+      "de": "Massage",
+      "ar": "المساج",
+      "example": "Die Massage tut gut."
+    },
+    {
+      "id": "b1_ernaehrungsberatung",
+      "article": "die",
+      "de": "Ernährungsberatung",
+      "ar": "استشارة التغذية",
+      "example": "Die Ernährungsberatung war hilfreich."
+    },
+    {
+      "id": "b1_kalorie",
+      "article": "die",
+      "de": "Kalorie",
+      "ar": "السعرة الحرارية",
+      "example": "Die Kalorien zählen ist nicht immer gut."
+    },
+    {
+      "id": "b1_protein",
+      "article": "das",
+      "de": "Protein",
+      "ar": "البروتين",
+      "example": "Protein ist wichtig für Muskeln."
+    },
+    {
+      "id": "b1_blutzucker",
+      "article": "der",
+      "de": "Blutzucker",
+      "ar": "السكر في الدم",
+      "example": "Der Blutzucker muss kontrolliert werden."
+    },
+    {
+      "id": "b1_halsschmerzen",
+      "article": "die",
+      "de": "Halsschmerzen",
+      "ar": "وجع الزور",
+      "example": "Ich habe Halsschmerzen."
+    },
+    {
+      "id": "b1_muedigkeit",
+      "article": "die",
+      "de": "Müdigkeit",
+      "ar": "التعب / النعاس",
+      "example": "Die Müdigkeit kommt am Nachmittag."
+    },
+    {
+      "id": "b1_notaufnahme",
+      "article": "die",
+      "de": "Notaufnahme",
+      "ar": "الطوارئ",
+      "example": "Die Notaufnahme ist im Erdgeschoss."
+    },
+    {
+      "id": "b1_operation",
+      "article": "die",
+      "de": "Operation",
+      "ar": "العملية الجراحية",
+      "example": "Die Operation war erfolgreich."
+    },
+    {
+      "id": "b1_pflaster",
+      "article": "das",
+      "de": "Pflaster",
+      "ar": "اللزقة",
+      "example": "Ich brauche ein Pflaster."
+    },
+    {
+      "id": "b1_physiotherapie",
+      "article": "die",
+      "de": "Physiotherapie",
+      "ar": "العلاج الطبيعي",
+      "example": "Die Physiotherapie hilft dem Rücken."
+    },
+    {
+      "id": "b1_gymnastik",
+      "article": "die",
+      "de": "Gymnastik",
+      "ar": "الجمباز / الرياضة",
+      "example": "Gymnastik ist gut für den Körper."
+    },
+    {
+      "id": "b1_laufband",
+      "article": "das",
+      "de": "Laufband",
+      "ar": "جهاز المشي",
+      "example": "Ich laufe auf dem Laufband."
+    },
+    {
+      "id": "b1_hantel",
+      "article": "die",
+      "de": "Hantel",
+      "ar": "الدمبل",
+      "example": "Ich trainiere mit Hanteln."
+    },
+    {
+      "id": "b1_wellness",
+      "article": "die",
+      "de": "Wellness",
+      "ar": "الاسترخاء / السبا",
+      "example": "Wellness tut gut."
+    },
+    {
+      "id": "b1_gesundheitssystem",
+      "article": "das",
+      "de": "Gesundheitssystem",
+      "ar": "النظام الصحي",
+      "example": "Das Gesundheitssystem ist gut."
+    },
+    {
+      "id": "b1_rehabilitation",
+      "article": "die",
+      "de": "Rehabilitation",
+      "ar": "إعادة التأهيل",
+      "example": "Die Rehabilitation dauert drei Wochen."
+    },
+    {
+      "id": "b1_rollstuhl",
+      "article": "der",
+      "de": "Rollstuhl",
+      "ar": "الكرسي المتحرك",
+      "example": "Er braucht einen Rollstuhl."
+    },
+    {
+      "id": "b1_erholungszeit",
+      "article": "die",
+      "de": "Erholungszeit",
+      "ar": "وقت الراحة",
+      "example": "Die Erholungszeit ist wichtig."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Infinitiv mit um ... zu، statt ... zu، ohne ... zu",
+      "explain_ar": "um ... zu = عشان (الهدف). statt ... zu = بدل ما. ohne ... zu = من غير ما. الـ zu بيتحط قبل المصدر، والفاعل لازم يكون واحد في الجملتين.",
+      "table": [
+        [
+          "الأداة",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "um ... zu",
+          "عشان",
+          "Ich jogge, um fit zu bleiben."
+        ],
+        [
+          "statt ... zu",
+          "بدل ما",
+          "Er nimmt die Treppe, statt den Aufzug zu nehmen."
+        ],
+        [
+          "ohne ... zu",
+          "من غير ما",
+          "Man sollte nicht essen, ohne Hunger zu haben."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Sie geht ins Fitnessstudio, um Stress abzubauen.",
+          "ar": "هي بتروح الجيم عشان تفرّغ الضغط."
+        },
+        {
+          "de": "Ich esse Obst, statt Schokolade zu essen.",
+          "ar": "باكل فاكهة بدل ما آكل شيكولاتة."
+        }
+      ],
+      "tip_ar": "لو الفاعل مختلف، مش بنستخدم um ... zu، بنستخدم عبارة كاملة بـ damit."
+    },
+    {
+      "title": "صفات وأفعال مع حروف جر (stolz auf، sich ärgern über)",
+      "explain_ar": "بعض الصفات والأفعال لازم تتستخدم مع حرف جر معين، والحرف ده جزء من الكلمة ولازم يتحفظ معاها.",
+      "table": [
+        [
+          "الكلمة",
+          "حرف الجر",
+          "مثال"
+        ],
+        [
+          "stolz",
+          "auf",
+          "Ich bin stolz auf meine Leistung."
+        ],
+        [
+          "sich ärgern",
+          "über",
+          "Ich ärgere mich über meinen Fehler."
+        ],
+        [
+          "verantwortlich",
+          "für",
+          "Ich bin für meine Gesundheit verantwortlich."
+        ],
+        [
+          "sich freuen",
+          "über",
+          "Ich freue mich über den Sieg."
+        ]
+      ],
+      "examples": [
+        {
+          "de": "Er ist stolz auf seinen Sohn.",
+          "ar": "هو فخور بابنه."
+        }
+      ],
+      "tip_ar": "احفظ الصفة أو الفعل مع حرف الجر كأنهم كلمة واحدة."
+    }
+  ],
+  "reading": {
+    "title": "Mein Weg zu mehr Gesundheit",
+    "text": "Vor einem Jahr war ich oft müde und hatte ständig Kopfschmerzen. Der Arzt hat mir geraten, mehr Sport zu treiben. Jetzt gehe ich dreimal pro Woche schwimmen, um fit zu bleiben. Außerdem schlafe ich früher, statt spät fernzusehen. Ich bin stolz auf meinen Fortschritt.",
+    "questions": [
+      {
+        "q": "Was hat der Arzt empfohlen?",
+        "options": [
+          "mehr Sport zu treiben",
+          "weniger zu arbeiten",
+          "Medikamente zu nehmen"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Wie oft geht die Person schwimmen?",
+        "options": [
+          "einmal pro Woche",
+          "dreimal pro Woche",
+          "jeden Tag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Worauf ist die Person stolz?",
+        "options": [
+          "auf ihr Auto",
+          "auf ihre Arbeit",
+          "auf ihren Fortschritt"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich jogge jeden Morgen, ___ fit zu bleiben.",
+      "options": [
+        "um",
+        "statt",
+        "ohne"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er nimmt die Treppe, ___ den Aufzug zu nehmen.",
+      "options": [
+        "um",
+        "statt",
+        "ohne"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Man sollte nicht essen, ___ Hunger zu haben.",
+      "options": [
+        "statt",
+        "um",
+        "ohne"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich bin stolz ___ meine Leistung.",
+      "options": [
+        "auf",
+        "über",
+        "für"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich ärgere mich ___ meinen Fehler.",
+      "options": [
+        "an",
+        "über",
+        "für"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich bin ___ meine Gesundheit verantwortlich.",
+      "options": [
+        "über",
+        "auf",
+        "für"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Wenn du Sport machst, ___ du dich besser.",
+      "options": [
+        "fühlst",
+        "fühle",
+        "fühlt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Der Arzt hat mir ___, mehr zu schlafen.",
+      "options": [
+        "rät",
+        "geraten",
+        "raten"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich habe ___.",
+      "options": [
+        "fiebert",
+        "fiebern",
+        "Fieber"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Zum Glück ist die Verletzung schnell ___.",
+      "options": [
+        "heilen",
+        "geheilt",
+        "heilt"
+      ],
+      "answer": 1
+    }
+  ]
+}

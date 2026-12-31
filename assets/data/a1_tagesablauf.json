@@ -1,0 +1,376 @@
+{
+  "id": "a1_tagesablauf",
+  "level": "A1",
+  "title": "Mein Tagesablauf",
+  "source": "original",
+  "lessons": [
+    "Am Morgen",
+    "Am Abend",
+    "Die Uhrzeit"
+  ],
+  "words": [
+    {
+      "id": "a1_aufstehen",
+      "de": "aufstehen",
+      "ar": "يستيقظ",
+      "example": "Ich stehe um sieben Uhr auf."
+    },
+    {
+      "id": "a1_morgen_n",
+      "article": "der",
+      "de": "Morgen",
+      "ar": "الصباح",
+      "example": "Am Morgen trinke ich Tee."
+    },
+    {
+      "id": "a1_abend",
+      "article": "der",
+      "de": "Abend",
+      "ar": "المساء",
+      "example": "Am Abend lese ich."
+    },
+    {
+      "id": "a1_nacht",
+      "article": "die",
+      "de": "Nacht",
+      "ar": "الليل",
+      "example": "Gute Nacht!"
+    },
+    {
+      "id": "a1_schlafen",
+      "de": "schlafen",
+      "ar": "ينام",
+      "example": "Ich schlafe acht Stunden."
+    },
+    {
+      "id": "a1_duschen",
+      "de": "duschen",
+      "ar": "يستحم",
+      "example": "Ich dusche am Morgen."
+    },
+    {
+      "id": "a1_stunde",
+      "article": "die",
+      "de": "Stunde",
+      "ar": "الساعة (مدة)",
+      "example": "Der Film dauert zwei Stunden."
+    },
+    {
+      "id": "a1_um",
+      "de": "um",
+      "ar": "في (الساعة)",
+      "example": "Um zehn Uhr schlafe ich."
+    },
+    {
+      "id": "a1_frueh",
+      "de": "früh",
+      "ar": "مبكراً",
+      "example": "Ich stehe früh auf."
+    },
+    {
+      "id": "a1_zuerst",
+      "de": "zuerst",
+      "ar": "الأول",
+      "example": "Zuerst trinke ich Kaffee."
+    },
+    {
+      "id": "a1_dann",
+      "de": "dann",
+      "ar": "وبعدين",
+      "example": "Dann gehe ich zur Arbeit."
+    },
+    {
+      "id": "a1_danach",
+      "de": "danach",
+      "ar": "بعد كده",
+      "example": "Danach dusche ich."
+    },
+    {
+      "id": "a1_spater",
+      "de": "später",
+      "ar": "بعدين",
+      "example": "Später lerne ich."
+    },
+    {
+      "id": "a1_immer",
+      "de": "immer",
+      "ar": "دايمًا",
+      "example": "Ich stehe immer früh auf."
+    },
+    {
+      "id": "a1_manchmal",
+      "de": "manchmal",
+      "ar": "أحيانًا",
+      "example": "Manchmal lese ich."
+    },
+    {
+      "id": "a1_oft",
+      "de": "oft",
+      "ar": "كتير",
+      "example": "Ich koche oft."
+    },
+    {
+      "id": "a1_nie",
+      "de": "nie",
+      "ar": "أبدًا",
+      "example": "Ich trinke nie Bier."
+    },
+    {
+      "id": "a1_selten",
+      "de": "selten",
+      "ar": "نادرًا",
+      "example": "Er geht selten ins Kino."
+    },
+    {
+      "id": "a1_jedentag",
+      "de": "jeden Tag",
+      "ar": "كل يوم",
+      "example": "Ich lerne jeden Tag."
+    },
+    {
+      "id": "a1_aufwachen",
+      "de": "aufwachen",
+      "ar": "يصحى",
+      "example": "Ich wache um sieben auf."
+    },
+    {
+      "id": "a1_anziehen",
+      "de": "anziehen",
+      "ar": "يلبس",
+      "example": "Ich ziehe mich an."
+    },
+    {
+      "id": "a1_waschen",
+      "de": "waschen",
+      "ar": "يغسل",
+      "example": "Ich wasche mich."
+    },
+    {
+      "id": "a1_anfangen",
+      "de": "anfangen",
+      "ar": "يبدأ",
+      "example": "Die Arbeit fängt um acht an."
+    },
+    {
+      "id": "a1_fruhstucken",
+      "de": "frühstücken",
+      "ar": "يفطر",
+      "example": "Ich frühstücke um sieben."
+    },
+    {
+      "id": "a1_dusche",
+      "article": "die",
+      "de": "Dusche",
+      "ar": "الدش",
+      "example": "Die Dusche ist warm."
+    },
+    {
+      "id": "a1_zahneputzen",
+      "de": "Zähne putzen",
+      "ar": "ينضف سنانه",
+      "example": "Ich putze die Zähne."
+    },
+    {
+      "id": "a1_mude",
+      "de": "müde",
+      "ar": "تعبان / نعسان",
+      "example": "Ich bin müde."
+    },
+    {
+      "id": "a1_uhrzeit",
+      "article": "die",
+      "de": "Uhrzeit",
+      "ar": "الوقت بالساعة",
+      "example": "Die Uhrzeit ist neun."
+    },
+    {
+      "id": "a1_vor",
+      "de": "vor",
+      "ar": "قبل",
+      "example": "Vor dem Essen wasche ich die Hände."
+    },
+    {
+      "id": "a1_nach",
+      "de": "nach",
+      "ar": "بعد",
+      "example": "Nach dem Essen trinke ich Tee."
+    },
+    {
+      "id": "a1_bis",
+      "de": "bis",
+      "ar": "لحد",
+      "example": "Ich arbeite bis fünf."
+    },
+    {
+      "id": "a1_lange",
+      "de": "lange",
+      "ar": "لمدة طويلة",
+      "example": "Ich schlafe lange."
+    },
+    {
+      "id": "a1_fertig",
+      "de": "fertig",
+      "ar": "خلصان / جاهز",
+      "example": "Ich bin fertig."
+    },
+    {
+      "id": "a1_hausarbeit",
+      "article": "die",
+      "de": "Hausarbeit",
+      "ar": "الشغل المنزلي",
+      "example": "Die Hausarbeit ist viel."
+    },
+    {
+      "id": "a1_putzen",
+      "de": "putzen",
+      "ar": "ينضف",
+      "example": "Ich putze die Küche."
+    },
+    {
+      "id": "a1_aufraumen",
+      "de": "aufräumen",
+      "ar": "يرتّب",
+      "example": "Ich räume das Zimmer auf."
+    },
+    {
+      "id": "a1_einschlafen",
+      "de": "einschlafen",
+      "ar": "ينام",
+      "example": "Ich schlafe schnell ein."
+    },
+    {
+      "id": "a1_ausgehen",
+      "de": "ausgehen",
+      "ar": "يخرج",
+      "example": "Am Abend gehe ich aus."
+    },
+    {
+      "id": "a1_zuruckkommen",
+      "de": "zurückkommen",
+      "ar": "يرجع",
+      "example": "Ich komme um sechs zurück."
+    },
+    {
+      "id": "a1_heuteabend",
+      "de": "heute Abend",
+      "ar": "النهاردة بالليل",
+      "example": "Heute Abend gehe ich aus."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Trennbare Verben",
+      "note_ar": "بعض الأفعال زي aufstehen بتتقسم: الجزء الأول يتحط في مكانه، والجزء التاني (auf) يروح في آخر الجملة.",
+      "examples": [
+        "Ich stehe um sieben Uhr auf.",
+        "Er steht früh auf."
+      ]
+    },
+    {
+      "title": "Zeitangabe mit um",
+      "note_ar": "لما تقول الساعة كام بتبدأ بـ um: um sieben Uhr، um zehn Uhr.",
+      "examples": [
+        "um sieben Uhr",
+        "um zehn Uhr"
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Mein Tag",
+    "text": "Ich stehe um sieben Uhr auf. Am Morgen dusche ich und trinke Tee. Am Abend lese ich ein Buch. Um zehn Uhr schlafe ich, denn die Nacht ist kurz.",
+    "questions": [
+      {
+        "q": "Wann steht die Person auf?",
+        "options": [
+          "um zehn Uhr",
+          "um sieben Uhr",
+          "am Abend"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Wann schläft die Person?",
+        "options": [
+          "am Morgen",
+          "früh",
+          "um zehn Uhr"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Ich stehe um sieben Uhr ___.",
+      "options": [
+        "auf",
+        "an",
+        "ein"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ich trinke Tee am ___.",
+      "options": [
+        "Buch",
+        "Morgen",
+        "Nacht"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ acht Stunden.",
+      "options": [
+        "schläfst",
+        "schläft",
+        "schlafe"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich ___ jeden Morgen um sieben auf.",
+      "options": [
+        "wache",
+        "wachst",
+        "wacht"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Das Gegenteil von «früh» ist ___.",
+      "options": [
+        "schnell",
+        "spät",
+        "kurz"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Ich ___ nie Bier.",
+      "options": [
+        "trinkt",
+        "trinkst",
+        "trinke"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ich bin müde. Ich ___ jetzt.",
+      "options": [
+        "schlafe",
+        "schläft",
+        "schlafen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Er ___ sich um sieben.",
+      "options": [
+        "waschen",
+        "wäscht",
+        "wäschst"
+      ],
+      "answer": 1
+    }
+  ]
+}

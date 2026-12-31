@@ -1,0 +1,414 @@
+{
+  "id": "a1_farben_wetter",
+  "level": "A1",
+  "title": "Farben und Wetter",
+  "source": "original",
+  "lessons": [
+    "Farben",
+    "Das Wetter heute",
+    "Es ist warm"
+  ],
+  "words": [
+    {
+      "id": "a1_rot",
+      "de": "rot",
+      "ar": "أحمر",
+      "example": "Der Apfel ist rot."
+    },
+    {
+      "id": "a1_blau",
+      "de": "blau",
+      "ar": "أزرق",
+      "example": "Der Himmel ist blau."
+    },
+    {
+      "id": "a1_gruen",
+      "de": "grün",
+      "ar": "أخضر",
+      "example": "Das Gras ist grün."
+    },
+    {
+      "id": "a1_gelb",
+      "de": "gelb",
+      "ar": "أصفر",
+      "example": "Die Banane ist gelb."
+    },
+    {
+      "id": "a1_weiss",
+      "de": "weiß",
+      "ar": "أبيض",
+      "example": "Die Milch ist weiß."
+    },
+    {
+      "id": "a1_wetter",
+      "article": "das",
+      "de": "Wetter",
+      "ar": "الطقس",
+      "example": "Das Wetter ist schön."
+    },
+    {
+      "id": "a1_warm",
+      "de": "warm",
+      "ar": "دافئ",
+      "example": "Es ist warm."
+    },
+    {
+      "id": "a1_kalt",
+      "de": "kalt",
+      "ar": "بارد",
+      "example": "Es ist kalt."
+    },
+    {
+      "id": "a1_sonnig",
+      "de": "sonnig",
+      "ar": "مشمس",
+      "example": "Heute ist es sonnig."
+    },
+    {
+      "id": "a1_schwarz",
+      "de": "schwarz",
+      "ar": "أسود",
+      "example": "Die Katze ist schwarz."
+    },
+    {
+      "id": "a1_braun",
+      "de": "braun",
+      "ar": "بني",
+      "example": "Der Tisch ist braun."
+    },
+    {
+      "id": "a1_orange",
+      "de": "orange",
+      "ar": "برتقالي",
+      "example": "Der Pullover ist orange."
+    },
+    {
+      "id": "a1_lila",
+      "de": "lila",
+      "ar": "بنفسجي",
+      "example": "Das Kleid ist lila."
+    },
+    {
+      "id": "a1_rosa",
+      "de": "rosa",
+      "ar": "وردي",
+      "example": "Die Blume ist rosa."
+    },
+    {
+      "id": "a1_grau",
+      "de": "grau",
+      "ar": "رمادي",
+      "example": "Der Himmel ist grau."
+    },
+    {
+      "id": "a1_regen",
+      "article": "der",
+      "de": "Regen",
+      "ar": "المطر",
+      "example": "Der Regen ist stark."
+    },
+    {
+      "id": "a1_sonne",
+      "article": "die",
+      "de": "Sonne",
+      "ar": "الشمس",
+      "example": "Die Sonne scheint."
+    },
+    {
+      "id": "a1_wind",
+      "article": "der",
+      "de": "Wind",
+      "ar": "الهوا",
+      "example": "Der Wind ist kalt."
+    },
+    {
+      "id": "a1_schnee",
+      "article": "der",
+      "de": "Schnee",
+      "ar": "التلج",
+      "example": "Im Winter gibt es Schnee."
+    },
+    {
+      "id": "a1_wolke",
+      "article": "die",
+      "de": "Wolke",
+      "ar": "السحابة",
+      "example": "Die Wolke ist weiß."
+    },
+    {
+      "id": "a1_himmel",
+      "article": "der",
+      "de": "Himmel",
+      "ar": "السما",
+      "example": "Der Himmel ist blau."
+    },
+    {
+      "id": "a1_sommer",
+      "article": "der",
+      "de": "Sommer",
+      "ar": "الصيف",
+      "example": "Im Sommer ist es heiß."
+    },
+    {
+      "id": "a1_winter",
+      "article": "der",
+      "de": "Winter",
+      "ar": "الشتا",
+      "example": "Im Winter ist es kalt."
+    },
+    {
+      "id": "a1_herbst",
+      "article": "der",
+      "de": "Herbst",
+      "ar": "الخريف",
+      "example": "Im Herbst regnet es."
+    },
+    {
+      "id": "a1_fruhling",
+      "article": "der",
+      "de": "Frühling",
+      "ar": "الربيع",
+      "example": "Im Frühling ist es schön."
+    },
+    {
+      "id": "a1_regnen",
+      "de": "regnen",
+      "ar": "يمطر",
+      "example": "Es regnet heute."
+    },
+    {
+      "id": "a1_schneien",
+      "de": "schneien",
+      "ar": "يتلج",
+      "example": "Im Winter schneit es."
+    },
+    {
+      "id": "a1_grad",
+      "article": "das",
+      "de": "Grad",
+      "ar": "الدرجة",
+      "example": "Es sind zwanzig Grad."
+    },
+    {
+      "id": "a1_jahreszeit",
+      "article": "die",
+      "de": "Jahreszeit",
+      "ar": "الفصل",
+      "example": "Jede Jahreszeit ist schön."
+    },
+    {
+      "id": "a1_stark",
+      "de": "stark",
+      "ar": "قوي",
+      "example": "Der Wind ist stark."
+    },
+    {
+      "id": "a1_dunkelblau",
+      "de": "dunkelblau",
+      "ar": "أزرق غامق",
+      "example": "Das Meer ist dunkelblau."
+    },
+    {
+      "id": "a1_bewolkt",
+      "de": "bewölkt",
+      "ar": "غايم",
+      "example": "Der Himmel ist bewölkt."
+    },
+    {
+      "id": "a1_windig",
+      "de": "windig",
+      "ar": "فيه هوا",
+      "example": "Heute ist es windig."
+    },
+    {
+      "id": "a1_kuhl",
+      "de": "kühl",
+      "ar": "بارد شوية",
+      "example": "Am Abend ist es kühl."
+    },
+    {
+      "id": "a1_temperatur",
+      "article": "die",
+      "de": "Temperatur",
+      "ar": "درجة الحرارة",
+      "example": "Die Temperatur ist hoch."
+    },
+    {
+      "id": "a1_nebel",
+      "article": "der",
+      "de": "Nebel",
+      "ar": "الضباب",
+      "example": "Im Herbst gibt es Nebel."
+    },
+    {
+      "id": "a1_gewitter",
+      "article": "das",
+      "de": "Gewitter",
+      "ar": "العاصفة الرعدية",
+      "example": "Es gibt ein Gewitter."
+    },
+    {
+      "id": "a1_luft",
+      "article": "die",
+      "de": "Luft",
+      "ar": "الهوا",
+      "example": "Die Luft ist frisch."
+    },
+    {
+      "id": "a1_nass",
+      "de": "nass",
+      "ar": "مبلول",
+      "example": "Die Straße ist nass."
+    },
+    {
+      "id": "a1_trocken",
+      "de": "trocken",
+      "ar": "ناشف",
+      "example": "Die Wäsche ist trocken."
+    },
+    {
+      "id": "a1_licht",
+      "article": "das",
+      "de": "Licht",
+      "ar": "النور",
+      "example": "Das Licht ist hell."
+    },
+    {
+      "id": "a1_mond",
+      "article": "der",
+      "de": "Mond",
+      "ar": "القمر",
+      "example": "Der Mond ist groß."
+    },
+    {
+      "id": "a1_stern",
+      "article": "der",
+      "de": "Stern",
+      "ar": "النجمة",
+      "example": "Der Stern ist klein."
+    },
+    {
+      "id": "a1_erde",
+      "article": "die",
+      "de": "Erde",
+      "ar": "الأرض",
+      "example": "Die Erde ist rund."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Es ist + Adjektiv",
+      "note_ar": "عشان تتكلم عن الطقس بتقول Es ist ثم الصفة: Es ist warm. الصفة هنا مش بتتغير.",
+      "examples": [
+        "Es ist kalt.",
+        "Es ist sonnig."
+      ]
+    },
+    {
+      "title": "Farbe nach ist",
+      "note_ar": "الألوان بعد ist بتكون زي الصفات، من غير تغيير: Der Himmel ist blau.",
+      "examples": [
+        "Das Auto ist rot.",
+        "Das Gras ist grün."
+      ]
+    }
+  ],
+  "reading": {
+    "title": "Das Wetter heute",
+    "text": "Heute ist das Wetter sonnig. Es ist warm. Der Himmel ist blau. Meine Jacke ist grün.",
+    "questions": [
+      {
+        "q": "Wie ist das Wetter?",
+        "options": [
+          "kalt und nass",
+          "sonnig und warm",
+          "regnerisch"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Welche Farbe hat der Himmel?",
+        "options": [
+          "rot",
+          "gelb",
+          "blau"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "test": [
+    {
+      "q": "Der Himmel ist ___.",
+      "options": [
+        "blau",
+        "blaue",
+        "blauen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Es ist ___.",
+      "options": [
+        "warme",
+        "warm",
+        "warmes"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Die Banane ist ___.",
+      "options": [
+        "gelbe",
+        "gelbes",
+        "gelb"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Der Himmel ist ___.",
+      "options": [
+        "blau",
+        "blaue",
+        "blauer"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Im Winter gibt es ___.",
+      "options": [
+        "Sonne",
+        "Schnee",
+        "Wind"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Im Sommer ist es ___.",
+      "options": [
+        "kalt",
+        "Schnee",
+        "heiß"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Die Sonne ___.",
+      "options": [
+        "scheint",
+        "scheinen",
+        "scheinst"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Welche Farbe hat eine Banane?",
+      "options": [
+        "blau",
+        "gelb",
+        "grün"
+      ],
+      "answer": 1
+    }
+  ]
+}
