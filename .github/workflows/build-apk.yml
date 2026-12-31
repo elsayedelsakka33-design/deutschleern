@@ -18,6 +18,9 @@ jobs:
       - name: Generate Android platform files
         run: flutter create --platforms=android --project-name deutschlern --org com.example .
 
+      - name: Remove generated template test
+        run: rm -rf test
+
       - run: flutter pub get
 
       - run: flutter analyze
