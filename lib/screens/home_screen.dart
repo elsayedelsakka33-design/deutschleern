@@ -64,43 +64,47 @@ class HomeScreen extends StatelessWidget {
             physics: const NeverScrollableScrollPhysics(),
             crossAxisSpacing: 8,
             mainAxisSpacing: 8,
-            childAspectRatio: 3.2,
+            childAspectRatio: 2.9,
             children: [
-            OutlinedButton(
+            OutlinedButton.icon(
               onPressed: () => Navigator.push(
                 context,
                 MaterialPageRoute(
                   builder: (_) => const GrammarScreen(level: 'A1'),
                 ),
               ),
-              child: const Text('Grammatik A1', textAlign: TextAlign.center),
+              icon: const Icon(Icons.school_outlined),
+              label: const Text('Grammatik A1'),
             ),
-            OutlinedButton(
+            OutlinedButton.icon(
               onPressed: () => Navigator.push(
                 context,
                 MaterialPageRoute(
                   builder: (_) => const GrammarScreen(level: 'A2'),
                 ),
               ),
-              child: const Text('Grammatik A2', textAlign: TextAlign.center),
+              icon: const Icon(Icons.school_outlined),
+              label: const Text('Grammatik A2'),
             ),
-            OutlinedButton(
+            OutlinedButton.icon(
               onPressed: () => Navigator.push(
                 context,
                 MaterialPageRoute(
                   builder: (_) => const GrammarScreen(level: 'B1'),
                 ),
               ),
-              child: const Text('Grammatik B1', textAlign: TextAlign.center),
+              icon: const Icon(Icons.school_outlined),
+              label: const Text('Grammatik B1'),
             ),
-            OutlinedButton(
+            OutlinedButton.icon(
               onPressed: () => Navigator.push(
                 context,
                 MaterialPageRoute(
                   builder: (_) => const GrammarScreen(level: 'B2'),
                 ),
               ),
-              child: const Text('Grammatik B2', textAlign: TextAlign.center),
+              icon: const Icon(Icons.school_outlined),
+              label: const Text('Grammatik B2'),
             ),
             ],
           ),
@@ -174,7 +178,7 @@ class _GoetheCard extends StatelessWidget {
               physics: const NeverScrollableScrollPhysics(),
               crossAxisSpacing: 8,
               mainAxisSpacing: 8,
-              childAspectRatio: 3.2,
+              childAspectRatio: 2.9,
               children: [
                 OutlinedButton.icon(
                   onPressed: onB2Units,
