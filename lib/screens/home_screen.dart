@@ -58,55 +58,50 @@ class HomeScreen extends StatelessWidget {
                 .toList(),
           ),
           const SizedBox(height: 12),
-          Row(
+          GridView.count(
+            crossAxisCount: 2,
+            shrinkWrap: true,
+            physics: const NeverScrollableScrollPhysics(),
+            crossAxisSpacing: 8,
+            mainAxisSpacing: 8,
+            childAspectRatio: 3.2,
             children: [
-              Expanded(
-                child: OutlinedButton(
-                  onPressed: () => Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => const GrammarScreen(level: 'A1'),
-                    ),
-                  ),
-                  child: const Text('Grammatik A1'),
+            OutlinedButton(
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const GrammarScreen(level: 'A1'),
                 ),
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: OutlinedButton(
-                  onPressed: () => Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => const GrammarScreen(level: 'A2'),
-                    ),
-                  ),
-                  child: const Text('Grammatik A2'),
+              child: const Text('Grammatik A1', textAlign: TextAlign.center),
+            ),
+            OutlinedButton(
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const GrammarScreen(level: 'A2'),
                 ),
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: OutlinedButton(
-                  onPressed: () => Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => const GrammarScreen(level: 'B1'),
-                    ),
-                  ),
-                  child: const Text('Grammatik B1'),
+              child: const Text('Grammatik A2', textAlign: TextAlign.center),
+            ),
+            OutlinedButton(
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const GrammarScreen(level: 'B1'),
                 ),
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: OutlinedButton(
-                  onPressed: () => Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => const GrammarScreen(level: 'B2'),
-                    ),
-                  ),
-                  child: const Text('Grammatik B2'),
+              child: const Text('Grammatik B1', textAlign: TextAlign.center),
+            ),
+            OutlinedButton(
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const GrammarScreen(level: 'B2'),
                 ),
               ),
+              child: const Text('Grammatik B2', textAlign: TextAlign.center),
+            ),
             ],
           ),
           const SizedBox(height: 12),
