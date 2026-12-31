@@ -124,6 +124,12 @@ class HomeScreen extends StatelessWidget {
               MaterialPageRoute(builder: (_) => const SchreibenScreen()),
             ),
             onOther: () => _comingSoon(context),
+            onB2Units: () => Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => const LevelUnitsScreen(levelCode: 'B2'),
+              ),
+            ),
           ),
         ],
       ),
@@ -143,8 +149,13 @@ class HomeScreen extends StatelessWidget {
 class _GoetheCard extends StatelessWidget {
   final VoidCallback onSchreiben;
   final VoidCallback onOther;
+  final VoidCallback onB2Units;
 
-  const _GoetheCard({required this.onSchreiben, required this.onOther});
+  const _GoetheCard({
+    required this.onSchreiben,
+    required this.onOther,
+    required this.onB2Units,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -166,12 +177,12 @@ class _GoetheCard extends StatelessWidget {
               childAspectRatio: 3.2,
               children: [
                 OutlinedButton.icon(
-                  onPressed: onOther,
+                  onPressed: onB2Units,
                   icon: const Icon(Icons.menu_book),
                   label: const Text('Lesen'),
                 ),
                 OutlinedButton.icon(
-                  onPressed: onOther,
+                  onPressed: onB2Units,
                   icon: const Icon(Icons.headphones),
                   label: const Text('Hören'),
                 ),

@@ -39,6 +39,25 @@ class Word {
   String get display => article.isEmpty ? de : '$article $de';
 }
 
+/// A reading text (or a listening script) with its questions.
+class UnitText {
+  final String title;
+  final String text;
+  final List<Question> questions;
+
+  const UnitText({
+    required this.title,
+    required this.text,
+    required this.questions,
+  });
+}
+
+List<Question> _parseQuestions(dynamic raw) => raw == null
+    ? const <Question>[]
+    : (raw as List)
+        .map((e) => Question.fromJson(e as Map<String, dynamic>))
+        .toList();
+
 /// A unit (for example "Vorstellung") loaded from a JSON asset.
 class Unit {
   final String id;
@@ -46,6 +65,9 @@ class Unit {
   final String title;
   final List<String> lessons;
   final List<Word> words;
+  final UnitText? reading;
+  final UnitText? hoeren;
+  final List<Question> test;
 
   const Unit({
     required this.id,
@@ -53,17 +75,42 @@ class Unit {
     required this.title,
     required this.lessons,
     required this.words,
+    this.reading,
+    this.hoeren,
+    this.test = const <Question>[],
   });
 
-  factory Unit.fromJson(Map<String, dynamic> j) => Unit(
-        id: j['id'] as String,
-        level: j['level'] as String,
-        title: j['title'] as String,
-        lessons: (j['lessons'] as List).cast<String>(),
-        words: (j['words'] as List)
-            .map((e) => Word.fromJson(e as Map<String, dynamic>))
-            .toList(),
-      );
+  factory Unit.fromJson(Map<String, dynamic> j) {
+    final r = j['reading'] as Map<String, dynamic>?;
+    final h = j['hoeren'] as Map<String, dynamic>?;
+    return Unit(
+      id: j['id'] as String,
+      level: j['level'] as String,
+      title: j['title'] as String,
+      lessons: (j['lessons'] as List).cast<String>(),
+      words: (j['words'] as List)
+          .map((e) => Word.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      reading: r == null
+          ? null
+          : UnitText(
+              title: r['title'] as String,
+              text: r['text'] as String,
+              questions: _parseQuestions(r['questions']),
+            ),
+      hoeren: h == null
+          ? null
+          : UnitText(
+              title: h['title'] as String,
+              text: (h['segments'] as List).map((e) {
+                final m = e as Map<String, dynamic>;
+                return '${m['s']}: ${m['t']}';
+              }).join('\n\n'),
+              questions: _parseQuestions(h['questions']),
+            ),
+      test: _parseQuestions(j['test']),
+    );
+  }
 
   static Future<Unit> load(String assetPath) async {
     final raw = await rootBundle.loadString(assetPath);
