@@ -4,16 +4,21 @@ import 'package:flutter_tts/flutter_tts.dart';
 final AudioPlayer _player = AudioPlayer();
 final FlutterTts _tts = FlutterTts();
 
-/// Plays a bundled audio file (assets/audio/...). Falls back to the device
-/// German voice if the file is missing.
+/// Plays German audio. Uses the phone's own German voice when one is
+/// installed (usually the most natural). Otherwise plays the bundled file.
 Future<void> playAudio(String? asset, String fallbackText) async {
+  final available = await _tts.isLanguageAvailable('de-DE');
+  if (available == true || available == 1) {
+    await speakGerman(fallbackText);
+    return;
+  }
   if (asset != null) {
     try {
       await _player.stop();
       await _player.play(AssetSource(asset));
       return;
     } catch (_) {
-      // File missing or playback failed: use the device voice below.
+      // Missing file or playback failure: speak with the device voice.
     }
   }
   await speakGerman(fallbackText);
