@@ -27,6 +27,7 @@ class UnitScreen extends StatelessWidget {
           );
         }
         final unit = snapshot.data!;
+        final stem = assetPath.split('/').last.replaceAll('.json', '');
         return Scaffold(
           appBar: AppBar(title: Text('${unit.level} · ${unit.title}')),
           body: ListView(
@@ -90,6 +91,7 @@ class UnitScreen extends StatelessWidget {
                         questions: src.questions,
                         hideBody: true,
                         withAudio: true,
+                        audioAsset: 'audio/hoeren_$stem.mp3',
                       ),
                     ),
                   );
@@ -105,6 +107,7 @@ class UnitScreen extends StatelessWidget {
                     builder: (_) => SpeakingScreen(
                       title: 'Sprechen · ${unit.title}',
                       words: unit.words,
+                      audioBase: stem,
                     ),
                   ),
                 ),

@@ -13,6 +13,7 @@ class TextPracticeScreen extends StatefulWidget {
   final List<Question> questions;
   final String? speech;
   final bool withAudio;
+  final String? audioAsset;
 
   const TextPracticeScreen({
     super.key,
@@ -23,6 +24,7 @@ class TextPracticeScreen extends StatefulWidget {
     this.hideBody = false,
     this.speech,
     this.withAudio = false,
+    this.audioAsset,
   });
 
   @override
@@ -58,8 +60,8 @@ class _TextPracticeScreenState extends State<TextPracticeScreen> {
                   const SizedBox(height: 8),
                   if (widget.withAudio) ...[
                     FilledButton.icon(
-                      onPressed: () =>
-                          speakGerman(widget.speech ?? widget.body),
+                      onPressed: () => playAudio(
+                          widget.audioAsset, widget.speech ?? widget.body),
                       icon: const Icon(Icons.volume_up),
                       label: const Text('Anhören'),
                     ),
@@ -248,8 +250,14 @@ class _TestScreenState extends State<TestScreen> {
 class SpeakingScreen extends StatefulWidget {
   final String title;
   final List<Word> words;
+  final String audioBase;
 
-  const SpeakingScreen({super.key, required this.title, required this.words});
+  const SpeakingScreen({
+    super.key,
+    required this.title,
+    required this.words,
+    required this.audioBase,
+  });
 
   @override
   State<SpeakingScreen> createState() => _SpeakingScreenState();
@@ -313,13 +321,15 @@ class _SpeakingScreenState extends State<SpeakingScreen> {
           ),
           const SizedBox(height: 14),
           FilledButton.icon(
-            onPressed: () => speakGerman(w.example, rate: 0.4),
+            onPressed: () => playAudio(
+                'audio/ex_${widget.audioBase}_${_index}.mp3', w.example),
             icon: const Icon(Icons.volume_up),
             label: const Text('Vorsprechen'),
           ),
           const SizedBox(height: 8),
           OutlinedButton.icon(
-            onPressed: () => speakGerman(w.example, rate: 0.3),
+            onPressed: () => playAudio(
+                'audio/ex_${widget.audioBase}_${_index}.mp3', w.example),
             icon: const Icon(Icons.slow_motion_video),
             label: const Text('Langsam anhören'),
           ),
