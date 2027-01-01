@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../models/content.dart';
+import '../services/speaker.dart';
 
 /// Reading (Lesen) or listening script (Hören) with its questions.
 /// When [hideBody] is true the text stays hidden until "Text zeigen" is pressed.
@@ -10,6 +11,8 @@ class TextPracticeScreen extends StatefulWidget {
   final String body;
   final bool hideBody;
   final List<Question> questions;
+  final String? speech;
+  final bool withAudio;
 
   const TextPracticeScreen({
     super.key,
@@ -18,6 +21,8 @@ class TextPracticeScreen extends StatefulWidget {
     required this.body,
     required this.questions,
     this.hideBody = false,
+    this.speech,
+    this.withAudio = false,
   });
 
   @override
@@ -28,6 +33,12 @@ class _TextPracticeScreenState extends State<TextPracticeScreen> {
   late bool _show = !widget.hideBody;
   late final List<int?> _picked =
       List<int?>.filled(widget.questions.length, null);
+
+  @override
+  void dispose() {
+    stopSpeaking();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -45,6 +56,15 @@ class _TextPracticeScreenState extends State<TextPracticeScreen> {
                 children: [
                   Text(widget.heading, style: textTheme.titleMedium),
                   const SizedBox(height: 8),
+                  if (widget.withAudio) ...[
+                    FilledButton.icon(
+                      onPressed: () =>
+                          speakGerman(widget.speech ?? widget.body),
+                      icon: const Icon(Icons.volume_up),
+                      label: const Text('Anhören'),
+                    ),
+                    const SizedBox(height: 8),
+                  ],
                   if (_show)
                     Text(widget.body, style: textTheme.bodyLarge)
                   else
@@ -217,6 +237,118 @@ class _TestScreenState extends State<TestScreen> {
             Text(_picked == q.answer ? 'Richtig!' : 'Leider falsch.'),
             const SizedBox(height: 12),
             FilledButton(onPressed: _next, child: const Text('Weiter')),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// Listen-and-repeat practice with the unit's example sentences.
+class SpeakingScreen extends StatefulWidget {
+  final String title;
+  final List<Word> words;
+
+  const SpeakingScreen({super.key, required this.title, required this.words});
+
+  @override
+  State<SpeakingScreen> createState() => _SpeakingScreenState();
+}
+
+class _SpeakingScreenState extends State<SpeakingScreen> {
+  late final List<Word> _items = () {
+    final seen = <String>{};
+    return widget.words
+        .where((w) => w.example.isNotEmpty && seen.add(w.example))
+        .toList();
+  }();
+  int _index = 0;
+  final Set<String> _done = <String>{};
+
+  @override
+  void dispose() {
+    stopSpeaking();
+    super.dispose();
+  }
+
+  void _next() {
+    setState(() {
+      _index = (_index + 1) % _items.length;
+    });
+    stopSpeaking();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    if (_items.isEmpty) {
+      return Scaffold(
+        appBar: AppBar(title: Text(widget.title)),
+        body: const Center(child: Text('Keine Sätze in dieser Einheit.')),
+      );
+    }
+    final w = _items[_index];
+    final finished = _done.length == _items.length;
+    return Scaffold(
+      appBar: AppBar(title: Text(widget.title)),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          Text('Satz ${_index + 1} von ${_items.length} · '
+              '${_done.length} geschafft', style: textTheme.labelLarge),
+          const SizedBox(height: 10),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(18),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(w.example, style: textTheme.headlineSmall),
+                  const SizedBox(height: 10),
+                  Text('${w.display} — ${w.ar}',
+                      style: textTheme.bodyMedium),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 14),
+          FilledButton.icon(
+            onPressed: () => speakGerman(w.example, rate: 0.4),
+            icon: const Icon(Icons.volume_up),
+            label: const Text('Vorsprechen'),
+          ),
+          const SizedBox(height: 8),
+          OutlinedButton.icon(
+            onPressed: () => speakGerman(w.example, rate: 0.3),
+            icon: const Icon(Icons.slow_motion_video),
+            label: const Text('Langsam anhören'),
+          ),
+          const SizedBox(height: 16),
+          Row(
+            children: [
+              Expanded(
+                child: OutlinedButton(
+                  onPressed: _next,
+                  child: const Text('Weiter'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: FilledButton.icon(
+                  onPressed: () {
+                    setState(() => _done.add(w.example));
+                    _next();
+                  },
+                  icon: const Icon(Icons.check),
+                  label: const Text('Gut gesprochen'),
+                ),
+              ),
+            ],
+          ),
+          if (finished) ...[
+            const SizedBox(height: 20),
+            Text('Sehr gut! Alle Sätze sind geschafft.',
+                style: textTheme.titleMedium),
           ],
         ],
       ),

@@ -86,14 +86,30 @@ class UnitScreen extends StatelessWidget {
                         title: 'Hören · ${unit.title}',
                         heading: src.title,
                         body: src.text,
+                        speech: src.speech,
                         questions: src.questions,
                         hideBody: true,
+                        withAudio: true,
                       ),
                     ),
                   );
                 },
                 icon: const Icon(Icons.headphones),
                 label: const Text('Hören'),
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
+                onPressed: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => SpeakingScreen(
+                      title: 'Sprechen · ${unit.title}',
+                      words: unit.words,
+                    ),
+                  ),
+                ),
+                icon: const Icon(Icons.record_voice_over),
+                label: const Text('Sprechen'),
               ),
               if (unit.test.isNotEmpty) ...[
                 const SizedBox(height: 8),

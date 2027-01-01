@@ -43,13 +43,15 @@ class Word {
 class UnitText {
   final String title;
   final String text;
+  final String speech;
   final List<Question> questions;
 
   const UnitText({
     required this.title,
     required this.text,
     required this.questions,
-  });
+    String? speech,
+  }) : speech = speech ?? text;
 }
 
 List<Question> _parseQuestions(dynamic raw) => raw == null
@@ -106,6 +108,9 @@ class Unit {
                 final m = e as Map<String, dynamic>;
                 return '${m['s']}: ${m['t']}';
               }).join('\n\n'),
+              speech: (h['segments'] as List)
+                  .map((e) => (e as Map<String, dynamic>)['t'] as String)
+                  .join(' '),
               questions: _parseQuestions(h['questions']),
             ),
       test: _parseQuestions(j['test']),
