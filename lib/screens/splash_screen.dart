@@ -43,12 +43,12 @@ class _SplashScreenState extends State<SplashScreen> {
             ),
             const SizedBox(height: 20),
             Text(
-              'DeutschLern',
+              'Brücke',
               style: textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w800),
             ),
             const SizedBox(height: 6),
             Text(
-              'Deutsch lernen, Schritt für Schritt',
+              'جسرك لتعلم الألمانية · Deutsch lernen',
               style: textTheme.bodyMedium,
             ),
           ],

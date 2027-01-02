@@ -33,6 +33,7 @@ jobs:
           if '<queries>' not in s:
               q = ('<queries><intent><action android:name="android.speech.RecognitionService"/></intent></queries>')
               s = s.replace('</manifest>', q + '</manifest>')
+          s = re.sub(r'android:label="[^"]*"', 'android:label="Brücke"', s, count=1)
           open(p, 'w', encoding='utf-8').write(s)
           PY
 

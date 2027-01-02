@@ -18,7 +18,7 @@ class DeutschLernApp extends StatelessWidget {
     return ValueListenableBuilder<ThemeMode>(
       valueListenable: themeModeNotifier,
       builder: (context, mode, _) => MaterialApp(
-        title: 'DeutschLern',
+        title: 'Brücke',
         debugShowCheckedModeBanner: false,
         theme: buildAppTheme(brightness: Brightness.light),
         darkTheme: buildAppTheme(brightness: Brightness.dark),
