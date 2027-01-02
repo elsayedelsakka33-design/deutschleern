@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:speech_to_text/speech_to_text.dart' as stt;
 
 import '../models/content.dart';
 import '../services/speaker.dart';
@@ -246,7 +247,8 @@ class _TestScreenState extends State<TestScreen> {
   }
 }
 
-/// Listen-and-repeat practice with the unit's example sentences.
+/// Listen-and-repeat practice. The student speaks the sentence and the phone's
+/// speech recognition checks which words were said.
 class SpeakingScreen extends StatefulWidget {
   final String title;
   final List<Word> words;
@@ -263,6 +265,17 @@ class SpeakingScreen extends StatefulWidget {
   State<SpeakingScreen> createState() => _SpeakingScreenState();
 }
 
+String _normalize(String s) =>
+    s.toLowerCase().replaceAll(RegExp(r'[^a-zäöüß0-9 ]'), ' ');
+
+double _matchScore(String target, String heard) {
+  final t = _normalize(target).split(' ').where((e) => e.isNotEmpty).toList();
+  final h =
+      _normalize(heard).split(' ').where((e) => e.isNotEmpty).toSet();
+  if (t.isEmpty) return 0;
+  return t.where(h.contains).length / t.length;
+}
+
 class _SpeakingScreenState extends State<SpeakingScreen> {
   late final List<Word> _items = () {
     final seen = <String>{};
@@ -272,9 +285,29 @@ class _SpeakingScreenState extends State<SpeakingScreen> {
   }();
   int _index = 0;
   final Set<String> _done = <String>{};
+  final stt.SpeechToText _stt = stt.SpeechToText();
+  bool _sttReady = false;
+  bool _listening = false;
+  String _heard = '';
+
+  @override
+  void initState() {
+    super.initState();
+    _initSpeech();
+  }
+
+  Future<void> _initSpeech() async {
+    try {
+      final ok = await _stt.initialize();
+      if (mounted) setState(() => _sttReady = ok);
+    } catch (_) {
+      if (mounted) setState(() => _sttReady = false);
+    }
+  }
 
   @override
   void dispose() {
+    _stt.stop();
     stopSpeaking();
     super.dispose();
   }
@@ -282,8 +315,36 @@ class _SpeakingScreenState extends State<SpeakingScreen> {
   void _next() {
     setState(() {
       _index = (_index + 1) % _items.length;
+      _heard = '';
     });
     stopSpeaking();
+  }
+
+  Future<void> _toggleListen() async {
+    if (_listening) {
+      await _stt.stop();
+      setState(() => _listening = false);
+      return;
+    }
+    if (!_sttReady) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+        content: Text('التعرف على الكلام مش متاح على الجهاز ده.'),
+      ));
+      return;
+    }
+    setState(() {
+      _listening = true;
+      _heard = '';
+    });
+    await _stt.listen(
+      localeId: 'de_DE',
+      onResult: (r) {
+        setState(() {
+          _heard = r.recognizedWords;
+          if (r.finalResult) _listening = false;
+        });
+      },
+    );
   }
 
   @override
@@ -297,13 +358,18 @@ class _SpeakingScreenState extends State<SpeakingScreen> {
     }
     final w = _items[_index];
     final finished = _done.length == _items.length;
+    final score = _matchScore(w.example, _heard);
+    final good = score >= 0.8;
+    final pct = (score * 100).round();
     return Scaffold(
       appBar: AppBar(title: Text(widget.title)),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text('Satz ${_index + 1} von ${_items.length} · '
-              '${_done.length} geschafft', style: textTheme.labelLarge),
+          Text(
+            'Satz ${_index + 1} von ${_items.length} · ${_done.length} geschafft',
+            style: textTheme.labelLarge,
+          ),
           const SizedBox(height: 10),
           Card(
             child: Padding(
@@ -313,8 +379,7 @@ class _SpeakingScreenState extends State<SpeakingScreen> {
                 children: [
                   Text(w.example, style: textTheme.headlineSmall),
                   const SizedBox(height: 10),
-                  Text('${w.display} — ${w.ar}',
-                      style: textTheme.bodyMedium),
+                  Text('${w.display} — ${w.ar}', style: textTheme.bodyMedium),
                 ],
               ),
             ),
@@ -328,11 +393,36 @@ class _SpeakingScreenState extends State<SpeakingScreen> {
           ),
           const SizedBox(height: 8),
           OutlinedButton.icon(
-            onPressed: () => playAudio(
-                'audio/ex_${widget.audioBase}_${_index}.mp3', w.example),
-            icon: const Icon(Icons.slow_motion_video),
-            label: const Text('Langsam anhören'),
+            onPressed: _toggleListen,
+            icon: Icon(_listening ? Icons.stop : Icons.mic),
+            label: Text(_listening ? 'Stopp' : 'Nachsprechen'),
           ),
+          if (_heard.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('Du hast gesagt:', style: textTheme.labelLarge),
+                    const SizedBox(height: 4),
+                    Text(_heard, style: textTheme.bodyLarge),
+                    const SizedBox(height: 8),
+                    Text(
+                      good
+                          ? 'ممتاز! $pct% من الكلمات صح'
+                          : 'قريب. $pct% من الكلمات صح، حاول تاني',
+                      style: TextStyle(
+                        color: good ? Colors.green.shade700 : Colors.orange.shade800,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
           Row(
             children: [

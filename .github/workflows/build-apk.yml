@@ -21,6 +21,21 @@ jobs:
       - name: Remove generated template test
         run: rm -rf test
 
+      - name: Add microphone permission for speech recognition
+        run: |
+          python3 - <<'PY'
+          import re
+          p = 'android/app/src/main/AndroidManifest.xml'
+          s = open(p, encoding='utf-8').read()
+          perm = '<uses-permission android:name="android.permission.RECORD_AUDIO"/>'
+          if perm not in s:
+              s = re.sub(r'(<manifest[^>]*>)', r'\1\n    ' + perm, s, count=1)
+          if '<queries>' not in s:
+              q = ('<queries><intent><action android:name="android.speech.RecognitionService"/></intent></queries>')
+              s = s.replace('</manifest>', q + '</manifest>')
+          open(p, 'w', encoding='utf-8').write(s)
+          PY
+
       - run: flutter pub get
 
       - name: Generate launcher icons
