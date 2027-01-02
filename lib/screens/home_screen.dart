@@ -154,12 +154,54 @@ class HomeScreen extends StatelessWidget {
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: 0,
+        onDestinationSelected: (index) {
+          if (index == 1) {
+            _pickWordsLevel(context);
+          } else if (index == 2) {
+            _comingSoon(context);
+          }
+        },
         destinations: const [
           NavigationDestination(icon: Icon(Icons.home), label: 'Start'),
           NavigationDestination(icon: Icon(Icons.style), label: 'Wörter'),
           NavigationDestination(
               icon: Icon(Icons.bar_chart), label: 'Fortschritt'),
         ],
+      ),
+    );
+  }
+
+  /// "Wörter" tab: choose a level, then its unit list (Karteikarten live there).
+  void _pickWordsLevel(BuildContext context) {
+    final available =
+        levels.where((l) => levelUnitIds.containsKey(l.code)).toList();
+    showModalBottomSheet(
+      context: context,
+      builder: (sheetContext) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Padding(
+              padding: EdgeInsets.all(16),
+              child: Text('Wähle ein Level für die Wörter',
+                  style: TextStyle(fontWeight: FontWeight.bold)),
+            ),
+            for (final l in available)
+              ListTile(
+                leading: const Icon(Icons.style),
+                title: Text('${l.code} · ${l.title}'),
+                onTap: () {
+                  Navigator.pop(sheetContext);
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => LevelUnitsScreen(levelCode: l.code),
+                    ),
+                  );
+                },
+              ),
+          ],
+        ),
       ),
     );
   }
