@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 const kBrand = Color(0xFF0F6E56);
-const kSurfaceBg = Color(0xFFF7F7F5);
 
 /// Accent color per level (A1 green, A2 teal, B1 blue, B2 violet).
 const levelColors = <String, Color>{
@@ -19,18 +18,24 @@ const levelIcons = <String, IconData>{
   'B2': Icons.looks_4_rounded,
 };
 
-ThemeData buildAppTheme() {
+ThemeData buildAppTheme({Brightness brightness = Brightness.light}) {
+  final dark = brightness == Brightness.dark;
+  final bg = dark ? const Color(0xFF161615) : const Color(0xFFF7F7F5);
+  final cardColor = dark ? const Color(0xFF1F1F1D) : Colors.white;
+  final borderColor = dark ? const Color(0x1FFFFFFF) : const Color(0x14000000);
   final scheme = ColorScheme.fromSeed(
     seedColor: kBrand,
-    surface: Colors.white,
+    brightness: brightness,
+    surface: cardColor,
   );
   final radius = BorderRadius.circular(14);
   return ThemeData(
     useMaterial3: true,
+    brightness: brightness,
     colorScheme: scheme,
-    scaffoldBackgroundColor: kSurfaceBg,
+    scaffoldBackgroundColor: bg,
     appBarTheme: AppBarTheme(
-      backgroundColor: kSurfaceBg,
+      backgroundColor: bg,
       foregroundColor: scheme.onSurface,
       elevation: 0,
       scrolledUnderElevation: 0,
@@ -43,11 +48,11 @@ ThemeData buildAppTheme() {
     ),
     cardTheme: CardThemeData(
       elevation: 0,
-      color: Colors.white,
+      color: cardColor,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(18),
-        side: const BorderSide(color: Color(0x14000000)),
+        side: BorderSide(color: borderColor),
       ),
     ),
     filledButtonTheme: FilledButtonThemeData(
@@ -64,7 +69,9 @@ ThemeData buildAppTheme() {
         foregroundColor: scheme.onSurface,
       ),
     ),
-    listTileTheme: const ListTileThemeData(contentPadding: EdgeInsets.symmetric(horizontal: 16, vertical: 4)),
+    listTileTheme: const ListTileThemeData(
+      contentPadding: EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+    ),
     navigationBarTheme: NavigationBarThemeData(
       indicatorColor: kBrand.withValues(alpha: 0.12),
       labelTextStyle: WidgetStateProperty.all(

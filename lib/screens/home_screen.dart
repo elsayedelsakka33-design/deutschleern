@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/settings.dart';
 import '../models/content.dart';
 import '../widgets/level_card.dart';
 import 'grammar_screen.dart';
@@ -39,7 +40,21 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Dein Lernweg')),
+      appBar: AppBar(
+        title: const Text('Dein Lernweg'),
+        actions: [
+          ValueListenableBuilder<ThemeMode>(
+            valueListenable: themeModeNotifier,
+            builder: (context, mode, _) => IconButton(
+              tooltip: mode == ThemeMode.dark ? 'الوضع الفاتح' : 'الوضع الداكن',
+              icon: Icon(mode == ThemeMode.dark
+                  ? Icons.light_mode_rounded
+                  : Icons.dark_mode_rounded),
+              onPressed: toggleThemeMode,
+            ),
+          ),
+        ],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

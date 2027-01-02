@@ -25,6 +25,7 @@ flutter:
   assets:
     - assets/data/
     - assets/audio/
+    - assets/icon/
 
 flutter_launcher_icons:
   android: true
